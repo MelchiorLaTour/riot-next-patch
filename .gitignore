@@ -6,4 +6,5 @@ data/
 .claude/
 *-key.json
 CLAUDE.md
+gha-creds-*.json
 FACTS.md
