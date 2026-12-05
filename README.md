@@ -1,16 +1,76 @@
 # Riot Next Patch: designing the next jungle patch from Ranked data
 
-**Question:** if we were shipping the next League of Legends patch, which junglers would we buff or nerf, at each rank?
+**Question:** if we were shipping League of Legends patch 26.24, which junglers would we buff or nerf?
 
-**Data:** Ranked Solo/Duo (queue 420) games from the last 4 patches, NA, pulled from the public Riot API (match-v5 + timelines, league-v4 for rank tiers). A jungler is any player carrying Smite. Remakes are excluded. Rank tier of a game = tier of the player it was found through (an approximation).
+**Answer:** see [the proposed patch](PATCH_26.24.md). Status: **PRELIMINARY, still collecting** (updated 2026-12-05).
 
-**Pipeline (runs in the cloud, not on a laptop):**
-- `collect.py` runs daily on GitHub Actions (`.github/workflows/collect.yml`), keeps only jungler, ban and match rows, and writes them to BigQuery. Raw match files are never stored.
-- `extract.py` turns one match + timeline into rows; `load_local.py` was a one-time import of an earlier local pull.
-- Tables: `lol_jungle.matches`, `junglers`, `bans`, `match_log`.
+## Data and method
+- Ranked Solo/Duo (queue 420), NA, patches 26.20 to 26.23, public Riot API. Jungler = carries Smite. Remakes excluded.
+- A match's rank is the rank of the player it was found through (an approximation).
+- Win rate with 95% Wilson interval; n < 100 is small, n < 20 is not interpreted.
+- Buff/nerf rule: Riot's published [balance framework](RIOT_PATCH_PROCESS.md), applied to the Average and Skilled groups.
+- Correlation, not causation. The four patches are pooled, so mid-window champion changes are averaged together.
 
-**Methods (planned):** win rate per champion per rank tier with Wilson 95% intervals, pick and ban rate, small-sample flags (n < 100 small, n < 20 do not interpret), gold and CS at 15. Correlation, not causation.
+## Pipeline
+GitHub Actions runs `collect.py` daily, rows go to BigQuery, then `report.py` + `analysis.sql` rebuild this page.
+Collection stops at 750 matches per tier and patch. Tableau-ready data: [results/jungle_winrates.csv](results/jungle_winrates.csv).
 
-**Status:** collecting. Results, tier charts and the patch proposal will be added here.
+## Matches collected
+- **Iron:** 26.20: 145, 26.21: 140, 26.22: 146, 26.23: 138
+- **Bronze:** 26.20: 147, 26.21: 148, 26.22: 150, 26.23: 142
+- **Silver:** 26.20: 81, 26.21: 85, 26.22: 71, 26.23: 95
+- **Gold:** 26.20: 2, 26.21: 2, 26.22: 2, 26.23: 2
+- **Platinum:** 26.20: 2, 26.21: 2, 26.22: 2, 26.23: 2
+- **Emerald:** 26.20: 2, 26.21: 2, 26.22: 2, 26.23: 2
+- **Diamond:** 26.20: 2, 26.21: 2, 26.22: 2, 26.23: 2
+- **Master+:** 26.20: 2, 26.21: 2, 26.22: 2, 26.23: 2
+
+## Riot player groups (where decisions are made)
+
+### Average (Iron to Gold)
+
+![Average](charts/group_Average.png)
+
+### Skilled (Platinum to Diamond)
+
+![Skilled](charts/group_Skilled.png)
+
+### Elite (Master+)
+
+![Elite](charts/group_Elite.png)
+
+## Every rank tier
+
+### Iron
+
+![Iron](charts/Iron.png)
+
+### Bronze
+
+![Bronze](charts/Bronze.png)
+
+### Silver
+
+![Silver](charts/Silver.png)
+
+### Gold
+
+![Gold](charts/Gold.png)
+
+### Platinum
+
+![Platinum](charts/Platinum.png)
+
+### Emerald
+
+![Emerald](charts/Emerald.png)
+
+### Diamond
+
+![Diamond](charts/Diamond.png)
+
+### Master+
+
+![Master+](charts/Masterplus.png)
 
 Not endorsed by Riot Games. This is public API data, not Riot internal data.
