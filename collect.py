@@ -1,17 +1,17 @@
-"""Cloud collector: Ranked Solo/Duo junglers from the last 4 patches -> BigQuery.
+"""Cloud collector: Ranked Solo/Duo junglers from patches 26.20-26.23 -> BigQuery.
 
 Runs on GitHub Actions (see .github/workflows/collect.yml), never on a laptop.
 Each run: seed players from every rank tier (league-v4, NA), pull their queue-420 games
-from the last 60 days, skip anything already in match_log, drop remakes and games older
-than the newest 4 patches, write jungler / ban / match rows to BigQuery, stop before the
-time budget. Raw match files are never stored.
+from one patch window at a time, skip anything already in match_log, drop remakes and games
+outside the pinned patches, write jungler / ban / match rows to BigQuery, and stop at the
+time budget or once every tier x patch cell has TARGET matches. Raw match files are never stored.
 
 Env: RIOT_API_KEY, GCP_PROJECT (GitHub secrets), RUN_HOURS (optional time budget).
 """
 import os
 import random
 import time
-from datetime import datetime, timedelta, timezone
+from datetime import datetime, timezone
 
 import requests
 from google.cloud import bigquery
@@ -27,6 +27,13 @@ LEAGUE = "https://na1.api.riotgames.com/lol/league/v4"
 TIERS = ["IRON", "BRONZE", "SILVER", "GOLD", "PLATINUM", "EMERALD", "DIAMOND", "MASTER+"]
 IDS_PER_PLAYER = 5
 FLUSH_EVERY = 200
+TARGET = 750  # matches per tier x patch: 3,000 per tier, 24,000 in total
+# Pinned so the study never absorbs the patch it is designing (26.24). Window dates are
+# approximate; patch_of() still checks every game.
+WINDOWS = {"26.20": (datetime(2026, 10, 7), datetime(2026, 10, 21)),
+           "26.21": (datetime(2026, 10, 21), datetime(2026, 11, 4)),
+           "26.22": (datetime(2026, 11, 4), datetime(2026, 11, 18)),
+           "26.23": (datetime(2026, 11, 18), datetime(2026, 12, 9))}
 PACE = 1.25  # personal key: 100 requests / 2 minutes
 START = time.time()
 calls = 0
@@ -60,17 +67,10 @@ def get(url, params=None):
 
 def ddragon():
     versions = requests.get("https://ddragon.leagueoflegends.com/api/versions.json", timeout=20).json()
-    patches = []
-    for v in versions:
-        p = patch_of(v)
-        if p not in patches:
-            patches.append(p)
-        if len(patches) == 4:
-            break
     base = f"https://ddragon.leagueoflegends.com/cdn/{versions[0]}/data/en_US"
     items = {int(k): v["name"] for k, v in requests.get(f"{base}/item.json", timeout=20).json()["data"].items()}
     champs = {int(c["key"]): c["id"] for c in requests.get(f"{base}/champion.json", timeout=20).json()["data"].values()}
-    return set(patches), items, champs
+    return items, champs
 
 
 def seed_players(tier):
@@ -89,12 +89,13 @@ def seed_players(tier):
 def main():
     bq = bigquery.Client(project=PROJECT)
     seen = {r.match_id for r in bq.query(f"SELECT match_id FROM `{PROJECT}.{DATASET}.match_log`").result()}
-    patches, items, champs = ddragon()
-    print(f"start: {len(seen)} matches already logged; patches in scope {sorted(patches)}", flush=True)
+    items, champs = ddragon()
+    count = {(r.rank_tier, r.patch): r.n for r in bq.query(
+        f"SELECT rank_tier, patch, COUNT(*) n FROM `{PROJECT}.{DATASET}.matches` GROUP BY 1, 2").result()}
+    print(f"start: {len(seen)} matches already logged; patches in scope {sorted(WINDOWS)}", flush=True)
 
     buf = {t: [] for t in SCHEMAS}
     stats = {"kept": 0, "remake": 0, "old_patch": 0, "not_420": 0, "error": 0}
-    since = int((datetime.now(timezone.utc) - timedelta(days=60)).timestamp())
 
     def flush():
         for table, data in buf.items():
@@ -111,17 +112,27 @@ def main():
                                  "seen_at": datetime.now(timezone.utc).isoformat()})
 
     pools = {t: [] for t in TIERS}
-    while time.time() - START < BUDGET:
+    def full():
+        return all(count.get(("Master+" if t == "MASTER+" else t.title(), p), 0) >= TARGET
+                   for t in TIERS for p in WINDOWS)
+
+    while time.time() - START < BUDGET and not full():
         for tier in TIERS:
             if time.time() - START >= BUDGET:
                 break
+            label = "Master+" if tier == "MASTER+" else tier.title()
+            short = [p for p in WINDOWS if count.get((label, p), 0) < TARGET]
+            if not short:
+                continue
+            patch = min(short, key=lambda p: count.get((label, p), 0))  # fill the emptiest cell
+            first, last = (int(d.replace(tzinfo=timezone.utc).timestamp()) for d in WINDOWS[patch])
             if not pools[tier]:
                 pools[tier] = seed_players(tier)
                 if not pools[tier]:
                     continue
             puuid = pools[tier].pop()
             ids = get(f"{MATCH}/by-puuid/{puuid}/ids",
-                      {"queue": 420, "startTime": since, "count": IDS_PER_PLAYER}) or []
+                      {"queue": 420, "startTime": first, "endTime": last, "count": IDS_PER_PLAYER}) or []
             for mid in ids:
                 if mid in seen:
                     continue
@@ -132,14 +143,14 @@ def main():
                 info = match["info"]
                 if info.get("queueId") != 420:
                     log(mid, "not_420")
-                elif patch_of(info["gameVersion"]) not in patches:
+                elif patch_of(info["gameVersion"]) not in WINDOWS:
                     log(mid, "old_patch")
                 elif is_remake(info):
                     log(mid, "remake")
                 else:
                     timeline = get(f"{MATCH}/{mid}/timeline")
-                    tier_label = "Master+" if tier == "MASTER+" else tier.title()
-                    m, js, bans = rows(match, timeline, tier_label, items, champs)
+                    m, js, bans = rows(match, timeline, label, items, champs)
+                    count[(label, m["patch"])] = count.get((label, m["patch"]), 0) + 1
                     buf["matches"].append(m)
                     buf["junglers"] += js
                     buf["bans"] += bans
