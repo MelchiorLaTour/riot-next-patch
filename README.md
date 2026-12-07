@@ -2,7 +2,7 @@
 
 **Question:** if we were shipping League of Legends patch 26.24, which junglers would we buff or nerf?
 
-**Answer:** see [the proposed patch](PATCH_26.24.md). Status: **PRELIMINARY, still collecting** (updated 2026-12-06).
+**Answer:** see [the proposed patch](PATCH_26.24.md). Status: **PRELIMINARY, still collecting** (updated 2026-12-07).
 
 ## Data and method
 - Ranked Solo/Duo (queue 420), NA, patches 26.20 to 26.23, public Riot API. Jungler = carries Smite. Remakes excluded.
@@ -16,14 +16,14 @@ GitHub Actions runs `collect.py` daily, rows go to BigQuery, then `report.py` + 
 Collection stops at 750 matches per tier and patch. Tableau-ready data: [results/jungle_winrates.csv](results/jungle_winrates.csv).
 
 ## Matches collected
-- **Iron:** 26.20: 422, 26.21: 422, 26.22: 425, 26.23: 580
-- **Bronze:** 26.20: 317, 26.21: 318, 26.22: 315, 26.23: 424
-- **Silver:** 26.20: 299, 26.21: 297, 26.22: 297, 26.23: 400
-- **Gold:** 26.20: 279, 26.21: 276, 26.22: 278, 26.23: 355
-- **Platinum:** 26.20: 298, 26.21: 294, 26.22: 294, 26.23: 478
-- **Emerald:** 26.20: 300, 26.21: 300, 26.22: 300, 26.23: 473
-- **Diamond:** 26.20: 549, 26.21: 544, 26.22: 544, 26.23: 713
-- **Master+:** 26.20: 568, 26.21: 568, 26.22: 570, 26.23: 1276
+- **Iron:** 26.20: 648, 26.21: 649, 26.22: 647, 26.23: 646
+- **Bronze:** 26.20: 472, 26.21: 473, 26.22: 475, 26.23: 472
+- **Silver:** 26.20: 489, 26.21: 485, 26.22: 487, 26.23: 488
+- **Gold:** 26.20: 482, 26.21: 484, 26.22: 484, 26.23: 481
+- **Platinum:** 26.20: 550, 26.21: 546, 26.22: 547, 26.23: 545
+- **Emerald:** 26.20: 564, 26.21: 565, 26.22: 560, 26.23: 561
+- **Diamond:** 26.20: 752, 26.21: 752, 26.22: 753, 26.23: 751
+- **Master+:** 26.20: 752, 26.21: 753, 26.22: 752, 26.23: 1276
 
 ## Riot player groups (where decisions are made)
 
