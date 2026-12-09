@@ -2,7 +2,7 @@
 
 **Question:** if we were shipping League of Legends patch 26.24, which junglers would we buff or nerf?
 
-**Answer:** see [the proposed patch](PATCH_26.24.md). Status: **PRELIMINARY, still collecting** (updated 2026-12-08).
+**Answer:** see [the proposed patch](PATCH_26.24.md). Status: **FINAL** (updated 2026-12-09).
 
 ## Data and method
 - Ranked Solo/Duo (queue 420), NA, patches 26.20 to 26.23, public Riot API. Jungler = carries Smite. Remakes excluded.
@@ -17,7 +17,7 @@ Collection stops at 750 matches per tier and patch. Tableau-ready data: [results
 
 ## Matches collected
 - **Iron:** 26.20: 754, 26.21: 752, 26.22: 752, 26.23: 753
-- **Bronze:** 26.20: 734, 26.21: 729, 26.22: 732, 26.23: 730
+- **Bronze:** 26.20: 752, 26.21: 750, 26.22: 751, 26.23: 751
 - **Silver:** 26.20: 751, 26.21: 752, 26.22: 751, 26.23: 750
 - **Gold:** 26.20: 754, 26.21: 752, 26.22: 754, 26.23: 753
 - **Platinum:** 26.20: 753, 26.21: 753, 26.22: 752, 26.23: 750
