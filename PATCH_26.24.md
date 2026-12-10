@@ -1,6 +1,6 @@
 # Proposed Patch 26.24: jungle changes (FINAL)
 
-Built 2026-12-09 from Ranked Solo/Duo, NA, patches 26.20 to 26.23. 24,588 matches.
+Built 2026-12-10 from Ranked Solo/Duo, NA, patches 26.20 to 26.23. 24,588 matches.
 
 A change is proposed only with 100+ games and a 95% interval fully past Riot's published line. The stat numbers are our design hypotheses on real base stats; the data shows who is strong or weak, not what a change will do.
 
