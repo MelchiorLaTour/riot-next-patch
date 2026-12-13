@@ -1,0 +1,66 @@
+Nunu & Willump|26.21|BUFF|Absolute Zero max base damage|Maximum base damage increased to 750 to 1450 3 from 625 to 1275 3.
+Nunu & Willump|26.19|BUGFIX|Biggest Snowball Ever! camera|Bug Fix: Fixed a bug where he could unlock his camera during the ability.
+Nunu & Willump|26.3|BUFF|Biggest Snowball Ever! max damage|Maximum base damage increased to 180 to 360 from 150 to 330.
+Nunu & Willump|26.3|BUFF|Snowball Barrage base damage|Base damage per hit increased to 15 to 45 from 14 to 42.
+Nunu & Willump|26.2|NERF|Consume cooldown|Cooldown increased to 13 to 9 seconds from 12 to 8.
+Nunu & Willump|26.2|NERF|Biggest Snowball Ever! damage|Maximum base damage reduced to 150 to 330 from 180 to 360. Minimum base damage reduced to 30 to 66 from 36 to 72.
+Nunu & Willump|26.2|NERF|Snowball Barrage damage and AP ratio|Base damage per hit reduced to 14 to 42 from 16 to 48. AP ratio per hit reduced to 12% AP from 15% AP.
+Evelynn|NONE|NONE|NONE|no 2026 changes listed
+Udyr|26.9|MIXED|Wilding Claw damage and AD ratios|Bonus AD ratio reduced to 3.5% per 100 bonus AD from 4%. Bonus on-hit base damage changed to 6 to 36 6 from 5 to 45 6. Bonus on-hit bonus AD ratio reduced to 20% bonus AD from 25% AD. New Effect: bonus on-hit damage n...
+Udyr|26.9|BUFF|Iron Mantle shield and heal scaling|New Effect: Shield now scales with 50% bonus AD. Awakened shield now scales with 100% bonus AD. Awakened heal now scales with 50% bonus AD.
+Udyr|26.9|BUFF|Blazing Stampede movement speed scaling|New Effect: Bonus movement speed now scales with 5% per 100 bonus AD. Awakened bonus movement speed now scales with 10% per 100 bonus AD.
+Udyr|26.4|BUFF|Wilding Claw on-hit base damage|On-hit base damage increased to 5 to 45 6 from 5 to 35 6.
+Udyr|26.4|BUFF|Iron Mantle base shield|Base shield increased to 45 to 145 6 from 45 to 120 6.
+Xin Zhao|26.21|BUFF|Three Talon Strike bonus AD ratio|Bonus AD ratio increased to 45% bonus AD from 40% AD.
+Xin Zhao|26.21|BUFF|Audacious Charge attack speed ratio|Attack speed ratio increased to 1% per 4% bonus AS from 1% per 5% bonus AS.
+Xin Zhao|26.20|BUGFIX|Three Talon Strike cooldown|Bug Fix: Fixed a bug where it went completely on cooldown if the first attack was dodged.
+Xin Zhao|26.12|NERF|Determination heal|Base heal reduced to 2 to 5% maximum health from 3 to 5. Heal AP ratio reduced to 40/50/70% AP from 45/55/80% AP.
+Xin Zhao|26.12|NERF|Wind Becomes Lightning mana cost|Mana cost increased to 60 at all ranks from 60 to 40.
+Xin Zhao|26.12|NERF|Audacious Charge mana cost|Mana cost increased to 60 from 50.
+Xin Zhao|26.11|MIXED|Determination damage and heal AP ratio|New Effect: Damage now scales with 5 to 20 for 4% AP. Heal AP ratio reduced to 45/55/80% AP from 50/65/90% AP.
+Xin Zhao|26.9|ADJUST|Determination heal AP ratio|Heal AP ratio changed to 50/65/90% AP from 65% AP at all levels.
+Xin Zhao|26.9|BUFF|Wind Becomes Lightning slow duration|New Effect: Slow duration now scales with 0.5 seconds per 100 AP.
+Xin Zhao|26.9|MIXED|Audacious Charge AP and attack speed|AP ratio increased to 120% AP from 60% AP. Bonus attack speed reduced to 38 to 70% from 40 to 80%. New Effect: bonus attack speed now scales with 10% per 100 AP and 1% per 5% bonus attack speed from non-buff sources.
+Xin Zhao|26.3|BUFF|Determination base heal|Base heal increased to 3 to 5% maximum health from 3 to 4% health.
+Xin Zhao|26.3|BUFF|Audacious Charge bonus attack speed|Bonus attack speed increased to 40 to 80% from 40 to 60%.
+Naafiri|26.22|BUFF|Darkin Daggers heal|Base heal increased to 55 to 115 from 45 to 105. Heal bonus AD ratio increased to 45% bonus AD from 40% AD.
+Naafiri|26.22|BUFF|The Call of the Pack AD ratio|AD ratio increased to 22% AD from 20% AD.
+Naafiri|26.15|NERF|Hounds' Pursuit damage|Base damage reduced to 125 to 275 3 from 150 to 300 3. Bonus AD ratio reduced to 100% bonus AD from 120% AD.
+Naafiri|26.13|BUGFIX|The Call of the Pack ultimate status|Undocumented / Bug Fix: Is no longer considered to be an ultimate ability. (Hotfix between June 12th and 18th)
+Naafiri|26.12|BUGFIX|The Call of the Pack ultimate status|Undocumented / Bug: Is now considered to be an ultimate ability.
+Naafiri|26.10|NERF|Darkin Daggers damage vs bleeding|Base damage against bleeding targets reduced to 30 to 80 from 30 to 90.
+Naafiri|26.10|NERF|Hounds' Pursuit base damage|Base damage reduced to 150 to 300 3 from 150 to 350 3. Base damage per Packmate reduced to 15 to 30 3 from 15 to 35 3.
+Naafiri|26.4|NERF|base health regeneration|Base health regeneration reduced to 6.25 from 7.5. Health regeneration growth reduced to 0.6 from 0.7.
+Naafiri|26.4|ADJUST|Darkin Daggers mana cost|Mana cost changed to 50 to 90 from 55 to 75.
+Naafiri|26.4|NERF|Eviscerate mana cost|Mana increased to 40 from 35.
+Naafiri|26.3|BUFF|We Are More monster damage|Monster damage increased to 155% from 135%.
+Rammus|26.21|NERF|Defensive Ball Curl bonus armor and ratios|Base bonus armor reduced to 25 to 45 from 27 to 47. Armor ratio for bonus armor reduced to 30 to 50% total armor from 30 to 60%. Magic resistance ratio for bonus magic resistance reduced to 30 to 50% total magic resis...
+Rammus|26.1|NERF|base health|Base health reduced to 645 from 675. (January 9th Hotfix)
+Rammus|26.1|NERF|Defensive Ball Curl bonus magic resistance|Base bonus magic resistance reduced to 20 to 40 from 27 to 47.
+Zac|26.15|BUFF|armor growth|Armor growth increased to 5.2 from 4.7.
+Zac|26.15|BUFF|Elastic Slingshot cooldown|Cooldown reduced to 21 to 9 seconds from 22 to 10.
+Zac|26.9|BUGFIX|Cell Division kill credit|Bug Fix: No longer denies kill credit to enemies if Zac has equipped Last Stand. (May 1st Hotfix)
+Zac|26.4|BUFF|Stretching Strikes damage and ratio|Base damage increased to 60 to 180 from 40 to 100. Damage health ratio changed to 3% bonus health from 3% maximum health.
+Zac|26.4|NERF|Let's Bounce! base damage|Initial base damage reduced to 120 to 260 3 from 140 to 280 3. Subsequent base damage reduced to 120/2 to 260/2 3 from 140 to 280 3. Maximum base damage reduced to 120*2.5 to 260*2.5 3 from 140*2.5 to 280*2.5 3.
+Volibear|26.19|BUFF|The Relentless Storm attack speed AP ratio|Attack speed AP ratio per stack increased to 4% per 100 AP from 3% per 100 AP. Maximum stacks attack speed AP ratio increased to 4*5% per 100 AP from 3*5% per 100 AP. New Effect: Lightning Claws damage now also scales...
+Volibear|26.15|BUFF|Thundering Smash cooldown|Cooldown reduced to 12 to 10 seconds from 14 to 10.
+Volibear|26.5|BUFF|Thundering Smash bonus AD ratio|Bonus AD ratio increased to 160% bonus AD from 140% AD.
+Volibear|26.5|BUFF|Frenzied Maul wounded AD ratio and mana cost|Wounded bonus AD ratio increased to 25% per 100 bonus AD from 15% AD. Mana cost reduced to 20 to 40 from 30 to 50.
+Volibear|26.5|BUFF|Sky Splitter mana cost|Mana cost reduced to 50 from 60.
+Volibear|26.3|MIXED|Thundering Smash base damage and AD ratio|Base damage reduced to 10 to 50 from 10 to 90. Bonus AD ratio increased to 140% bonus AD from 120% AD.
+Volibear|26.3|NERF|Sky Splitter cooldown and damage cap|Cooldown increased to 16 seconds from 14. Base non-champion damage cap reduced to 150 to 610 from 190 to 650.
+Fiddlesticks|NONE|NONE|NONE|no 2026 changes listed (only 2026 entry, 26.3, is visual-only and skipped)
+Sejuani|NONE|NONE|NONE|no 2026 changes listed
+Elise|26.19|BUFF|Spider Queen base damage|Base damage increased to 14 to 44 for 4 from 12 to 42 for 4.
+Elise|26.19|BUFF|Skittering Frenzy active bonus attack speed|Active bonus attack speed increased to 70 to 130% from 60 to 120%.
+Elise|26.12|BUGFIX|Cocoon ability haste|Bug Fix: Fixed a bug where it gained ability haste from Imperial Mandate Control passive.
+Elise|26.12|BUGFIX|Human Form death animation|Bug Fix: Fixed a bug where her human form death animation was played when she died in Spider form.
+Elise|26.11|BUGFIX|Rappel|Bug Fix: Fixed a bug where she would retain the Rappel ability if she died during the ability cast.
+Elise|26.8|ADJUST|General rescripts|Some abilities rescripted.
+Elise|26.1|MIXED|Neurotoxin monster damage cap|Monster damage cap reduced to 65 to 145 from 75 to 175. New Effect: Monster damage cap now scales with 90% AP.
+Elise|26.1|MIXED|Venomous Bite monster damage cap|Monster damage cap reduced to 65 to 145 from 75 to 175. New Effect: Monster damage cap now scales with 90% AP.
+Darius|26.24|NERF|Hemorrhage bleed AD ratio|Total bleed bonus AD ratio per stack reduced to 25% bonus AD from 30% AD.
+Darius|26.21|BUFF|Decimate cooldown|Cooldown reduced to 9 to 4 seconds from 9 to 5.
+Darius|26.4|BUFF|Hemorrhage monster damage|Monster damage increased to 250% from 200%.
+Trundle|26.17|BUFF|Frozen Domain bonus attack speed|Bonus attack speed increased to 30 to 110% from 30 to 90%.
+Trundle|26.3|BUFF|base stats|Armor growth increased to 4.5 from 3.9. Attack damage growth increased 4.5 from 4.

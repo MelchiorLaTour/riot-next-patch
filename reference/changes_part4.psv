@@ -1,0 +1,77 @@
+Jax|26.12|BUFF|Leap Strike mana cost|Mana cost reduced to 50 from 65.
+Jax|26.12|BUFF|Counter Strike min health ratio|Minimum health ratio increased to 4% of target's maximum health from 3.5%.
+Jax|26.12|BUFF|Counter Strike max health ratio|Maximum health ratio increased to 8% of target's maximum health from 7%.
+Jax|26.1|BUFF|Relentless Assault attack speed|New Effect: Now gains an additional 1.5% attack speed per stack at level 19.
+Sion|26.8|BUGFIX|Soul Furnace tooltip|Tooltip now denotes the health per stack in green.
+Sion|26.13|NERF|Q minimum base damage|Minimum base damage reduced to 30 / 45 / 60 / 75 / 90 from 40 / 60 / 80 / 100 / 120.
+Sion|26.13|NERF|W mana cost|Mana cost increased to 75 / 80 / 85 / 90 / 95 from 65 / 70 / 75 / 80 / 85.
+Sion|26.21|BUFF|base health growth|Health growth increased to 95 from 87.
+Sion|26.21|BUFF|R base damage modifier|Base damage modifier increased to 0% – 200% (based on channel time) from 0% – 166.67%.
+Sion|26.21|BUFF|R maximum base damage|Maximum base damage increased to 450 / 900 / 1350 from 400 / 800 / 1200.
+Sion|26.21|BUFF|R bonus AD modifier|Bonus AD modifier increased to 0% – 200% (based on channel time) from 0% – 100%.
+Sion|26.21|BUFF|R maximum bonus AD ratio|Maximum bonus AD ratio increased to 120% bonus AD from 80%.
+Sion|26.21|BUGFIX|R tooltip bonus AD ratios|Tooltip now displays the correct minimum and maximum bonus AD ratios (40-120%).
+Karthus|NONE|NONE|NONE|no 2026 changes listed
+Nidalee|26.21|BUGFIX|spell shield interaction|Fixed a bug where the damage could go through spell shields at max range.
+Nidalee|26.21|NERF|base damage|Base damage reduced to 50 / 90 / 130 / 170 from 55 / 100 / 145 / 190.
+Nidalee|26.21|NERF|bonus attack speed|Bonus attack speed reduced to 20 / 30 / 40 / 50 / 60% from 30 / 40 / 50 / 60 / 70%.
+Ivern|26.24|BUFF|AP ratio|AP ratio increased to 80% AP from 70% AP.
+Ivern|26.24|BUFF|passive on-hit base damage|Passive on-hit base damage increased to 20 / 30 / 40 / 50 / 60 from 20 / 27.5 / 35 / 42.5 / 50.
+Ivern|26.24|BUFF|passive on-hit AP ratio|Passive on-hit AP ratio increased to 30% AP from 20% AP.
+Ivern|26.24|NERF|base shield|Base shield reduced to 75 / 110 / 145 / 180 / 215 from 75 / 115 / 155 / 195 / 235.
+Ivern|26.24|BUFF|AP ratio|AP ratio increased to 60% AP from 50% AP.
+Ivern|26.6|BUGFIX|shield damage counting|Fixed a bug that caused the shield damage to count towards Samira's Daredevil Impulse.
+Ivern|26.1|BUGFIX|burst vs spell shield|Burst no longer fails to destroy spell shield.
+Taliyah|26.21|BUFF|Unraveled Earth initial base damage|Initial base damage increased to 70 / 115 / 160 / 205 / 250 from 60 / 105 / 150 / 195 / 240.
+Taliyah|26.21|BUFF|Unraveled Earth initial AP ratio|Initial AP ratio increased to 70% AP from 60% AP.
+Taliyah|26.21|BUFF|Unraveled Earth detonation damage|Detonation base damage increased to 30 / 45 / 60 / 75 / 90 from 25 / 40 / 55 / 70 / 85.
+Taliyah|26.19|BUGFIX|Seismic Shove terrain hitbox|Bug Fix: Fixed a bug where the terrain was smaller than the hitbox.
+Taliyah|26.10|BUGFIX|Weaver's Wall endpoint collision|Bug Fix: Fixed a bug where it may leave units with collision at its endpoint.
+Taliyah|26.9|BUFF|Threaded Volley base damage|Base damage increased to 55 / 72.5 / 90 / 107.5 / 125 from 50 / 67.5 / 85 / 102.5 / 120.
+Taliyah|26.9|NERF|Threaded Volley monster damage|Bonus monster damage reduced to 20 / 25 / 30 / 35 / 40 from 23 / 28 / 33 / 38 / 43.
+Taliyah|26.5|NERF|Threaded Volley base damage|Base damage reduced to 50 / 67.5 / 85 / 102.5 / 120 from 55 / 72.5 / 90 / 107.5 / 125.
+Taliyah|26.5|BUFF|Threaded Volley monster damage|Bonus monster damage increased to 23 / 28 / 33 / 38 / 43 from 20 / 25 / 30 / 35 / 40.
+Taliyah|26.2|BUFF|Threaded Volley monster damage|Bonus monster damage increased to 20 / 25 / 30 / 35 / 40 from 20 at all ranks.
+Taliyah|26.2|BUFF|Unraveled Earth monster damage|Monster damage increased to 225% from 190%.
+Jayce|26.17|BUGFIX|Shock Blast enhanced display|Fixed a bug where the enhanced damage was not properly displayed as enhanced damage.
+Jayce|26.14|NERF|Hextech Capacitor bonus speed|Bonus movement speed reduced to 30 from 40.
+Jayce|26.14|NERF|Transform Mercury Hammer base resistances|Base resistances reduced to 5 / 12 / 19 / 26 (based on level) from 5 / 15 / 25 / 35 (based on level).
+Jayce|26.9|BUGFIX|To the Skies! extended tooltip|Extended tooltip no longer additionally displays To the Skies!'s tooltip above it.
+Jayce|26.3|BUFF|To the Skies! base damage|Base damage increased to 60 / 110 / 160 / 210 / 260 / 310 from 60 / 105 / 150 / 195 / 240 / 285.
+Jayce|26.3|NERF|To the Skies! monster damage|Bonus monster damage reduced to 10 from 25.
+Jayce|26.3|NERF|Shock Blast base damage|Base damage reduced to 80 / 121 / 162 / 203 / 244 / 285 from 80 / 126 / 172 / 218 / 264 / 310.
+Jayce|26.3|NERF|Shock Blast bonus AD ratio|Bonus AD ratio reduced to 130% bonus AD from 140%.
+Jayce|26.3|NERF|Shock Blast monster damage|Bonus monster damage reduced to 10 from 25.
+Jayce|26.3|BUFF|Transform Mercury Cannon resistance reduction|Resistance reduction increased to 20% / 25% / 30% / 35% (based on level) from 10% / 15% / 20% / 25% (based on level).
+Jayce|26.2|NERF|To the Skies! monster damage|Bonus monster damage reduced to 25 from 50.
+Jayce|26.2|NERF|Shock Blast monster damage|Bonus monster damage reduced to 25 from 50.
+Zyra|26.21|BUFF|Rampant Growth recharge time|Recharge time reduced to 16 / 14.5 / 13 / 11.5 / 10 seconds from 18 / 16 / 14 / 12 / 10.
+Zyra|26.8|NERF|Rampant Growth level 1 unlock|New Effect: Can no longer be learnt at level 1.
+Rek'Sai|26.13|NERF|Furious Bite base damage|Base damage reduced to 70 / 95 / 120 / 145 / 170 from 80 / 108 / 136 / 164 / 192.
+Rek'Sai|26.13|NERF|Furious Bite bonus AD ratio|Bonus AD ratio reduced to 60% bonus AD from 64%.
+Rek'Sai|26.13|NERF|Furious Bite max Fury modifier|Maximum Fury damage modifier reduced to 120% from 125%.
+Rek'Sai|26.13|NERF|Furious Bite increased base damage|Increased base damage reduced to 84 / 114 / 144 / 174 / 204 from 100 / 135 / 170 / 205 / 240.
+Rek'Sai|26.13|NERF|Furious Bite increased AD ratio|Increased bonus AD ratio reduced to 72% bonus AD from 80%.
+Rek'Sai|26.5|BUGFIX|Void Rush cast failure|Bug Fix: Fixed a bug where it could fail to complete its cast if enemies Flashed into fog of war at the same time...
+Gwen|26.16|BUFF|A Thousand Cuts healing|Post-mitigation damage healing against champions increased to 67% from 50%.
+Gwen|26.16|BUFF|A Thousand Cuts healing|Maximum base healing against champions increased to 12 – 40 (based on level) from 10 – 25 (based on level).
+Gwen|26.16|BUFF|A Thousand Cuts AP ratio|Maximum AP ratio healing against champions 7% AP from 6.5% AP.
+Gwen|26.12|BUFF|Snip Snip! base damage|Base damage per snip increased to 10 / 14 / 18 / 22 / 26 from 10 / 13.5 / 17 / 20.5 / 24.
+Gwen|26.12|BUFF|Skip 'n Slash attack speed|Bonus attack speed increased to 30 / 42.5 / 55 / 67.5 / 80% from 20 / 35 / 50 / 65 / 80%.
+Gwen|26.9|BUGFIX|Skip 'n Slash attack reset|Bug Fix: Now properly counts as an attack reset for Hail of Blades.
+Gwen|26.4|NERF|Snip Snip! base damage|Base damage per snip reduced to 10 / 13.5 / 17 / 20.5 / 24 from 10 / 15 / 20 / 25 / 30.
+Gwen|26.4|BUFF|Snip Snip! minion damage|Minion damage increased to 80% from 75%.
+Gwen|26.4|NERF|Needlework base damage|Base damage per needle reduced to 30 / 50 / 70 from 35 / 65 / 95.
+Gwen|26.2|NERF|A Thousand Cuts monster cap|Base monster damage cap reduced to 3 from 5.
+Gwen|26.2|NERF|A Thousand Cuts monster AP ratio|Monster damage cap AP ratio reduced to 5% AP from 10% AP.
+Dr. Mundo|26.8|NERF|Infected Bonesaw monster damage cap|Monster damage cap reduced to 250 / 325 / 400 / 475 / 550 from 300 / 375 / 450 / 525 / 600.
+Dr. Mundo|26.8|NERF|Blunt Force Trauma monster damage|Monster damage reduced to 140% from 200%.
+Pantheon|NONE|NONE|NONE|no 2026 changes listed
+Teemo|26.11|NERF|armor growth|Armor growth reduced to 4.5 from 4.95.
+Teemo|26.11|NERF|on-hit AD ratio|On-hit damage bonus AD ratio reduced to 5% bonus AD from 10% bonus AD.
+Teemo|26.11|NERF|poison tick AD ratio|Poison damage per tick bonus AD ratio reduced to 2.5% bonus AD from 5% bonus AD.
+Teemo|26.9|ADJUST|on-hit application|Undocumented / New Effect: Is now applied as an on-hit effect.
+Teemo|26.9|ADJUST|on-hit AD scaling|New Effect: On-hit damage now scales with 10% bonus AD.
+Teemo|26.9|ADJUST|poison tick AD scaling|New Effect: Poison damage per tick now scales with 5% bonus AD.
+Teemo|26.4|BUFF|monster damage|Monster damage increased to 160% from 145%.
+Teemo|26.2|BUGFIX|blind vs Ferocity|Fixed a bug that caused the blind to not cause Rengar's Ferocity empowered attacks to be consumed on use.

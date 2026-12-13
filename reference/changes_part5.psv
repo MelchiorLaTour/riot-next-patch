@@ -1,0 +1,82 @@
+Skarner|26.6|BUFF|Shattered Earth health ratio|Target's health ratio increased to 11% of target's maximum health from 9%.
+Skarner|26.6|BUFF|Upheaval mana cost|Mana cost reduced to 30 from 45.
+Skarner|26.1|ADJUST|Shattered Earth new effect|New Effect: Attacks are now special-cased to generate a stack of Spear of Shojin's Focused Will.
+Ambessa|26.20|NERF|Drakehound's Step base damage|Base damage reduced to 5 – 25 (based on level) from 5 – 30 (based on level).
+Ambessa|26.20|NERF|Drakehound's Step bonus AD ratio|Bonus AD ratio reduced to 20% bonus AD from 25%.
+Ambessa|26.16|BUGFIX|omnivamp on turrets|General (omnivamp): Bug Fix: Fixed a bug where her omnivamp would apply on turrets when driving Rift Herald into them.
+Ambessa|26.10|BUFF|Cunning Sweep health ratio|Target's health ratio increased to 2 / 2.25 / 2.5 / 2.75 / 3% of target's maximum health from 1 / 1.5 / 2 / 2.5 / 3%.
+Ambessa|26.10|NERF|Cunning Sweep bonus monster damage|Bonus monster damage reduced to 75 from 125.
+Ambessa|26.10|BUFF|Sundering Slam health ratio|Target's health ratio increased to 2 / 2.25 / 2.5 / 2.75 / 3% of target's maximum health from 1 / 1.5 / 2 / 2.5 / 3%.
+Ambessa|26.10|NERF|Sundering Slam bonus monster damage|Bonus monster damage reduced to 75 from 150.
+Ambessa|26.10|BUFF|Public Execution ability healing|Ability healing increased to 15 / 17.5 / 20% from 10 / 12.5 / 15%.
+Ambessa|26.10|NERF|Public Execution monster healing|Monster healing reduced to 25% from 40%.
+Ambessa|26.10|BUGFIX|Public Execution spell shield|Undocumented / Bug Fix: Once again interacts with spell shield.
+Ambessa|26.9|NERF|Public Execution cast time|Cast time increased to 0.7 seconds from 0.55.
+Ambessa|26.9|BUGFIX|Public Execution spell shield|Undocumented / Bug: No longer interacts with spell shield.
+Ambessa|26.4|NERF|Cunning Sweep bonus monster damage|Bonus monster damage reduced to 125 from 150.
+Zaahen|26.22|BUFF|The Darkin Glaive cooldown|Cooldown reduced to 8 / 7.5 / 7 / 6.5 / 6 seconds from 10 / 9 / 8 / 7 / 6.
+Zaahen|26.21|BUGFIX|The Darkin Glaive revive damage|Bug Fix: Damage now applies if he goes into revive mid-strike.
+Zaahen|26.18|ADJUST|The Darkin Glaive resurrection cooldown|New Effect: If the ability is active, it is now placed on cooldown immediately upon being put in resurrection.
+Zaahen|26.18|BUFF|The Darkin Glaive recast base damage|Recast base damage increased to 30 / 60 / 90 / 120 / 150 from 25 / 50 / 75 / 100 / 125.
+Zaahen|26.13|BUFF|Dreaded Return cooldown|Cooldown reduced to 14 / 13.5 / 13 / 12.5 / 12 seconds from 16 / 15 / 14 / 13 / 12.
+Zaahen|26.6|NERF|Dreaded Return second hit base damage|Second hit base damage reduced to 30 / 50 / 70 / 90 / 110 from 40 / 60 / 80 / 100 / 120.
+Zaahen|26.6|NERF|Dreaded Return second hit bonus AD ratio|Second hit bonus AD ratio reduced to 30% bonus AD from 50%.
+Zaahen|26.6|NERF|Aureate Rush bonus monster damage|Bonus monster damage reduced to 50 from 75.
+Zaahen|26.3|BUFF|The Darkin Glaive monster damage|Monster damage increased to 200% from 175%.
+Zaahen|26.3|BUFF|Aureate Rush bonus monster damage|Bonus monster damage increased to 75 from 50.
+Zed|26.10|NERF|Contempt for the Weak health ratio|Target's health ratio reduced to 5% / 7.5% / 10% (based on level) of target's maximum health from 6% / 8% / 10% (based on level).
+Zed|26.10|NERF|Shadow Slash base damage|Base damage reduced to 70 / 92.5 / 115 / 137.5 / 160 from 70 / 95 / 120 / 145 / 170.
+Zed|26.10|NERF|Shadow Slash bonus AD ratio|Bonus AD ratio reduced to 70% bonus AD from 80%.
+Zed|26.3|BUFF|Contempt for the Weak monster damage|Monster damage increased to 75% from 50%. (February 6th Hotfix)
+Zed|26.3|BUFF|Contempt for the Weak epic monster cap|Epic monster damage cap increased to 175 from 100. (February 6th Hotfix)
+Zed|26.3|NERF|Contempt for the Weak monster damage|Monster damage reduced to 50% from 120%.
+Zed|26.3|NERF|Contempt for the Weak epic monster cap|Epic monster damage cap reduced to 100 from 300.
+Zed|26.2|NERF|Contempt for the Weak monster damage|Monster damage reduced to 120% from 180%.
+Malphite|26.9|BUGFIX|Thunderclap on-hit effects|Bug Fix: Fixed bugs that caused it to not work properly as typical on-hit effects.
+Malphite|26.2|NERF|Thunderclap monster damage|Monster damage reduced to 180% from 200%.
+Malphite|26.2|NERF|Ground Slam base damage|Base damage reduced to 60 / 95 / 130 / 165 / 200 from 80 / 120 / 160 / 200 / 240.
+Malphite|26.2|NERF|Ground Slam mana cost|Mana cost increased to 50 / 55 / 60 / 65 / 70 from 50 at all ranks.
+Malphite|26.2|NERF|Unstoppable Force cooldown|Cooldown increased to 130 / 115 / 100 seconds from 130 / 105 / 80.
+Quinn|26.22|BUGFIX|Behind Enemy Lines recall damage|Bug Fix: Fixed a bug where it will deal double the damage when she gains from recalling or respawning.
+Quinn|26.16|BUFF|base magic resistance|Base magic resistance increased to 33 from 30.
+Quinn|26.16|NERF|magic resistance growth|Magic resistance growth reduced to 1.1 from 1.3.
+Quinn|26.11|BUFF|Harrier bonus monster damage|Bonus monster damage increased to 75 from 50.
+Quinn|26.11|ADJUST|Harrier mark rename|Mark renamed to Harrier from Vulnerable.
+Quinn|26.11|BUFF|Blinding Assault monster damage|Monster damage increased to 200% from 150%.
+Quinn|26.10|BUFF|Harrier bonus physical damage vs monsters|New Effect: Now deals 50 bonus physical damage against monsters.
+Quinn|26.10|BUFF|Blinding Assault monster damage|Monster damage increased to 150% from 100%.
+Quinn|26.10|BUFF|Behind Enemy Lines mana cost|Mana cost reduced to 50 / 25 / 0 from 100 / 50 / 0.
+Quinn|26.9|BUGFIX|Vault attack reset|Bug Fix: Now properly counts as an attack reset for Hail of Blades.
+Quinn|26.1|BUFF|attack damage growth|Attack damage growth increased to 3.2 from 2.7. (January 9th Hotfix)
+Quinn|26.1|BUFF|Harrier cooldown|Cooldown reduced to 7 – 2.56 (based on critical strike chance) seconds from 8 – 2.93 (based on critical strike chance). (January 9th Hotfix)
+Quinn|26.1|BUFF|Harrier base damage|Base damage increased to 15 – 120 (based on level) from 10 – 95 (based on level).
+Quinn|26.1|ADJUST|Harrier AD ratio|AD ratio changed to 40% bonus AD at all levels from 16% – 50% (based on level) total AD.
+Tryndamere|26.6|BUFF|attack speed ratio|Attack speed ratio increased to 0.725 from 0.694.
+Tryndamere|26.3|BUFF|attack damage growth|Attack damage growth increased 4.5 from 4.
+Tryndamere|26.1|BUFF|Mocking Shout slow duration|Slow duration increased to 3.25 seconds from 2.5. (January 9th Hotfix)
+Tryndamere|26.1|BUFF|Spinning Slash base damage|Base damage increased to 80 / 120 / 160 / 200 / 240 from 70 / 105 / 140 / 175 / 210. (January 9th Hotfix)
+Tryndamere|26.1|ADJUST|Bloodlust bonus attack damage|Gain 0.22 / 0.39 / 0.56 / 0.72 / 0.89 per 1% missing health, up to 20 / 35 / 50 / 65 / 80 at 90% missing health.
+Tryndamere|26.1|NERF|Mocking Shout slow|Slow reduced to 30 / 35 / 40 / 45 / 50% from 30 / 37.5 / 45 / 52.5 / 60%.
+Tryndamere|26.1|NERF|Mocking Shout slow duration|Slow duration reduced to 2.5 seconds from 4.
+Tryndamere|26.1|ADJUST|Mocking Shout slow trigger|Slow is now applied and re-applied at any point enemies affected by Mocking Shout's debuff are facing away from Tryndamere
+Tryndamere|26.1|MIXED|Spinning Slash base damage|Base damage changed to 70 / 105 / 140 / 175 / 210 from 75 / 105 / 135 / 165 / 195.
+Tryndamere|26.1|NERF|Spinning Slash bonus AD ratio|Bonus AD ratio reduced to 100% bonus AD from 130%.
+Mordekaiser|26.20|BUFF|Obliterate base damage|Base damage increased to 0 – 63 (based on level) from 0 – 45 (based on level).
+Mordekaiser|26.20|BUFF|Realm of Death cooldown|Cooldown reduced to 120 / 110 / 100 seconds from 140 / 120 / 100.
+Mordekaiser|26.16|ADJUST|Death's Grasp tooltip|Tooltip now mentions the magic penetration granted.
+Mordekaiser|26.16|ADJUST|Realm of Death immobilizing tag|Removed: No longer has the `Trait_ImmobilizingCCSpell` tag.
+Mordekaiser|26.15|BUFF|Death's Grasp cooldown|Cooldown reduced to 16 / 14 / 12 / 10 / 8 seconds from 18 / 16 / 14 / 12 / 10.
+Mordekaiser|26.15|NERF|Realm of Death stat steal|Stat steal reduced to 10% from 13%.
+Mordekaiser|26.15|BUGFIX|Realm of Death max health reduction|Bug Fix: Inverted the order of operations for the maximum health reduction to prevent the ability from dealing up to double...
+Mordekaiser|26.14|BUFF|Death's Grasp base damage|Base damage increased to 60 / 80 / 100 / 120 / 140 from 60 / 75 / 90 / 105 / 120.
+Mordekaiser|26.14|BUFF|Death's Grasp AP ratio|AP ratio increased to 45% AP from 40% AP.
+Mordekaiser|26.14|BUFF|Realm of Death stat steal|Stat steal increased to 13% from 10%.
+Mordekaiser|26.12|ADJUST|Realm of Death immobilizing tag|Undocumented / New Effect: Now has the `Trait_ImmobilizingCCSpell` tag.
+Mordekaiser|26.11|ADJUST|Realm of Death immobilizing tag|Undocumented / Removed: No longer has the `Trait_ImmobilizingCCSpell` tag.
+Mordekaiser|26.9|ADJUST|Death's Grasp tooltip|Undocumented / Removed: Tooltip no longer mentions the magic penetration granted.
+Mordekaiser|26.4|BUGFIX|Darkness Rise cast instance|Undocumented / Bug Fix: Fixed an issue that caused Darkness Rise's cast instance to restart when entering or leaving the Death Realm...
+Aatrox|26.19|BUFF|Infernal Chains cooldown|Cooldown reduced to 18 / 16.5 / 15 / 13.5 / 12 seconds from 20 / 18 / 16 / 14 / 12.
+Aatrox|26.19|BUFF|Umbral Dash heal ratio|Heal health ratio increased to 1.3% per 100 bonus health from 1.1%.
+Aatrox|26.12|BUFF|The Darkin Blade sweetspot bonus damage|Sweetspot bonus damage increased to 75% from 70%.
+Aatrox|26.2|BUFF|Deathbringer Stance health ratio|Health ratio increased to 4% – 10% (based on level) of target's maximum health from 4% – 8% (based on level).
+Aatrox|26.2|BUFF|The Darkin Blade bonus monster damage|Bonus monster damage increased to 25 from 15.
