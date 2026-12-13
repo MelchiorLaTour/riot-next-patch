@@ -4,7 +4,7 @@ Runs on GitHub Actions (see .github/workflows/collect.yml), never on a laptop.
 Each run: seed players from every rank tier (league-v4, NA), pull their queue-420 games
 from one patch window at a time, skip anything already in match_log, drop remakes and games
 outside the pinned patches, write jungler / ban / match rows to BigQuery, and stop at the
-time budget or once every tier x patch cell has TARGET matches. Raw match files are never stored.
+time budget or once every tier x patch cell has its TARGETS count. Raw match files are never stored.
 
 Env: RIOT_API_KEY, GCP_PROJECT (GitHub secrets), RUN_HOURS (optional time budget).
 """
@@ -27,13 +27,36 @@ LEAGUE = "https://na1.api.riotgames.com/lol/league/v4"
 TIERS = ["IRON", "BRONZE", "SILVER", "GOLD", "PLATINUM", "EMERALD", "DIAMOND", "MASTER+"]
 IDS_PER_PLAYER = 5
 FLUSH_EVERY = 200
-TARGET = 750  # matches per tier x patch: 3,000 per tier, 24,000 in total
-# Pinned so the study never absorbs the patch it is designing (26.24). Window dates are
-# approximate; patch_of() still checks every game.
-WINDOWS = {"26.20": (datetime(2026, 10, 7), datetime(2026, 10, 21)),
-           "26.21": (datetime(2026, 10, 21), datetime(2026, 11, 4)),
-           "26.22": (datetime(2026, 11, 4), datetime(2026, 11, 18)),
-           "26.23": (datetime(2026, 11, 18), datetime(2026, 12, 9))}
+# Release dates are in reference/patch_dates.csv (from the LoL wiki). A window runs from one release to the next.
+RELEASES = """26.1 2026-01-08
+26.2 2026-01-22
+26.3 2026-02-04
+26.4 2026-02-18
+26.5 2026-03-04
+26.6 2026-03-18
+26.7 2026-04-01
+26.8 2026-04-14
+26.9 2026-04-29
+26.10 2026-05-13
+26.11 2026-05-28
+26.12 2026-06-10
+26.13 2026-06-24
+26.14 2026-07-15
+26.15 2026-07-29
+26.16 2026-08-12
+26.17 2026-08-26
+26.18 2026-09-10
+26.19 2026-09-23
+26.20 2026-10-07
+26.21 2026-10-21
+26.22 2026-11-04
+26.23 2026-11-18
+26.24 2026-12-08""".split("\n")
+_dates = [(r.split()[0], datetime.strptime(r.split()[1], "%Y-%m-%d")) for r in RELEASES]
+# Patches 26.1-26.23 only: 26.24 is the patch we design, so it is never collected.
+WINDOWS = {p: (d, _dates[i + 1][1]) for i, (p, d) in enumerate(_dates[:-1])}
+# Matches wanted per tier x patch. 26.20-26.23 are done (750); the 2026 history is lighter.
+TARGETS = {p: 750 if p in ("26.20", "26.21", "26.22", "26.23") else 300 for p in WINDOWS}
 PACE = 1.25  # personal key: 100 requests / 2 minutes
 START = time.time()
 calls = 0
@@ -113,7 +136,7 @@ def main():
 
     pools = {t: [] for t in TIERS}
     def full():
-        return all(count.get(("Master+" if t == "MASTER+" else t.title(), p), 0) >= TARGET
+        return all(count.get(("Master+" if t == "MASTER+" else t.title(), p), 0) >= TARGETS[p]
                    for t in TIERS for p in WINDOWS)
 
     while time.time() - START < BUDGET and not full():
@@ -121,7 +144,7 @@ def main():
             if time.time() - START >= BUDGET:
                 break
             label = "Master+" if tier == "MASTER+" else tier.title()
-            short = [p for p in WINDOWS if count.get((label, p), 0) < TARGET]
+            short = [p for p in WINDOWS if count.get((label, p), 0) < TARGETS[p]]
             if not short:
                 continue
             patch = min(short, key=lambda p: count.get((label, p), 0))  # fill the emptiest cell
