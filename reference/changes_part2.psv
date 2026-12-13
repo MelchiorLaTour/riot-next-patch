@@ -1,0 +1,155 @@
+Kha'Zix|26.19|BUFF|Unseen Threat base damage|Base damage increased to 22 – 141 (based on level) from 17 – 136 (based on level).
+Kha'Zix|26.19|BUFF|Evolved Spike Racks slow duration|Slow duration increased to 2.25 seconds from 2.
+Kha'Zix|26.19|BUFF|Evolved Wings bonus range|Bonus range increased to 300 from 200.
+Kha'Zix|26.5|NERF|movement speed|Movement speed reduced to 345 from 350.
+Kha'Zix|26.5|NERF|Taste Their Fear bonus AD ratio|Bonus AD ratio reduced to 105% bonus AD from 110%.
+Nocturne|26.24|BUFF|attack damage growth|Attack damage growth increased to 3 from 2.6.
+Nocturne|26.24|BUFF|armor growth|Armor growth increased to 4.6 from 4.2.
+Nocturne|26.24|BUFF|magic resistance growth|Magic resistance growth increased to 2.05 from 1.55.
+Nocturne|26.19|NERF|Paranoia cooldown|Cooldown increased to 160 / 130 / 100 seconds from 140 / 115 / 90.
+Nocturne|26.17|NERF|base armor|Base armor reduced to 36 from 38.
+Nocturne|26.17|NERF|base health|Base health reduced to 640 from 655.
+Nocturne|26.12|NERF|Duskbringer base damage|Base damage reduced to 65 / 105 / 145 / 185 / 225 from 65 / 110 / 155 / 200 / 245.
+Nocturne|26.5|BUFF|Umbra Blades cooldown|Cooldown reduced to 12 seconds from 13.
+Nocturne|26.5|BUFF|Duskbringer bonus movement speed|Bonus movement speed increased to 20 / 25 / 30 / 35 / 40% from 15 / 20 / 25 / 30 / 35%.
+Shaco|26.24|NERF|Backstab base damage|Base damage reduced to 15 – 30 (based on level) from 15 – 50 (based on level).
+Shaco|26.24|ADJUST|Backstab AD scaling|New Effect: Backstab damage now scales with 10% bonus AD.
+Shaco|26.24|NERF|Jack in the Box multi-target AP ratio|Multi-target AP ratio reduced to 10% AP from 12% AP.
+Shaco|26.24|NERF|Jack in the Box single-target AP ratio|Single-target AP ratio reduced to 15% AP from 18% AP.
+Shaco|26.11|BUGFIX|Deceive stealth|Bug Fix: Fixed a bug where he would break stealth after cancelling a basic attack during Deceive.
+Shaco|26.1|NERF|Backstab bonus AD ratio|Bonus AD ratio reduced to 20% bonus AD from 25%.
+Shaco|26.1|ADJUST|Backstab critical damage formula|Backstab bonus damage formula now modifies critical damage to 60% effectiveness instead of calculating 155% base (+ 100% bonus critical damage) of original damage.
+Shaco|26.1|BUFF|Backstab base damage|Base Backstab damage increased to 160% from 155%.
+Amumu|NONE|NONE|NONE|no 2026 changes listed
+Vi|26.23|BUFF|Relentless Force base damage|Base damage increased to 10 / 35 / 60 / 85 / 110 from 10 / 30 / 50 / 70 / 90.
+Vi|26.19|NERF|base attack damage|Base attack damage reduced to 61 from 63.
+Vi|26.19|BUFF|attack damage growth|Attack damage growth increased to 3.9 from 3.5.
+Vi|26.19|NERF|Blast Shield health ratio|Health ratio reduced to 10% maximum health from 12%.
+Vi|26.3|BUFF|health growth|Health growth increased to 105 from 99.
+Vi|26.3|BUFF|attack damage growth|Attack damage growth increased to 3.5 from 3.
+Sylas|26.20|BUGFIX|Hijack Nautilus Depth Charge fizzle|Bug Fix: Fixed a bug where Nautilus' Depth Charge could fizzle after Sylas lost vision of the target.
+Sylas|26.15|NERF|Chain Lash first lash base damage|First lash base damage reduced to 40 / 60 / 80 / 100 / 120 from 40 / 65 / 90 / 115 / 140.
+Sylas|26.15|NERF|Chain Lash first lash AP ratio|First lash AP ratio reduced to 40% AP from 45% AP.
+Sylas|26.12|BUFF|Chain Lash initial base damage|Initial base damage increased to 40 / 65 / 90 / 115 / 140 from 40 / 60 / 80 / 100 / 120.
+Sylas|26.12|BUFF|Chain Lash initial AP ratio|Initial AP ratio increased to 45% AP from 40% AP.
+Sylas|26.12|BUFF|Kingslayer minimum heal AP ratio|Minimum heal AP ratio increased to 30% AP from 20% AP.
+Sylas|26.11|BUGFIX|Hijack polymorph respawn|Bug Fix: Fixed a bug where he respawns as Shyvana in Dragon Form when dying while polymorphed.
+Sylas|26.10|BUGFIX|Hijack Frozen Tomb fizzle|Bug Fix: Fixed a bug where stolen Lissandra's Frozen Tomb had a chance to fizzle (the bullet continues to say it could fizzle when cast alongside a movement spell).
+Sylas|26.10|BUGFIX|Hijack Fury after Dragon's Descent|Bug Fix: Fixed a bug where he may have less Fury than expected after casting Shyvana's Dragon's Descent.
+Rengar|26.21|BUGFIX|Thrill of the Hunt camouflage duration|Undocumented/Bug Fix: Camouflage no longer ends early at about 14 seconds into its duration, as seen by enemies. Pre-V26.01 behavior is restored.
+Rengar|26.11|BUGFIX|Unseen Predator basic cooldown refresh|Bug Fix: Casting empowered abilities no longer refreshes the cooldowns of basic abilities.
+Rengar|26.4|BUGFIX|Unseen Predator passive duration|Bug Fix: Fixed a bug preventing attacks from extending the passive duration.
+Rengar|26.4|MIXED|Savagery base damage|Base damage changed to 20/55/90/125/160 (previously 30/60/90/120/150).
+Rengar|26.4|MIXED|Savagery AD ratio|AD ratio changed to 5% at all ranks (previously 0/3.75/7.5/11.25/15%).
+Rengar|26.4|BUFF|Empowered Savagery base damage|Empowered base damage changed to 35-260 by level (previously 30-255).
+Rengar|26.4|NERF|Empowered Savagery AD ratio|Empowered AD ratio reduced to 20% (previously 30%).
+Rengar|26.3|BUGFIX|Unseen Predator empowered buff leap|Bug Fix: Leaping just before Savagery's empowered buff times out now extends its duration until the attack finishes.
+Rengar|26.3|BUFF|Unseen Predator out-of-combat Ferocity timer|Undocumented: Out-of-combat Ferocity timer from casting reduced to 1 second (previously 1.5).
+Rengar|26.3|BUGFIX|Unseen Predator leap without hit|Bug Fix: Starting a leap without hitting no longer loses all Ferocity stacks.
+Rengar|26.3|ADJUST|Ferocity preservation timer|Reverted V26.01 change: Ferocity preservation duration starts as before V26.01, not based on combat status.
+Rengar|26.3|NERF|Savagery attack speed buff attacks|Bug Fix: Attack speed buff is consumed after 2 attacks (previously 3).
+Rengar|26.3|BUGFIX|Savagery damage tag|Bug Fix: Damage is tagged as basic damage rather than only proc, so Plated Steelcaps reduces it. It also grants an extra Black Cleaver stack.
+Rengar|26.3|BUGFIX|Thrill of the Hunt leap delay|Bug Fix: Leap no longer delayed by up to 0.325 seconds when casting R or flashing during R.
+Rengar|26.2|BUGFIX|Unseen Predator leap mechanics|Bug Fix: Leaping onto a Blast Cone no longer sometimes knocks Rengar straight up.
+Rengar|26.2|BUGFIX|Unseen Predator leap damage Axiom Arcanist|Bug Fix: Ultimate leap damage is no longer increased by Axiom Arcanist, except for Thrill of the Hunt's leap damage.
+Rengar|26.2|BUGFIX|Savagery basic attack reset and tower damage|Bug Fix: Basic attack reset is consistent. Bug Fix: Damage to towers is corrected.
+Rengar|26.2|BUGFIX|Empowered Savagery on-hit attack speed|Bug Fix: Empowered Q grants attack speed on-hit rather than on cast.
+Rengar|26.2|BUGFIX|Bola Strike Ferocity timeout|Bug Fix: Ferocity no longer sometimes times out when the ability has landed.
+Rengar|26.2|BUGFIX|Thrill of the Hunt melee Ferocity and damage scaling|Bug Fix: Melee attacks grant Ferocity consistently. Bug Fix: Damage no longer scales with the attacked champion's AD.
+Rengar|26.1|ADJUST|all abilities rescript|General: All abilities rescripted.
+Rengar|26.1|ADJUST|Unseen Predator leap start/end|Bug Fix/New Effect: Leap start counts as a basic attack, triggering on-attack effects and placing the attack timer on cooldown. Leap end now triggers damage and on-hit effects.
+Rengar|26.1|ADJUST|Ferocity cooldown trigger|Undocumented: Ferocity cooldown now depends on combat instead of dealing or taking damage.
+Rengar|26.1|ADJUST|Savagery critical strike|Removed: Always critical strike on the attack. Structure damage reduction removed. Cannot crit structures. New Effect: The attack can roll for a critical strike.
+Rengar|26.1|BUFF|Savagery attack speed buff attacks|Undocumented: Attack speed buff consumed after 3 attacks (previously 2).
+Rengar|26.1|NERF|Empowered Savagery unempowered attack speed|Undocumented: No longer grants the unempowered attack speed buff on cast. Only the empowered on-hit attack speed buff is granted.
+Rengar|26.1|BUGFIX|Battle Roar grey health storage|Bug Fix: No longer stores grey health before the ability is leveled.
+Rengar|26.1|BUGFIX|Empowered Bola Strike Dr. Mundo root|Bug Fix: No longer fails to root Dr. Mundo after the first time his Goes Where He Pleases immunity triggers.
+Rengar|26.1|ADJUST|Thrill of the Hunt stealth break timing|Undocumented: Stealth breaks at the start of a melee windup instead of the end.
+Rengar|26.1|BUGFIX|Thrill of the Hunt ultimate damage amplifiers|Bug Fix: Damage amplifiers to ultimates now affect Thrill's bonus damage.
+Qiyana|26.21|NERF|Edge of Ixtal base damage|Base damage reduced to 70 / 100 / 130 / 160 / 190 from 80 / 110 / 140 / 170 / 200.
+Qiyana|26.17|BUFF|Elemental Wrath base damage|Base damage increased to 80 / 110 / 140 / 170 / 200 from 70 / 100 / 130 / 160 / 190.
+Qiyana|26.17|BUFF|Elemental Wrath bonus AD ratio|Bonus AD ratio increased to 90% bonus AD from 85%.
+Qiyana|26.17|NERF|Elemental Wrath monster damage|Monster damage reduced to 160% from 175%.
+Qiyana|26.13|BUFF|Edge of Ixtal monster damage|Monster damage increased to 175% from 155%.
+Qiyana|26.4|NERF|health growth|Health growth reduced to 115 from 121.
+Bel'Veth|26.16|NERF|health growth|Health growth reduced to 105 from 110.
+Bel'Veth|26.16|MIXED|True Form attack speed|True Form increased attack speed changed to 6 / 13 / 20% from 5 / 15 / 25%.
+Bel'Veth|26.16|BUGFIX|resource bar stack update|Bug Fix: Fixed a bug where the resource bar would incorrectly update if she hit 80 stacks while already in True Form.
+Bel'Veth|26.15|ADJUST|total attack animation|General: Total attack animation adjusted to feel better at lower attack speeds.
+Bel'Veth|26.15|NERF|base attack speed|Base attack speed reduced to 0.67 from 0.85.
+Bel'Veth|26.15|NERF|attack speed ratio|Attack speed ratio reduced to 0.67 from 0.85.
+Bel'Veth|26.15|NERF|base attack damage|Base attack damage reduced to 55 from 60.
+Bel'Veth|26.15|BUFF|basic attack damage modifier|Basic attack damage modifier increased to 100% from 75%.
+Bel'Veth|26.15|BUFF|attack cast time|Attack cast time reduced to 0.22 from 0.25.
+Bel'Veth|26.15|NERF|base armor|Base armor reduced to 28 from 32.
+Bel'Veth|26.15|BUFF|armor growth|Armor growth increased to 5 from 4.7.
+Bel'Veth|26.15|NERF|base health|Base health reduced to 580 from 610.
+Bel'Veth|26.15|BUFF|health growth|Health growth increased to 110 from 105.
+Bel'Veth|26.15|ADJUST|Death in Lavender bonus attack speed after cast|New: Bel'Veth's ability casts grant her ghosting and 20% bonus attack speed for 3 seconds, refreshing on subsequent casts.
+Bel'Veth|26.15|BUFF|Death in Lavender bonus attack speed per stack|Lavender bonus attack speed per stack changed to 0.1% – 2% (based on level) from 0.28% – 1.1% (based on level).
+Bel'Veth|26.15|MIXED|Void Surge dash speed|Base dash speed changed to 850 at all ranks from 800 / 850 / 900 / 950 / 1000.
+Bel'Veth|26.15|NERF|Void Surge cooldown|Cooldown increased to 4 / 3.25 / 2.5 / 1.75 / 1 seconds from 1 at all ranks.
+Bel'Veth|26.15|MIXED|Void Surge monster bonus damage|Monster bonus damage changed to 70 at all ranks from 55 / 65 / 75 / 85 / 95.
+Bel'Veth|26.15|BUFF|Void Surge minion damage modifier|Removed: Damage is no longer modified to 60 / 70 / 80 / 90 / 100% against minions.
+Bel'Veth|26.15|BUFF|Void Surge on-hit effectiveness|Undocumented: On-hit damage effectiveness increased to 100% from 75%.
+Bel'Veth|26.15|BUFF|Void Surge base damage and AD ratio|Base damage increased to 12 / 14 / 16 / 18 / 20 from 0 / 5 / 10 / 15 / 20. AD ratio increased to 105% AD from 100% AD.
+Bel'Veth|26.15|NERF|Void Surge attack speed to haste|Attack speed to ability haste conversion reduced to 0.2 from 0.25.
+Bel'Veth|26.15|BUFF|Above and Below base damage and AP ratio|Base damage increased to 80 / 140 / 200 / 260 / 320 from 70 / 110 / 150 / 190 / 230. AP ratio increased to 150% AP from 125% AP.
+Bel'Veth|26.15|NERF|Above and Below bonus AD scaling|Removed: Damage no longer scales with 100% bonus AD.
+Bel'Veth|26.15|NERF|Above and Below slow strength|Slow strength reduced to 30% from 50%.
+Bel'Veth|26.15|MIXED|Above and Below slow and knock-up duration|Slow duration changed to 2 seconds at all ranks from 1.25 / 1.5 / 1.75 / 2 / 2.25. Knock up duration changed to 0.6 / 0.7 / 0.8 / 0.9 / 1 seconds from 0.75 at all ranks.
+Bel'Veth|26.15|MIXED|Royal Maelstrom damage reduction|Damage reduction changed to 20 / 30 / 40 / 50 / 60% from 35 / 40 / 45 / 50 / 55%.
+Bel'Veth|26.15|BUFF|Royal Maelstrom base life steal|Base life steal increased to 20 / 25 / 30 / 35 / 40% from 20% at all ranks.
+Bel'Veth|26.15|NERF|Royal Maelstrom life steal scaling|Removed: Gained life steal no longer scales with 100% life steal.
+Bel'Veth|26.15|BUFF|Royal Maelstrom strike damage and AD ratio|Base damage per strike increased to 10 / 12 / 14 / 16 / 18 from 6 / 7 / 8 / 9 / 10. AD ratio increased to 12% AD from 8% AD.
+Bel'Veth|26.15|NERF|Royal Maelstrom missing health modifier|Missing health modifier reduced to 0% – 100% (based on target's missing health) from 0% – 300%
+Bel'Veth|26.15|MIXED|Royal Maelstrom on-hit effect modifier|On-hit effect modifier changed to 12% – 24% (based on target's missing health) from 8% – 32%
+Bel'Veth|26.15|NERF|Royal Maelstrom bonus attack speed for strike|Bonus attack speed ratio needed for 1 strike changed to 40% from 33.3%.
+Bel'Veth|26.15|MIXED|Royal Maelstrom cooldown|Cooldown changed to 24 / 21 / 18 / 15 / 12 seconds from 20 / 19 / 18 / 17 / 16.
+Bel'Veth|26.15|BUFF|Royal Maelstrom monster damage|Monster damage increased to 200% from 150%.
+Bel'Veth|26.15|BUFF|Endless Banquet passive on-hit frequency|Passive on-hit application is now on every attack instead of every other attack.
+Bel'Veth|26.15|NERF|Endless Banquet passive base damage|Passive base damage reduced to 2 / 4 / 6 from 6 / 10 / 14.
+Bel'Veth|26.15|NERF|Endless Banquet passive bonus AD ratio|Passive bonus AD ratio reduced to 3% bonus AD from 12%.
+Bel'Veth|26.15|BUFF|Endless Banquet mark expiry|Removed: The mark and stacks no longer expire upon attacking a new target.
+Bel'Veth|26.15|BUFF|Endless Banquet max epic monster stacks|Maximum epic monster stacks increased to 8 from 5. Reaching maximum stacks now takes 8 total attacks instead of 10.
+Bel'Veth|26.15|BUFF|Endless Banquet passive application requirement|Removed: Void Surge and Royal Maelstrom no longer require Bel'Veth to have attacked the target first for passive application.
+Bel'Veth|26.15|BUFF|Endless Banquet active AP ratio|Active damage AP ratio increased to 150% AP from 100% AP.
+Bel'Veth|26.15|NERF|Endless Banquet active health ratio|Active damage health ratio reduced to 20% of target's missing health from 25%.
+Bel'Veth|26.15|BUFF|True Form bonus health|True Form bonus health increased to 100 / 250 / 400 from 100 / 150 / 200.
+Bel'Veth|26.15|BUFF|True Form health ratios|True Form health bonus AD ratio increased to 150% bonus AD from 120%. True Form health AP ratio increased to 150% AP from 90% AP.
+Bel'Veth|26.15|MIXED|True Form bonus attack range|True Form bonus attack range changed to 25 / 75 / 125 from 75 at all ranks.
+Bel'Veth|26.15|MIXED|True Form total attack speed|True Form increased total attack speed changed to 5 / 15 / 25% from 10 / 15 / 20%.
+Bel'Veth|26.15|NERF|True Form movement speed|Removed: True Form no longer grants 10 / 45 / 80 bonus movement speed while out-of-combat.
+Bel'Veth|26.15|ADJUST|True Form duration|New: Both forms lasts 45s / 90s / infinite at 0 / 40 / 80 stacks. Old: True Form lasts 60 seconds, Enhanced Void Coral lasts 180 seconds.
+Bel'Veth|26.15|BUFF|Post-cast lockout|Post-cast lockout duration reduced to 0.25 seconds from 0.5.
+Bel'Veth|26.9|BUGFIX|Void Surge attack reset|Bug Fix: Now properly counts as an attack reset for Hail of Blades.
+Bel'Veth|26.3|BUFF|health growth|Health growth increased to 105 from 99.
+Bel'Veth|26.3|BUGFIX|Death in Lavender support item|Bug Fix: Fixed an issue where it would prevent the support item from properly executing minions.
+Bel'Veth|26.3|BUFF|Endless Banquet base on-hit damage|Base on-hit damage increased to 6 / 10 / 14 from 6 / 8 / 10.
+Talon|NONE|NONE|NONE|no 2026 changes listed
+Kindred|26.20|BUFF|Wolf's Frenzy monster damage|Monster damage increased to 165% from 150%.
+Kindred|26.20|ADJUST|Mounting Dread target restriction|Can no longer target small monsters. (Removed)
+Kindred|26.20|BUFF|Mounting Dread slow duration|Slow duration increased to 1.5 seconds from 1.
+Kindred|26.16|BUFF|base magic resistance|Base magic resistance increased to 33 from 30.
+Kindred|26.16|NERF|magic resistance growth|Magic resistance growth reduced to 1.1 from 1.3.
+Kindred|26.1|ADJUST|Mounting Dread pounce crit roll|Removed the critical strike roll from the pounce's base damage, which now deals a fixed 175% base damage plus 100% bonus critical damage.
+Kindred|26.1|NERF|Mounting Dread guaranteed crit on low-health targets|Removed the guaranteed critical strike on the additional damage against low-health targets, which previously depended on the target's missing health and critical strike chance.
+Kindred|26.1|ADJUST|Mounting Dread crit-based damage bonus|New effect: the pounce's total damage is increased by 0% to 50% based on critical strike chance, with matching bonus critical damage, and it can no longer critically strike.
+Kindred|26.1|NERF|monster damage cap|Monster damage cap reduced to 200 from 300.
+Kindred|26.1|ADJUST|monster damage cap scope|Monster damage cap now only affects the health ratio, instead of the total damage.
+Ekko|26.24|NERF|Stats mana growth|Mana growth reduced to 60 from 70.
+Ekko|26.24|NERF|base health regeneration|Base health regeneration reduced to 8 from 9.
+Ekko|26.18|BUFF|Timewinder mana cost|Mana cost reduced to 40 / 50 / 60 / 70 / 80 from 50 / 60 / 70 / 80 / 90.
+Ekko|26.18|BUFF|Timewinder return AP ratio|Return AP ratio increased to 70% AP from 60% AP.
+Ekko|26.11|BUFF|Z-Drive Resonance on-target cooldown|On-target cooldown reduced to 4 seconds from 5.
+Ekko|26.10|BUGFIX|Parallel Convergence passive below 30% HP|Undocumented: Passive damage once again triggers if Ekko's attack brings the target below 30% of their maximum health by triggering Z-Drive Resonance.
+Ekko|26.9|NERF|Parallel Convergence passive below 30% HP|Undocumented: Passive damage no longer triggers if Ekko's attack brings the target below 30% of their maximum health by triggering Z-Drive Resonance.
+Ekko|26.9|ADJUST|Phase Dive empowered attack stealth|New Effect: Empowered attack now breaks stealth at the start of its cast time.
+Ekko|26.3|NERF|Z-Drive Resonance AP ratio|AP ratio reduced to 80% AP from 90% AP.
+Ekko|26.3|NERF|Z-Drive Resonance monster damage|Monster damage reduced to 270% from 300%.
+Diana|26.20|BUFF|Pale Cascade shield bonus health ratio|Shield bonus health ratio increased to 14% bonus health from 11%.
+Diana|26.17|BUGFIX|Lunar Rush dash speed|Bug Fix: Fixed a bug where the dash speed was slower than intended in certain cases.
+Diana|26.15|BUGFIX|Lunar Rush terrain dash|Bug Fix: Fixed a bug where it may fail to dash over terrain.
+Diana|26.11|BUFF|Moonsilver Blade cleave monster damage|Cleave monster damage increased to 270% from 230%.
+Diana|26.11|BUFF|Pale Cascade shield health ratio|Shield health ratio increased to 11% bonus health from 9%.
+Diana|26.3|NERF|Moonsilver Blade monster damage|Monster damage reduced to 230% from 280%.

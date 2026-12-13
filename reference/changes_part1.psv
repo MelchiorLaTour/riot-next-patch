@@ -1,0 +1,137 @@
+Master Yi|26.23|NERF|Alpha Strike AD ratio|AD ratio reduced to 60% AD from 70% AD.
+Master Yi|26.19|BUFF|Alpha Strike on-hit CDR|Removed: On-hit cooldown reduction is no longer reduced by ability haste.
+Master Yi|26.18|BUFF|armor growth|Armor growth increased to 5 from 4.5.
+Master Yi|26.18|BUFF|Highlander movement speed|Bonus movement speed increased to 40 / 50 / 60% from 35 / 45 / 55%.
+Master Yi|26.2|BUFF|armor growth|Armor growth increased 4.5 from 4.2.
+Master Yi|26.2|BUFF|Alpha Strike on-hit modifier|On-hit modifier increased to 75% from 65%.
+Kayn|26.3|BUFF|Reaping Slash base damage|Base damage increased to 75 / 105 / 135 / 165 / 195 from 75 / 100 / 125 / 150 / 175.
+Kayn|26.1|BUGFIX|Umbral Trespass heal|As the Darkin Slayer variant, no longer fails to grant the heal when the target dies at specific stages of the ability.
+Kayn|26.1|BUGFIX|Umbral Trespass tooltip|As the Darkin Slayer variant, tooltip is no longer missing the base damage scaling per rank in the level-up grid.
+Viego|26.22|BUGFIX|Sovereign's Domination jungle treat|Bug Fix: Fixed a bug where he may miss out on a jungle treat if he transforms into an enemy champion when it's granted.
+Viego|26.18|BUFF|attack damage growth|Attack damage growth increased to 4 from 3.5.
+Viego|26.18|BUFF|Sovereign's Domination heal|New Effect: Heal now also scales with 0.4% per 100 bonus health.
+Viego|26.16|BUGFIX|Sovereign's Domination Role Quest|Bug Fix: Fixed a bug where with the Bot lane Role Quest he would be able to steal his possessed target's boots.
+Viego|26.10|BUGFIX|Sovereign's Domination Kled|Bug Fix: Possessing Kled will now spawn mounted on Skaarl with the correct remount health.
+Viego|26.10|BUGFIX|Sovereign's Domination Evelynn charm|Bug Fix: Triggering Evelynn's charm as Viego will no longer put Spectral Maw on cooldown.
+Viego|26.10|BUGFIX|Blade of the Ruined King|Bug Fix: Fixed a bug where it is placed on cooldown if Zaahen's The Darkin Glaive times out.
+Viego|26.10|BUGFIX|Spectral Maw|Bug Fix: Fixed an issue where Mordekaiser's Indestructible would prevent Spectral Maw from being castable
+Viego|26.9|BUGFIX|general damage|Bug Fix: Fixed niche interactions where he was dealing more damage then intended.
+Viego|26.2|BUFF|attack speed growth|Attack speed growth increased to 2.75% from 2.25%.
+Viego|26.2|BUFF|Blade of the Ruined King passive crit|Passive critical strike damage increased to 170% from 150%.
+Viego|26.2|BUFF|Blade of the Ruined King active crit|Active critical strike scaling increased to 0% - 60% (based on critical strike chance) from 0% - 50%.
+Viego|26.1|NERF|Blade of the Ruined King passive on-hit|Passive on-hit damage now critically strikes at 50% effectiveness from 100%.
+Viego|26.1|NERF|Blade of the Ruined King active crit ratio|Active critical strike chance ratio reduced to 0% - 50% (based on critical strike chance) from 0% - 75%.
+Viego|26.1|BUFF|Blade of the Ruined King active crit damage|New Effect: Active damage now also scales with 0% - 50% (based on critical strike chance) bonus critical damage.
+Viego|26.1|NERF|Heartbreaker crit ratio|Critical strike chance ratio reduced to 0% - 70% (based on critical strike chance) from 0% - 100%.
+Viego|26.1|BUFF|Heartbreaker crit damage|New Effect: Damage now also scales with 0% - 70% (based on critical strike chance) bonus critical damage.
+Wukong|26.24|NERF|Warrior Trickster clone damage|Clone damage reduced to 35 / 40 / 45 / 50 / 55% from 40 / 45 / 50 / 55 / 60%.
+Wukong|26.24|NERF|Cyclone cooldown|Cooldown increased to 130 / 120 / 110 seconds from 130 / 110 / 90.
+Wukong|26.21|BUFF|base health regeneration|Base health regeneration increased to 5.5 from 3.5.
+Wukong|26.21|NERF|Stone Skin bonus armor|Bonus armor reduced to 4.5 - 10 (based on level) from 6 - 10 (based on level).
+Wukong|26.10|BUFF|Warrior Trickster clone damage|Clone damage increased to 40 / 45 / 50 / 55 / 60% from 30 / 35 / 40 / 45 / 50%.
+Wukong|26.10|BUFF|Warrior Trickster clone duration|Clone duration increased to 4 seconds from 3.25.
+Wukong|26.10|BUFF|Nimbus Strike attack speed|Bonus attack speed increased to 40 / 45 / 50 / 55 / 60% from 35 / 40 / 45 / 50 / 55%.
+Graves|26.17|NERF|End of the Line initial AD ratio|Initial AD ratio reduced to 55% bonus AD from 65%.
+Graves|26.17|NERF|End of the Line explosion AD ratio|Explosion AD ratio reduced to 45 / 60 / 75 / 90 / 105% bonus AD from 55 / 70 / 85 / 100 / 115% bonus AD.
+Graves|26.16|BUFF|base magic resistance|Base magic resistance increased to 33 from 30.
+Graves|26.16|NERF|magic resistance growth|Magic resistance growth reduced to 1.1 from 1.3.
+Graves|26.7|NERF|base attack damage|Base attack damage reduced to 66 from 68.
+Graves|26.4|BUFF|Quickdraw bonus armor|Bonus armor per stack increased to 7 / 10 / 13 / 16 / 19 from 4 / 7 / 10 / 13 / 16.
+Graves|26.4|BUFF|Quickdraw bonus magic resistance|Bonus magic resistance per stack increased to 3.5 / 5 / 6.5 / 8 / 9.5 from 2 / 3.5 / 5 / 6.5 / 8.
+Graves|26.1|BUFF|New Destiny bonus crit ratio per pellet|January 9th Hotfix: Bonus critical damage ratio per pellet increased to 50% from 35%.
+Graves|26.1|BUFF|New Destiny base crit damage|January 9th Hotfix: Base critical strike damage increased to 50% from 35%.
+Graves|26.1|BUFF|New Destiny crit at 6 pellets|January 9th Hotfix: Base critical damage at 6 pellets increased to 199.976% from 179.979%.
+Graves|26.1|NERF|New Destiny bonus crit ratio per pellet|Bonus critical damage ratio per pellet reduced to 35% from 45%.
+Graves|26.1|BUFF|New Destiny base crit damage|Base critical strike damage increased to 35% from 33.75%.
+Graves|26.1|BUFF|New Destiny crit at 6 pellets|Base critical damage at 6 pellets increased to 179.979% from 178.312%.
+Cho'Gath|26.17|BUFF|Vorpal Spikes base damage|Base damage increased to 30 / 50 / 70 / 90 / 110 from 20 / 40 / 60 / 80 / 100.
+Shyvana|26.6|NERF|Scalemail bonus resistances|Bonus resistances per stack reduced to 0.3 from 0.4.
+Shyvana|26.6|NERF|Emberstrike AD ratio|On-hit damage bonus AD ratio reduced to 1.1% per 100 bonus AD from 1.7%.
+Shyvana|26.6|NERF|Emberstrike AP ratio|On-hit damage AP ratio reduced to 1.1% per 100 AP from 1.3%.
+Shyvana|26.6|NERF|Emberstrike on-hit cooldown reduction|On-hit cooldown reduction reduced to 1 second from 1.25.
+Shyvana|26.6|NERF|Inferno Aegis base heal|Base heal reduced to 75 - 200 (based on level) from 100 - 250 (based on level).
+Shyvana|26.6|NERF|Molten Burst base damage|Base damage reduced to 80 / 110 / 140 / 170 / 200 from 80 / 120 / 160 / 200 / 240.
+Shyvana|26.6|NERF|Molten Burst bonus AD ratio|Bonus AD ratio reduced to 35% bonus AD from 50%.
+Shyvana|26.6|NERF|Dragon's Descent fear duration|Fear duration reduced to 0.75 seconds from 1.
+Shyvana|26.6|NERF|Stats base health|Undocumented: Base health reduced to 625 from 665.
+Shyvana|26.6|NERF|Stats health growth|Undocumented: Health growth reduced to 100 from 104.
+Shyvana|26.6|NERF|Stats base armor|Undocumented: Base armor reduced to 35 from 38.
+Shyvana|26.6|NERF|Stats armor growth|Undocumented: Armor growth reduced to 4 from 4.55.
+Shyvana|26.6|BUFF|Stats magic resistance growth|Undocumented: Magic resistance growth increased to 2.05 from 1.5.
+Shyvana|26.6|NERF|Stats base health regeneration|Undocumented: Base health regeneration reduced to 7 from 8.5.
+Shyvana|26.6|NERF|Stats health regeneration growth|Undocumented: Health regeneration growth reduced to 0.65 from 0.8.
+Shyvana|26.6|NERF|Stats base attack damage|Undocumented: Base attack damage reduced to 62 from 66.
+Shyvana|26.6|NERF|Stats base attack speed|Undocumented: Base attack speed reduced to 0.625 from 0.658.
+Shyvana|26.6|NERF|Stats attack speed growth|Undocumented: Attack speed growth reduced to 2% from 2.5%.
+Shyvana|26.6|BUFF|Stats attack range|Undocumented: Attack range increased to 150 units from 125.
+Shyvana|26.7|NERF|Dragon's Descent fury|Removed: No longer gains 0.015 fury per second per 1 ultimate haste.
+Shyvana|26.7|BUFF|Dragon's Descent fury|New Effect: Now gains 1% bonus fury generation per 1 ultimate haste.
+Shyvana|26.9|BUFF|Stats base attack speed|Base attack speed increased to 0.638 from 0.625.
+Shyvana|26.9|NERF|Stats attack speed ratio|Attack speed ratio reduced to 0.638 from 0.69.
+Shyvana|26.9|BUFF|Stats attack damage growth|Attack damage growth increased to 4 from 3.
+Shyvana|26.9|NERF|Emberstrike passive AP scaling|Removed: Passive AP damage no longer scales with 1.1% per 100 AP.
+Shyvana|26.9|NERF|Emberstrike on-hit cooldown reduction|On-hit cooldown reduction reduced to 0.5 seconds from 1.
+Shyvana|26.9|BUFF|Emberstrike area AP ratio|Area AP ratio increased to 30% AP from 25% AP.
+Shyvana|26.9|ADJUST|Emberstrike cooldown timing|Cooldown ticks in the background if you do not finish the sequence.
+Shyvana|26.9|BUFF|Inferno Aegis cooldown|Cooldown reduced to 13 / 12 / 11 / 10 / 9 seconds from 14 / 13.5 / 13 / 12.5 / 12.
+Shyvana|26.9|BUFF|Inferno Aegis base shield|Base shield increased to 75 / 95 / 115 / 135 / 155 from 60 / 80 / 100 / 120 / 140.
+Shyvana|26.9|ADJUST|Inferno Aegis shield health ratio|Shield health ratio changed to 12% bonus health from 5% maximum health.
+Shyvana|26.9|BUFF|Inferno Aegis movement speed|Removed: Bonus movement speed no longer expires if the shield breaks, it now lasts for 2.5 seconds in all cases.
+Shyvana|26.9|BUFF|Inferno Aegis damage AP ratio|Damage AP ratio increased to 65% AP from 20% AP.
+Shyvana|26.9|NERF|Inferno Aegis bonus AD scaling|Removed: Damage no longer scales with 40% bonus AD.
+Shyvana|26.9|NERF|Inferno Aegis Dragon Form heal|Dragon Form heal new: 60 - 100 (based on level) (+ 4% - 8% missing health). Old: 75 - 200 (+ 10% bonus AD) (+ 5% AP), increased by 0% - 100% of missing health.
+Shyvana|26.9|BUFF|Molten Burst cooldown|Cooldown reduced to 12 / 11 / 10 / 9 / 8 seconds from 12 / 11.5 / 11 / 10.5 / 10.
+Shyvana|26.9|NERF|Molten Burst fireball base damage|Fireball base damage reduced to 50 / 65 / 80 / 95 / 110 from 80 / 110 / 140 / 170 / 200.
+Shyvana|26.9|ADJUST|Molten Burst fireball AP ratio|Fireball damage AP ratio changed to 60 / 65 / 70 / 75 / 80% AP from 70% AP at all ranks.
+Shyvana|26.9|NERF|Molten Burst bonus AD scaling|Removed: Fireball damage no longer scales with 35% bonus AD.
+Shyvana|26.9|BUFF|Molten Burst max health scaling|New Effect: Fireball damage now scales with 5% of target's maximum health.
+Shyvana|26.9|ADJUST|Molten Burst slow|Fireball slow changed to 30% at all ranks from 20 / 25 / 30 / 35 / 40%.
+Shyvana|26.9|NERF|Molten Burst repeat explosion|Subsequent explosion against the same target reduced to 40% from 50%.
+Shyvana|26.10|NERF|Stats health growth|Health growth reduced to 95 from 100.
+Shyvana|26.10|BUGFIX|Emberstrike Hail of Blades|Bug Fix: Fixed a bug where the attacks would not apply bonus true damage from Hail of Blades.
+Shyvana|26.20|BUGFIX|Dragon's Descent teleports|Bug Fix: Fixed a bug where the ability fails to cancel enemy teleports.
+Warwick|26.9|BUFF|Eternal Hunger on-hit damage|On-hit damage increased to 6 - 55 (based on level) from 6 - 46 (based on level).
+Jarvan IV|NONE|NONE|NONE|no 2026 changes listed
+Lillia|26.20|BUFF|Lilting Lullaby sleep duration|Sleep duration increased to 2.5 / 2.75 / 3 seconds from 2.5 at all ranks.
+Lillia|26.19|BUFF|base armor|Base armor increased to 24 from 22.
+Lillia|26.19|BUFF|Lilting Lullaby sleep duration|Sleep duration increased to 2.5 seconds from 2.
+Lillia|26.8|BUFF|Dream-Laden Bough monster damage cap|Total monster damage cap increased to 70 - 180 (based on level) from 65 at all levels.
+Lillia|26.5|BUFF|Dream-Laden Bough monster heal AP ratio|Monster heal AP ratio increased to 15% AP from 9% AP.
+Lillia|26.5|BUFF|Blooming Blows AP ratio|AP ratio increased to 35% AP from 30% AP.
+Lillia|26.5|NERF|Lilting Lullaby base damage|Base damage reduced to 100 / 150 / 200 from 150 / 200 / 250.
+Lillia|26.5|NERF|Lilting Lullaby AP ratio|AP ratio reduced to 40% AP from 45% AP.
+Lillia|26.5|NERF|Lilting Lullaby cooldown|Cooldown increased to 150 / 130 / 110 seconds from 140 / 120 / 100.
+Lillia|26.2|NERF|Dream-Laden Bough monster heal AP ratio|Monster heal AP ratio reduced to 9% AP from 15% AP.
+Lillia|26.2|NERF|Blooming Blows AP ratio|AP ratio reduced to 30% AP from 35% AP.
+Briar|26.24|NERF|Head Rush bonus AD ratio|Bonus AD ratio reduced to 60% bonus AD from 80%.
+Briar|26.24|NERF|Chilling Scream terrain base damage|Terrain base damage reduced to 120 / 185 / 250 / 315 / 380 from 140 / 215 / 290 / 365 / 440.
+Briar|26.24|NERF|Chilling Scream terrain bonus AD ratio|Terrain bonus AD ratio reduced to 200% bonus AD from 240%.
+Briar|26.9|NERF|health growth|Health growth reduced to 95 from 100.
+Briar|26.3|BUFF|health growth|Health growth increased to 100 from 95.
+Briar|26.3|BUFF|armor growth|Armor growth increased to 4.5 from 4.2.
+Briar|26.3|BUFF|Head Rush health cost|Health cost reduced to 5% current health from 6%.
+Briar|26.3|BUFF|Blood Frenzy health cost|Health cost reduced to 5% current health from 6%.
+Briar|26.3|BUFF|Chilling Scream health cost|Health cost reduced to 5% current health from 6%.
+Briar|26.3|BUFF|Certain Death health cost|Health cost reduced to 5% current health from 6%.
+Briar|26.2|BUGFIX|Blood Frenzy Harrowed Path combo|Bug Fix: Fixed a bug that caused it, when targeting an enemy Viego, to be ended early via Harrowed Path + Spectral Maw combo.
+Briar|26.2|BUGFIX|Blood Frenzy Twitch camouflage|Bug Fix: Fixed a bug that caused it to end early if a Twitch she was targeting entered camouflage.
+Lee Sin|26.21|NERF|Safeguard cooldown|Cooldown increased to 8 seconds from 7.
+Lee Sin|26.21|ADJUST|Tempest reveal|No longer reveals invisible enemies if they stealth after being hit by the ability.
+Lee Sin|26.21|NERF|Dragon's Rage base damage|Base damage reduced to 150 / 350 / 550 from 175 / 400 / 625.
+Lee Sin|26.12|NERF|attack damage growth|Attack damage growth reduced to 3.4 from 3.7.
+Lee Sin|26.12|NERF|Sonic Wave base damage|Base damage reduced to 60 / 90 / 120 / 150 / 180 from 65 / 95 / 125 / 155 / 185.
+Lee Sin|26.12|NERF|Sonic Wave bonus AD ratio|Bonus AD ratio reduced to 90% bonus AD from 95%.
+Lee Sin|26.12|NERF|Resonating Strike minimum base damage|Minimum base damage reduced to 60 / 90 / 120 / 150 / 180 from 65 / 95 / 125 / 155 / 185.
+Lee Sin|26.12|NERF|Resonating Strike minimum bonus AD ratio|Minimum bonus AD ratio reduced to 90% bonus AD from 95%.
+Lee Sin|26.10|NERF|Safeguard base shield|Base shield reduced to 60 / 105 / 150 / 195 / 240 from 70 / 115 / 160 / 205 / 250.
+Lee Sin|26.10|BUFF|Safeguard cooldown|Cooldown reduced to 7 seconds from 12.
+Lee Sin|26.10|NERF|Safeguard targeted champion cooldown reduction|Removed: If the targeted ally is a champion upon arrival, Safeguard's cooldown is reduced by 50%.
+Lee Sin|26.10|BUFF|Safeguard ally minion or ward|New Effect: When targeting an ally minion or ward, Lee Sin now also gains the shield.
+Lee Sin|26.10|NERF|Tempest AD ratio|AD ratio reduced to 90% AD from 100% AD.
+Lee Sin|26.10|BUFF|Dragon's Rage knockback|New Effect: If the target dies from the initial hit or mid-flight, their body will knocked back and inflict the damage to colliding enemies.
+Lee Sin|26.5|BUFF|Sonic Wave base damage|Base damage increased to 65 / 95 / 125 / 155 / 185 from 60 / 90 / 120 / 150 / 180.
+Lee Sin|26.5|BUFF|Resonating Strike minimum base damage|Minimum base damage increased to 65 / 95 / 125 / 155 / 185 from 60 / 90 / 120 / 150 / 180.
+Lee Sin|26.4|ADJUST|Iron Will lifesteal to omnivamp|Removed: Gain 10 / 14 / 18 / 22 / 26% life steal and spell vamp for 4 seconds. New Effect: Gain 10 / 14 / 18 / 22 / 26% omnivamp for 4 seconds.
+Hecarim|26.3|BUFF|Rampage base damage|Base damage increased to 60 / 90 / 120 / 150 / 180 from 60 / 85 / 110 / 135 / 160.
+Hecarim|26.3|NERF|Rampage per-stack AD ratio|Damage increase per stack AD ratio reduced to 3% per 100 bonus AD from 4%.
+Hecarim|26.3|NERF|Rampage total per-stack AD ratio|Total damage increase per stack AD ratio reduced to 9% per 100 bonus AD from 12%.

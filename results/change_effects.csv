@@ -1,0 +1,10 @@
+champion,patch,direction,lever,wiki_text,wr_before,n_before,wr_after,n_after,delta_pts,other_change_nearby,crosses_season
+Wukong,26.21,BUFF,base stats,Base health regeneration increased to 5.5 from 3.5.,0.4949,491,0.5155,869,2.0627,True,False
+Wukong,26.21,NERF,base stats,Bonus armor reduced to 4.5 - 10 (based on level) from 6 - 10 (based on level).,0.4949,491,0.5155,869,2.0627,True,False
+Lee Sin,26.21,NERF,cooldown,Cooldown increased to 8 seconds from 7.,0.4735,321,0.4768,734,0.3319,True,False
+Lee Sin,26.21,NERF,damage,Base damage reduced to 150 / 350 / 550 from 175 / 400 / 625.,0.4735,321,0.4768,734,0.3319,True,False
+Qiyana,26.21,NERF,damage,Base damage reduced to 70 / 100 / 130 / 160 / 190 from 80 / 110 / 140 / 170 / 200.,0.4716,229,0.4026,462,-6.9018,False,False
+Nunu & Willump,26.21,BUFF,damage,Maximum base damage increased to 750 to 1450 3 from 625 to 1275 3.,0.4494,158,0.5160,407,6.6603,False,False
+Xin Zhao,26.21,BUFF,damage,Bonus AD ratio increased to 45% bonus AD from 40% AD.,0.4656,131,0.5268,355,6.1112,True,False
+Xin Zhao,26.21,BUFF,attack speed,Attack speed ratio increased to 1% per 4% bonus AS from 1% per 5% bonus AS.,0.4656,131,0.5268,355,6.1112,True,False
+Rammus,26.21,NERF,base stats,Base bonus armor reduced to 25 to 45 from 27 to 47. Armor ratio for bonus armor reduced to 30 to 50% total armor from 30 to 60%. Magic resistance ratio for bonus magic resistance reduced to 30 to 50% total magic resis...,0.4851,202,0.5134,261,2.8261,False,False
