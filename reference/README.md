@@ -1,0 +1,1 @@
+Patch release dates and season grouping come from the League of Legends wiki (Patch/2026 Annual Cycle, read 2026-12-13). Season 1 = 26.1-26.8, Season 2 = 26.9-26.14, Season 3 = 26.15-26.24. Item sets differ between seasons.

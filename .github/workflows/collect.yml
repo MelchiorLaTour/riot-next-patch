@@ -1,5 +1,8 @@
 name: collect
 on:
+  push:
+    branches: [main]
+    paths: [collect.py]   # a changed collector starts a run right away
   schedule:
     - cron: "0 6 * * *"   # daily, 06:00 UTC
   workflow_dispatch:
