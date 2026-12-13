@@ -2,6 +2,8 @@
 
 Different seasons have different items, which complicates every comparison. Effects that span a season boundary (26.8/26.9 or 26.14/26.15) are flagged.
 
+Top items and whether an item (not the champion) looks broken: [ITEMS.md](ITEMS.md).
+
 Each file: win rate by patch, every 2026 change Riot made, what happened to win rate over the patch it shipped and the next one, and what that suggests. **Mel makes the final call** unless the evidence for one lever is overwhelming (default rule: 3+ clean past cases, all in the right direction, median at least 1 point).
 
 - [Maokai](dossiers/maokai.md): 60.2% (NERF)
