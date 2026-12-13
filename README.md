@@ -5,7 +5,7 @@
 **Answer:** see [the proposed patch](PATCH_26.24.md). Status: **FINAL** (updated 2026-12-13).
 
 ## Champion history
-For each strongest and weakest jungler, [the dossiers](DOSSIERS.md) show win rate on every 2026 patch, every change Riot made (from the League wiki, read by AI, so verify the wording) and what happened to win rate over the patch it shipped and the next one. **Different seasons have different items, which complicates every comparison**, so effects that cross a season boundary are flagged. Where the history does not clearly favor one change, the final call is made by hand, using champion knowledge.
+For each strongest and weakest jungler, [the dossiers](DOSSIERS.md) show win rate on every 2026 patch, every change Riot made (from the League wiki, read by AI, so verify the wording) and what happened to win rate over the patch it shipped and the next one. **Different seasons have different items, which complicates every comparison**, so effects that cross a season boundary are flagged. [Is it the champion or the item?](ITEMS.md) checks the top 3 items of each. Where the history does not clearly favor one change, the final call is made by hand, using champion knowledge.
 
 ## Data and method
 - Ranked Solo/Duo (queue 420), NA, patches 26.20 to 26.23, public Riot API. Jungler = carries Smite. Remakes excluded.
