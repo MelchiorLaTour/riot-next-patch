@@ -122,6 +122,7 @@ def main():
     picks = list(recent.sort_values("wr", ascending=False).head(10).index) + list(recent.sort_values("wr").head(10).index)
     Path("dossiers").mkdir(exist_ok=True)
     index = [f"# Champion dossiers: strongest and weakest junglers", "", SEASON_NOTE, "",
+             "Top items and whether an item (not the champion) looks broken: [ITEMS.md](ITEMS.md).", "",
              "Each file: win rate by patch, every 2026 change Riot made, what happened to win rate "
              "over the patch it shipped and the next one, and what that suggests. **Mel makes the final call** "
              "unless the evidence for one lever is overwhelming (default rule: 3+ clean past cases, all in the "

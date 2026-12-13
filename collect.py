@@ -9,6 +9,7 @@ time budget or once every tier x patch cell has its TARGETS count. Raw match fil
 Env: RIOT_API_KEY, GCP_PROJECT (GitHub secrets), RUN_HOURS (optional time budget).
 """
 import os
+from pathlib import Path
 import random
 import time
 from datetime import datetime, timezone
@@ -16,7 +17,7 @@ from datetime import datetime, timezone
 import requests
 from google.cloud import bigquery
 
-from extract import SCHEMAS, is_remake, patch_of, rows
+from extract import SCHEMAS, is_remake, item_rows, patch_of, rows
 
 KEY = os.environ["RIOT_API_KEY"]
 PROJECT = os.environ["GCP_PROJECT"]
@@ -91,9 +92,16 @@ def get(url, params=None):
 def ddragon():
     versions = requests.get("https://ddragon.leagueoflegends.com/api/versions.json", timeout=20).json()
     base = f"https://ddragon.leagueoflegends.com/cdn/{versions[0]}/data/en_US"
-    items = {int(k): v["name"] for k, v in requests.get(f"{base}/item.json", timeout=20).json()["data"].items()}
+    raw_items = requests.get(f"{base}/item.json", timeout=20).json()["data"]
+    items = {int(k): v["name"] for k, v in raw_items.items()}
+    # Heuristic: a completed Summoner's Rift item has nothing to build into and costs 2000+ gold;
+    # boots and consumables are not core items.
+    completed = {int(k) for k, v in raw_items.items()
+                 if not v.get("into") and v.get("gold", {}).get("purchasable") and v["gold"]["total"] >= 2000
+                 and v.get("maps", {}).get("11") and "Boots" not in v.get("tags", [])
+                 and "Consumable" not in v.get("tags", [])}
     champs = {int(c["key"]): c["id"] for c in requests.get(f"{base}/champion.json", timeout=20).json()["data"].values()}
-    return items, champs
+    return items, champs, completed
 
 
 def seed_players(tier):
@@ -112,7 +120,7 @@ def seed_players(tier):
 def main():
     bq = bigquery.Client(project=PROJECT)
     seen = {r.match_id for r in bq.query(f"SELECT match_id FROM `{PROJECT}.{DATASET}.match_log`").result()}
-    items, champs = ddragon()
+    items, champs, completed = ddragon()
     count = {(r.rank_tier, r.patch): r.n for r in bq.query(
         f"SELECT rank_tier, patch, COUNT(*) n FROM `{PROJECT}.{DATASET}.matches` GROUP BY 1, 2").result()}
     print(f"start: {len(seen)} matches already logged; patches in scope {sorted(WINDOWS)}", flush=True)
@@ -133,6 +141,35 @@ def main():
         stats[status] += 1
         buf["match_log"].append({"match_id": mid, "status": status,
                                  "seen_at": datetime.now(timezone.utc).isoformat()})
+
+    # Phase 1: core items for the games of the dossier champions (needs match + timeline, 2 calls each).
+    focus = [c.strip() for c in Path("reference/dossier_champions.txt").read_text().split() if c.strip()]
+    try:
+        todo = [r.match_id for r in bq.query(
+            f"SELECT DISTINCT match_id FROM `{PROJECT}.{DATASET}.junglers` "
+            f"WHERE patch IN ('26.20','26.21','26.22','26.23') AND LOWER(champion) IN UNNEST(@c) "
+            f"AND match_id NOT IN (SELECT match_id FROM `{PROJECT}.{DATASET}.jungler_items`)",
+            job_config=bigquery.QueryJobConfig(query_parameters=[bigquery.ArrayQueryParameter("c", "STRING", focus)])
+        ).result()]
+    except Exception:   # table not created yet: everything is still to do
+        todo = [r.match_id for r in bq.query(
+            f"SELECT DISTINCT match_id FROM `{PROJECT}.{DATASET}.junglers` "
+            f"WHERE patch IN ('26.20','26.21','26.22','26.23') AND LOWER(champion) IN UNNEST(@c)",
+            job_config=bigquery.QueryJobConfig(query_parameters=[bigquery.ArrayQueryParameter("c", "STRING", focus)])
+        ).result()]
+    random.shuffle(todo)
+    print(f"items backfill: {len(todo)} matches to do", flush=True)
+    for n, mid in enumerate(todo):
+        if time.time() - START >= BUDGET:
+            break
+        match, timeline = get(f"{MATCH}/{mid}"), get(f"{MATCH}/{mid}/timeline")
+        rows_ = item_rows(match, timeline, completed, items) if match else []
+        # A marker row when the match cannot be fetched, so it is not retried every day.
+        buf["jungler_items"] += rows_ or [{"match_id": mid, "champion": "", "core_items": "", "final_items": ""}]
+        if (n + 1) % 200 == 0:
+            flush()
+            print(f"{(time.time() - START) / 60:.0f} min: items backfill {n + 1}/{len(todo)}", flush=True)
+    flush()
 
     pools = {t: [] for t in TIERS}
     def full():
@@ -177,6 +214,7 @@ def main():
                     buf["matches"].append(m)
                     buf["junglers"] += js
                     buf["bans"] += bans
+                    buf["jungler_items"] += item_rows(match, timeline, completed, items)
                     log(mid, "kept")
                 if len(buf["match_log"]) >= FLUSH_EVERY:
                     flush()

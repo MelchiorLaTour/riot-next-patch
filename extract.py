@@ -23,6 +23,9 @@ SCHEMAS = {
     "bans": [("match_id", "STRING"), ("patch", "STRING"), ("rank_tier", "STRING"), ("team_id", "INTEGER"),
              ("champion_id", "INTEGER"), ("champion", "STRING")],
     # Every match we looked at, kept or not, so no run downloads it twice.
+    # Core items (first three completed items bought) and final completed items, per jungler.
+    "jungler_items": [("match_id", "STRING"), ("champion", "STRING"), ("core_items", "STRING"),
+                      ("final_items", "STRING")],
     "match_log": [("match_id", "STRING"), ("status", "STRING"), ("seen_at", "TIMESTAMP")],
 }
 
@@ -88,3 +91,35 @@ def rows(match, timeline, tier, item_names, champ_names):
              "champion_id": b["championId"], "champion": champ_names.get(b["championId"])}
             for t in info.get("teams", []) for b in t.get("bans", []) if b["championId"] > 0]
     return m, junglers, bans
+
+
+def item_rows(match, timeline, completed, item_names):
+    """Core items = the first three completed items a jungler bought, in purchase order.
+
+    A "completed" item is one in `completed` (see collect.completed_items). Undone purchases are
+    removed. Final items = completed items in the end-of-game inventory (trinket slot excluded).
+    """
+    mid = match["metadata"]["matchId"]
+    bought = {}
+    if timeline:
+        for frame in timeline["info"]["frames"]:
+            for ev in frame.get("events", []):
+                pid = ev.get("participantId")
+                if ev.get("type") == "ITEM_PURCHASED":
+                    bought.setdefault(pid, []).append(ev["itemId"])
+                elif ev.get("type") == "ITEM_UNDO" and ev.get("beforeId") in bought.get(pid, []):
+                    seq = bought[pid]
+                    seq.pop(len(seq) - 1 - seq[::-1].index(ev["beforeId"]))
+    out = []
+    for p in match["info"]["participants"]:
+        if SMITE not in (p.get("summoner1Id"), p.get("summoner2Id")):
+            continue
+        core = []
+        for i in bought.get(p["participantId"], []):
+            if i in completed and i not in core:
+                core.append(i)
+        final = [p.get(f"item{k}") for k in range(6) if p.get(f"item{k}") in completed]
+        out.append({"match_id": mid, "champion": p.get("championName"),
+                    "core_items": ";".join(item_names.get(i, str(i)) for i in core[:3]),
+                    "final_items": ";".join(item_names.get(i, str(i)) for i in final)})
+    return out
