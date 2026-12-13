@@ -1,6 +1,6 @@
 # Proposed Patch 26.24: jungle changes (FINAL)
 
-Built 2026-12-12 from Ranked Solo/Duo, NA, patches 26.20 to 26.23. 24,588 matches.
+Built 2026-12-13 from Ranked Solo/Duo, NA, patches 26.20 to 26.23. 24,588 matches.
 
 A change is proposed only with 100+ games and a 95% interval fully past Riot's published line. The stat numbers are our design hypotheses on real base stats; the data shows who is strong or weak, not what a change will do.
 
@@ -60,8 +60,8 @@ A change is proposed only with 100+ games and a 95% interval fully past Riot's p
 - Sejuani, Skilled: 55.6% (n=198), nerf line 54.0%. About 3,921 games would settle it if the rate holds.
 - Gwen, Skilled: 55.3% (n=123), nerf line 54.0%. About 5,756 games would settle it if the rate holds.
 - Xin Zhao, Skilled: 54.9% (n=264), nerf line 54.0%. About 11,134 games would settle it if the rate holds.
-- Taliyah, Skilled: 48.9% (n=137), buff line 49.0%. About 959,940 games would settle it if the rate holds.
 - Nidalee, Skilled: 48.9% (n=137), buff line 49.0%. About 959,940 games would settle it if the rate holds.
+- Taliyah, Skilled: 48.9% (n=137), buff line 49.0%. About 959,940 games would settle it if the rate holds.
 - Vi, Skilled: 48.9% (n=348), buff line 49.0%. About 429,907 games would settle it if the rate holds.
 - Kindred, Skilled: 48.8% (n=328), buff line 49.0%. About 199,195 games would settle it if the rate holds.
 - Skarner, Skilled: 48.6% (n=107), buff line 49.0%. About 59,422 games would settle it if the rate holds.
