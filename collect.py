@@ -58,6 +58,7 @@ _dates = [(r.split()[0], datetime.strptime(r.split()[1], "%Y-%m-%d")) for r in R
 WINDOWS = {p: (d, _dates[i + 1][1]) for i, (p, d) in enumerate(_dates[:-1])}
 # Matches wanted per tier x patch. 26.20-26.23 are done (750); the 2026 history is lighter.
 TARGETS = {p: 750 if p in ("26.20", "26.21", "26.22", "26.23") else 300 for p in WINDOWS}
+STUDY = ("26.20", "26.21", "26.22", "26.23")
 PACE = 1.25  # personal key: 100 requests / 2 minutes
 START = time.time()
 calls = 0
@@ -184,7 +185,7 @@ def main():
             short = [p for p in WINDOWS if count.get((label, p), 0) < TARGETS[p]]
             if not short:
                 continue
-            patch = min(short, key=lambda p: count.get((label, p), 0))  # fill the emptiest cell
+            patch = max(short, key=lambda p: int(p.split(".")[1]))  # newest first, so whole patches finish early
             first, last = (int(d.replace(tzinfo=timezone.utc).timestamp()) for d in WINDOWS[patch])
             if not pools[tier]:
                 pools[tier] = seed_players(tier)
@@ -208,13 +209,15 @@ def main():
                 elif is_remake(info):
                     log(mid, "remake")
                 else:
-                    timeline = get(f"{MATCH}/{mid}/timeline")
+                    # History patches only need win rates, so they skip the timeline call (twice as fast).
+                    timeline = get(f"{MATCH}/{mid}/timeline") if patch_of(info["gameVersion"]) in STUDY else None
                     m, js, bans = rows(match, timeline, label, items, champs)
                     count[(label, m["patch"])] = count.get((label, m["patch"]), 0) + 1
                     buf["matches"].append(m)
                     buf["junglers"] += js
                     buf["bans"] += bans
-                    buf["jungler_items"] += item_rows(match, timeline, completed, items)
+                    if timeline:
+                        buf["jungler_items"] += item_rows(match, timeline, completed, items)
                     log(mid, "kept")
                 if len(buf["match_log"]) >= FLUSH_EVERY:
                     flush()
