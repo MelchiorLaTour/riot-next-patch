@@ -95,7 +95,7 @@ def write_page(out, verdicts, strong, weak, display, status):
     unclear = [v for v in verdicts if v["flag"] != "item"]
     if unclear:
         lines += ["## Shared items with no clear item effect", ""]
-        lines += [f"- {v['item']} ({v['side']}): {v['flag']}; used by {', '.join(v['champs'])}." for v in unclear]
+        lines += [f"- {v['item']} ({v['side']}): {'no consistent item effect' if v['flag'] == 'champions' else v['flag']}; used by {', '.join(v['champs'])}." for v in unclear]
         lines.append("")
     lines += ["## Top 3 core items per champion", ""]
     for side, champs in (("Strongest", strong), ("Weakest", weak)):
