@@ -1,0 +1,61 @@
+champion,side,item,games,share_in_core,n_with,n_without,wr_with,wr_without,lift_pts
+Maokai,strong,Liandry's Torment,98,0.7041,55,22,0.5818,0.6364,
+Maokai,strong,Sunfire Aegis,98,0.2857,24,53,0.5417,0.6226,
+Maokai,strong,Imperial Mandate,98,0.2755,21,56,0.5714,0.6071,
+Shen,strong,Protoplasm Harness,81,0.5432,37,29,0.6757,0.6207,
+Shen,strong,Dusk and Dawn,81,0.4568,31,35,0.7097,0.6000,10.9677
+Shen,strong,Titanic Hydra,81,0.4198,27,39,0.8148,0.5385,
+Tryndamere,strong,Infinity Edge,133,0.4211,50,62,0.6000,0.4355,16.4516
+Tryndamere,strong,Phantom Dancer,133,0.3835,45,67,0.5778,0.4627,11.5091
+Tryndamere,strong,Yun Tal Wildarrows,133,0.3534,41,71,0.4390,0.5493,-11.0271
+Shyvana,strong,Trinity Force,1223,0.7220,664,258,0.5286,0.5388,-1.0145
+Shyvana,strong,Spear of Shojin,1223,0.6271,637,285,0.5432,0.5053,3.7908
+Shyvana,strong,Death's Dance,1223,0.4497,521,401,0.6008,0.4414,15.9371
+Trundle,strong,Trinity Force,304,0.8158,197,42,0.5025,0.6429,-14.0319
+Trundle,strong,Dead Man's Plate,304,0.4013,109,130,0.6055,0.4615,14.3966
+Trundle,strong,Blade of The Ruined King,304,0.3750,95,144,0.5474,0.5139,3.3480
+Cho'Gath,strong,Heartsteel,1240,0.7710,770,215,0.5351,0.5442,-0.9121
+Cho'Gath,strong,Dead Man's Plate,1240,0.6500,717,268,0.5495,0.5037,4.5781
+Cho'Gath,strong,Force of Nature,1240,0.3218,381,604,0.5591,0.5232,3.5876
+Briar,strong,The Collector,1064,0.4915,431,413,0.5684,0.5012,6.7235
+Briar,strong,Titanic Hydra,1064,0.4737,411,433,0.5207,0.5497,-2.8972
+Briar,strong,Black Cleaver,1064,0.4361,386,458,0.5104,0.5568,-4.6406
+Malphite,strong,Malignance,157,0.4076,46,70,0.4130,0.5286,-11.5528
+Malphite,strong,Dusk and Dawn,157,0.3439,41,75,0.6098,0.4133,19.6423
+Malphite,strong,Sunfire Aegis,157,0.3057,38,78,0.5526,0.4487,10.3914
+Gwen,strong,Dusk and Dawn,218,0.8807,141,18,0.5177,0.6111,
+Gwen,strong,Shadowflame,218,0.6927,126,33,0.5317,0.5152,1.6595
+Gwen,strong,Rabadon's Deathcap,218,0.4450,89,70,0.5730,0.4714,10.1605
+Warwick,strong,Blade of The Ruined King,1214,0.8163,819,123,0.5287,0.4878,4.0889
+Warwick,strong,Stridebreaker,1214,0.4596,450,492,0.5200,0.5264,-0.6423
+Warwick,strong,Death's Dance,1214,0.2611,296,646,0.5845,0.4954,8.9103
+Qiyana,weak,Voltaic Cyclosword,662,0.9109,480,30,0.4292,0.3333,9.5833
+Qiyana,weak,Bastionbreaker,662,0.6979,374,136,0.4144,0.4485,-3.4091
+Qiyana,weak,Edge of Night,662,0.2704,162,348,0.5247,0.3764,14.8255
+Zed,weak,Voltaic Cyclosword,165,0.8545,112,17,0.4643,0.4118,
+Zed,weak,Bastionbreaker,165,0.4848,64,65,0.5312,0.3846,14.6635
+Zed,weak,Axiom Arc,165,0.3152,46,83,0.4565,0.4578,-0.1310
+Pantheon,weak,Black Cleaver,216,0.5880,106,55,0.4434,0.5273,-8.3877
+Pantheon,weak,Eclipse,216,0.3241,54,107,0.4815,0.4673,1.4192
+Pantheon,weak,Voltaic Cyclosword,216,0.3009,52,109,0.4808,0.4679,1.2879
+Volibear,weak,Dusk and Dawn,413,0.6828,217,90,0.4286,0.4111,1.7460
+Volibear,weak,Navori Flickerblade,413,0.4213,143,164,0.3776,0.4634,-8.5792
+Volibear,weak,Statikk Shiv,413,0.3462,109,198,0.4862,0.3889,9.7350
+Karthus,weak,Blackfire Torch,274,0.8686,194,31,0.4330,0.5161,-8.3139
+Karthus,weak,Shadowflame,274,0.7263,167,58,0.4731,0.3621,11.0985
+Karthus,weak,Liandry's Torment,274,0.3139,81,144,0.4444,0.4444,0.0000
+Nidalee,weak,Lich Bane,261,0.8774,171,21,0.4737,0.5238,
+Nidalee,weak,Shadowflame,261,0.4138,101,91,0.4851,0.4725,1.2621
+Nidalee,weak,Hextech Rocketbelt,261,0.3410,71,121,0.5211,0.4545,6.6581
+Quinn,weak,The Collector,138,0.6667,82,36,0.4390,0.5000,-6.0976
+Quinn,weak,Lord Dominik's Regards,138,0.4638,62,56,0.5323,0.3750,15.7258
+Quinn,weak,Hubris,138,0.4130,47,71,0.4043,0.4930,-8.8702
+Fizz,weak,Dusk and Dawn,89,0.6966,55,21,0.5455,0.2857,
+Fizz,weak,Nashor's Tooth,89,0.4831,41,35,0.4634,0.4857,-2.2300
+Fizz,weak,Zhonya's Hourglass,89,0.4382,38,38,0.3947,0.5526,-15.7895
+Ambessa,weak,Death's Dance,176,0.6705,96,27,0.4583,0.5185,
+Ambessa,weak,Profane Hydra,176,0.5909,78,45,0.4359,0.5333,-9.7436
+Ambessa,weak,Voltaic Cyclosword,176,0.3864,49,74,0.4490,0.4865,-3.7507
+Jayce,weak,Voltaic Cyclosword,222,0.9189,152,9,0.5000,0.3333,
+Jayce,weak,Bastionbreaker,222,0.7027,125,36,0.5120,0.4167,9.5333
+Jayce,weak,Youmuu's Ghostblade,222,0.2387,36,125,0.4444,0.5040,-5.9556
