@@ -10,8 +10,8 @@ Status: 14,922 jungler games with item data. Core items = first three completed 
 ## Shared items with no clear item effect
 
 - Dusk and Dawn (strong): not enough games to tell; used by Shen, Malphite, Gwen.
-- Bastionbreaker (weak): champions; used by Qiyana, Zed, Jayce.
-- Voltaic Cyclosword (weak): champions; used by Qiyana, Zed, Pantheon, Ambessa, Jayce.
+- Bastionbreaker (weak): no consistent item effect; used by Qiyana, Zed, Jayce.
+- Voltaic Cyclosword (weak): no consistent item effect; used by Qiyana, Zed, Pantheon, Ambessa, Jayce.
 
 ## Top 3 core items per champion
 
