@@ -1,9 +1,23 @@
 champion,patch,direction,lever,wiki_text,wr_before,n_before,wr_after,n_after,delta_pts,other_change_nearby,crosses_season
+Master Yi,26.19,BUFF,other,Removed: On-hit cooldown reduction is no longer reduced by ability haste.,0.4863,255,0.5227,792,3.6453,True,False
+Master Yi,26.18,BUFF,base stats,Armor growth increased to 5 from 4.5.,0.4766,214,0.5124,484,3.5761,True,False
+Master Yi,26.18,BUFF,base stats,Bonus movement speed increased to 40 / 50 / 60% from 35 / 45 / 55%.,0.4766,214,0.5124,484,3.5761,True,False
+Viego,26.18,BUFF,base stats,Attack damage growth increased to 4 from 3.5.,0.4876,201,0.5643,381,7.6742,True,False
+Viego,26.18,BUFF,damage,New Effect: Heal now also scales with 0.4% per 100 bonus health.,0.4876,201,0.5643,381,7.6742,True,False
 Wukong,26.21,BUFF,base stats,Base health regeneration increased to 5.5 from 3.5.,0.4949,491,0.5155,869,2.0627,True,False
 Wukong,26.21,NERF,base stats,Bonus armor reduced to 4.5 - 10 (based on level) from 6 - 10 (based on level).,0.4949,491,0.5155,869,2.0627,True,False
 Lillia,26.20,BUFF,damage,Sleep duration increased to 2.5 / 2.75 / 3 seconds from 2.5 at all ranks.,0.3950,119,0.5438,719,14.8853,True,False
+Lillia,26.19,BUFF,base stats,Base armor increased to 24 from 22.,0.4660,103,0.5220,477,5.5993,True,False
+Lillia,26.19,BUFF,damage,Sleep duration increased to 2.5 seconds from 2.,0.4660,103,0.5220,477,5.5993,True,False
 Lee Sin,26.21,NERF,cooldown,Cooldown increased to 8 seconds from 7.,0.4735,321,0.4768,734,0.3319,True,False
 Lee Sin,26.21,NERF,damage,Base damage reduced to 150 / 350 / 550 from 175 / 400 / 625.,0.4735,321,0.4768,734,0.3319,True,False
+Kha'Zix,26.19,BUFF,damage,Base damage increased to 22 – 141 (based on level) from 17 – 136 (based on level).,0.5446,101,0.5102,443,-3.4396,True,False
+Kha'Zix,26.19,BUFF,damage,Slow duration increased to 2.25 seconds from 2.,0.5446,101,0.5102,443,-3.4396,True,False
+Kha'Zix,26.19,BUFF,other,Bonus range increased to 300 from 200.,0.5446,101,0.5102,443,-3.4396,True,False
+Nocturne,26.19,NERF,cooldown,Cooldown increased to 160 / 130 / 100 seconds from 140 / 115 / 90.,0.4490,147,0.4595,370,1.0480,False,False
+Vi,26.19,NERF,base stats,Base attack damage reduced to 61 from 63.,0.4667,105,0.4669,317,0.0210,True,False
+Vi,26.19,BUFF,base stats,Attack damage growth increased to 3.9 from 3.5.,0.4667,105,0.4669,317,0.0210,True,False
+Vi,26.19,NERF,base stats,Health ratio reduced to 10% maximum health from 12%.,0.4667,105,0.4669,317,0.0210,True,False
 Qiyana,26.21,NERF,damage,Base damage reduced to 70 / 100 / 130 / 160 / 190 from 80 / 110 / 140 / 170 / 200.,0.4716,229,0.4026,462,-6.9018,False,False
 Nunu & Willump,26.21,BUFF,damage,Maximum base damage increased to 750 to 1450 3 from 625 to 1275 3.,0.4494,158,0.5160,407,6.6603,False,False
 Xin Zhao,26.21,BUFF,damage,Bonus AD ratio increased to 45% bonus AD from 40% AD.,0.4656,131,0.5268,355,6.1112,True,False
