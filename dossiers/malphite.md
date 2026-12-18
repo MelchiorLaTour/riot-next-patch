@@ -12,7 +12,7 @@ No measurable past change (none listed in 2026, or too few games around it).
 
 ## Evidence for a NERF
 
-Not enough clean past changes across junglers yet.
+- NERF on cooldown: 1 clean cases, median +1.0 pts.
 
 ## Decision
 
