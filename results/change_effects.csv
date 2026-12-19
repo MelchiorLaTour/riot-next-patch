@@ -10,9 +10,29 @@ Graves,26.17,NERF,damage,Initial AD ratio reduced to 55% bonus AD from 65%.,0.44
 Graves,26.17,NERF,damage,Explosion AD ratio reduced to 45 / 60 / 75 / 90 / 105% bonus AD from 55 / 70 / 85 / 100 / 115% bonus AD.,0.4468,235,0.4698,364,2.2972,True,False
 Graves,26.16,BUFF,base stats,Base magic resistance increased to 33 from 30.,0.4855,241,0.4744,430,-1.1059,True,False
 Graves,26.16,NERF,base stats,Magic resistance growth reduced to 1.1 from 1.3.,0.4855,241,0.4744,430,-1.1059,True,False
+Shyvana,26.9,BUFF,attack speed,Base attack speed increased to 0.638 from 0.625.,0.5509,167,0.5518,415,0.0909,True,True
+Shyvana,26.9,NERF,attack speed,Attack speed ratio reduced to 0.638 from 0.69.,0.5509,167,0.5518,415,0.0909,True,True
+Shyvana,26.9,BUFF,base stats,Attack damage growth increased to 4 from 3.,0.5509,167,0.5518,415,0.0909,True,True
+Shyvana,26.9,NERF,passive,Removed: Passive AP damage no longer scales with 1.1% per 100 AP.,0.5509,167,0.5518,415,0.0909,True,True
+Shyvana,26.9,NERF,cooldown,On-hit cooldown reduction reduced to 0.5 seconds from 1.,0.5509,167,0.5518,415,0.0909,True,True
+Shyvana,26.9,BUFF,damage,Area AP ratio increased to 30% AP from 25% AP.,0.5509,167,0.5518,415,0.0909,True,True
+Shyvana,26.9,BUFF,cooldown,Cooldown reduced to 13 / 12 / 11 / 10 / 9 seconds from 14 / 13.5 / 13 / 12.5 / 12.,0.5509,167,0.5518,415,0.0909,True,True
+Shyvana,26.9,BUFF,damage,Base shield increased to 75 / 95 / 115 / 135 / 155 from 60 / 80 / 100 / 120 / 140.,0.5509,167,0.5518,415,0.0909,True,True
+Shyvana,26.9,BUFF,base stats,"Removed: Bonus movement speed no longer expires if the shield breaks, it now lasts for 2.5 seconds in all cases.",0.5509,167,0.5518,415,0.0909,True,True
+Shyvana,26.9,BUFF,damage,Damage AP ratio increased to 65% AP from 20% AP.,0.5509,167,0.5518,415,0.0909,True,True
+Shyvana,26.9,NERF,damage,Removed: Damage no longer scales with 40% bonus AD.,0.5509,167,0.5518,415,0.0909,True,True
+Shyvana,26.9,NERF,damage,"Dragon Form heal new: 60 - 100 (based on level) (+ 4% - 8% missing health). Old: 75 - 200 (+ 10% bonus AD) (+ 5% AP), increased by 0% - 100% of missing health.",0.5509,167,0.5518,415,0.0909,True,True
+Shyvana,26.9,BUFF,cooldown,Cooldown reduced to 12 / 11 / 10 / 9 / 8 seconds from 12 / 11.5 / 11 / 10.5 / 10.,0.5509,167,0.5518,415,0.0909,True,True
+Shyvana,26.9,NERF,damage,Fireball base damage reduced to 50 / 65 / 80 / 95 / 110 from 80 / 110 / 140 / 170 / 200.,0.5509,167,0.5518,415,0.0909,True,True
+Shyvana,26.9,NERF,damage,Removed: Fireball damage no longer scales with 35% bonus AD.,0.5509,167,0.5518,415,0.0909,True,True
+Shyvana,26.9,BUFF,base stats,New Effect: Fireball damage now scales with 5% of target's maximum health.,0.5509,167,0.5518,415,0.0909,True,True
+Shyvana,26.9,NERF,other,Subsequent explosion against the same target reduced to 40% from 50%.,0.5509,167,0.5518,415,0.0909,True,True
+Shyvana,26.10,NERF,base stats,Health growth reduced to 95 from 100.,0.5579,233,0.5246,345,-3.3302,True,False
+Warwick,26.9,BUFF,damage,On-hit damage increased to 6 - 55 (based on level) from 6 - 46 (based on level).,0.4528,159,0.5233,430,7.0426,False,True
 Lillia,26.20,BUFF,damage,Sleep duration increased to 2.5 / 2.75 / 3 seconds from 2.5 at all ranks.,0.3950,119,0.5438,719,14.8853,True,False
 Lillia,26.19,BUFF,base stats,Base armor increased to 24 from 22.,0.4660,103,0.5220,477,5.5993,True,False
 Lillia,26.19,BUFF,damage,Sleep duration increased to 2.5 seconds from 2.,0.4660,103,0.5220,477,5.5993,True,False
+Briar,26.9,NERF,base stats,Health growth reduced to 95 from 100.,0.4438,169,0.5442,362,10.0412,False,True
 Lee Sin,26.21,NERF,cooldown,Cooldown increased to 8 seconds from 7.,0.4735,321,0.4768,734,0.3319,True,False
 Lee Sin,26.21,NERF,damage,Base damage reduced to 150 / 350 / 550 from 175 / 400 / 625.,0.4735,321,0.4768,734,0.3319,True,False
 Lee Sin,26.12,NERF,base stats,Attack damage growth reduced to 3.4 from 3.7.,0.4516,186,0.4664,268,1.4805,True,False
@@ -20,6 +40,12 @@ Lee Sin,26.12,NERF,damage,Base damage reduced to 60 / 90 / 120 / 150 / 180 from 
 Lee Sin,26.12,NERF,damage,Bonus AD ratio reduced to 90% bonus AD from 95%.,0.4516,186,0.4664,268,1.4805,True,False
 Lee Sin,26.12,NERF,damage,Minimum base damage reduced to 60 / 90 / 120 / 150 / 180 from 65 / 95 / 125 / 155 / 185.,0.4516,186,0.4664,268,1.4805,True,False
 Lee Sin,26.12,NERF,damage,Minimum bonus AD ratio reduced to 90% bonus AD from 95%.,0.4516,186,0.4664,268,1.4805,True,False
+Lee Sin,26.10,NERF,damage,Base shield reduced to 60 / 105 / 150 / 195 / 240 from 70 / 115 / 160 / 205 / 250.,0.4964,139,0.4509,346,-4.5536,True,False
+Lee Sin,26.10,BUFF,cooldown,Cooldown reduced to 7 seconds from 12.,0.4964,139,0.4509,346,-4.5536,True,False
+Lee Sin,26.10,NERF,cooldown,"Removed: If the targeted ally is a champion upon arrival, Safeguard's cooldown is reduced by 50%.",0.4964,139,0.4509,346,-4.5536,True,False
+Lee Sin,26.10,BUFF,other,"New Effect: When targeting an ally minion or ward, Lee Sin now also gains the shield.",0.4964,139,0.4509,346,-4.5536,True,False
+Lee Sin,26.10,NERF,damage,AD ratio reduced to 90% AD from 100% AD.,0.4964,139,0.4509,346,-4.5536,True,False
+Lee Sin,26.10,BUFF,other,"New Effect: If the target dies from the initial hit or mid-flight, their body will knocked back and inflict the damage to colliding enemies.",0.4964,139,0.4509,346,-4.5536,True,False
 Kha'Zix,26.19,BUFF,damage,Base damage increased to 22 – 141 (based on level) from 17 – 136 (based on level).,0.5446,101,0.5102,443,-3.4396,True,False
 Kha'Zix,26.19,BUFF,damage,Slow duration increased to 2.25 seconds from 2.,0.5446,101,0.5102,443,-3.4396,True,False
 Kha'Zix,26.19,BUFF,other,Bonus range increased to 300 from 200.,0.5446,101,0.5102,443,-3.4396,True,False
@@ -41,4 +67,7 @@ Xin Zhao,26.21,BUFF,attack speed,Attack speed ratio increased to 1% per 4% bonus
 Xin Zhao,26.12,NERF,damage,Base heal reduced to 2 to 5% maximum health from 3 to 5. Heal AP ratio reduced to 40/50/70% AP from 45/55/80% AP.,0.4623,106,0.5078,128,4.5548,True,False
 Xin Zhao,26.12,NERF,cost,Mana cost increased to 60 at all ranks from 60 to 40.,0.4623,106,0.5078,128,4.5548,True,False
 Xin Zhao,26.12,NERF,cost,Mana cost increased to 60 from 50.,0.4623,106,0.5078,128,4.5548,True,False
+Xin Zhao,26.11,MIXED,damage,New Effect: Damage now scales with 5 to 20 for 4% AP. Heal AP ratio reduced to 45/55/80% AP from 50/65/90% AP.,0.4420,138,0.4500,180,0.7971,True,False
+Xin Zhao,26.9,BUFF,damage,New Effect: Slow duration now scales with 0.5 seconds per 100 AP.,0.4953,107,0.4575,306,-3.7811,True,True
+Xin Zhao,26.9,MIXED,attack speed,AP ratio increased to 120% AP from 60% AP. Bonus attack speed reduced to 38 to 70% from 40 to 80%. New Effect: bonus attack speed now scales with 10% per 100 AP and 1% per 5% bonus attack speed from non-buff sources.,0.4953,107,0.4575,306,-3.7811,True,True
 Rammus,26.21,NERF,base stats,Base bonus armor reduced to 25 to 45 from 27 to 47. Armor ratio for bonus armor reduced to 30 to 50% total armor from 30 to 60%. Magic resistance ratio for bonus magic resistance reduced to 30 to 50% total magic resis...,0.4851,202,0.5134,261,2.8261,False,False

@@ -8,7 +8,7 @@ Different seasons have different items, which complicates every comparison. Effe
 
 ## What past changes did
 
-No measurable past change (none listed in 2026, or too few games around it).
+- **26.9 BUFF, damage:** On-hit damage increased to 6 - 55 (based on level) from 6 - 46 (based on level).  Win rate 45.3% (n=159) -> 52.3% (n=430) over the next two patches: **+7.0 pts**. (crosses a season boundary, items differ)
 
 ## Evidence for a NERF
 

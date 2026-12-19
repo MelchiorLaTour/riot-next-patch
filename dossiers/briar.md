@@ -8,7 +8,7 @@ Different seasons have different items, which complicates every comparison. Effe
 
 ## What past changes did
 
-No measurable past change (none listed in 2026, or too few games around it).
+- **26.9 NERF, base stats:** Health growth reduced to 95 from 100.  Win rate 44.4% (n=169) -> 54.4% (n=362) over the next two patches: **+10.0 pts**. (crosses a season boundary, items differ)
 
 ## Evidence for a NERF
 
