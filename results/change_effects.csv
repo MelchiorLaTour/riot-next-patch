@@ -6,6 +6,10 @@ Viego,26.18,BUFF,base stats,Attack damage growth increased to 4 from 3.5.,0.4876
 Viego,26.18,BUFF,damage,New Effect: Heal now also scales with 0.4% per 100 bonus health.,0.4876,201,0.5643,381,7.6742,True,False
 Wukong,26.21,BUFF,base stats,Base health regeneration increased to 5.5 from 3.5.,0.4949,491,0.5155,869,2.0627,True,False
 Wukong,26.21,NERF,base stats,Bonus armor reduced to 4.5 - 10 (based on level) from 6 - 10 (based on level).,0.4949,491,0.5155,869,2.0627,True,False
+Graves,26.17,NERF,damage,Initial AD ratio reduced to 55% bonus AD from 65%.,0.4468,235,0.4698,364,2.2972,True,False
+Graves,26.17,NERF,damage,Explosion AD ratio reduced to 45 / 60 / 75 / 90 / 105% bonus AD from 55 / 70 / 85 / 100 / 115% bonus AD.,0.4468,235,0.4698,364,2.2972,True,False
+Graves,26.16,BUFF,base stats,Base magic resistance increased to 33 from 30.,0.4855,241,0.4744,430,-1.1059,True,False
+Graves,26.16,NERF,base stats,Magic resistance growth reduced to 1.1 from 1.3.,0.4855,241,0.4744,430,-1.1059,True,False
 Lillia,26.20,BUFF,damage,Sleep duration increased to 2.5 / 2.75 / 3 seconds from 2.5 at all ranks.,0.3950,119,0.5438,719,14.8853,True,False
 Lillia,26.19,BUFF,base stats,Base armor increased to 24 from 22.,0.4660,103,0.5220,477,5.5993,True,False
 Lillia,26.19,BUFF,damage,Sleep duration increased to 2.5 seconds from 2.,0.4660,103,0.5220,477,5.5993,True,False
@@ -15,10 +19,14 @@ Kha'Zix,26.19,BUFF,damage,Base damage increased to 22 – 141 (based on level) f
 Kha'Zix,26.19,BUFF,damage,Slow duration increased to 2.25 seconds from 2.,0.5446,101,0.5102,443,-3.4396,True,False
 Kha'Zix,26.19,BUFF,other,Bonus range increased to 300 from 200.,0.5446,101,0.5102,443,-3.4396,True,False
 Nocturne,26.19,NERF,cooldown,Cooldown increased to 160 / 130 / 100 seconds from 140 / 115 / 90.,0.4490,147,0.4595,370,1.0480,False,False
+Nocturne,26.17,NERF,base stats,Base armor reduced to 36 from 38.,0.4866,187,0.4639,319,-2.2681,True,False
+Nocturne,26.17,NERF,base stats,Base health reduced to 640 from 655.,0.4866,187,0.4639,319,-2.2681,True,False
 Vi,26.19,NERF,base stats,Base attack damage reduced to 61 from 63.,0.4667,105,0.4669,317,0.0210,True,False
 Vi,26.19,BUFF,base stats,Attack damage growth increased to 3.9 from 3.5.,0.4667,105,0.4669,317,0.0210,True,False
 Vi,26.19,NERF,base stats,Health ratio reduced to 10% maximum health from 12%.,0.4667,105,0.4669,317,0.0210,True,False
 Qiyana,26.21,NERF,damage,Base damage reduced to 70 / 100 / 130 / 160 / 190 from 80 / 110 / 140 / 170 / 200.,0.4716,229,0.4026,462,-6.9018,False,False
+Bel'Veth,26.16,NERF,base stats,Health growth reduced to 105 from 110.,0.5290,138,0.4167,180,-11.2319,True,False
+Bel'Veth,26.16,MIXED,attack speed,True Form increased attack speed changed to 6 / 13 / 20% from 5 / 15 / 25%.,0.5290,138,0.4167,180,-11.2319,True,False
 Nunu & Willump,26.21,BUFF,damage,Maximum base damage increased to 750 to 1450 3 from 625 to 1275 3.,0.4494,158,0.5160,407,6.6603,False,False
 Xin Zhao,26.21,BUFF,damage,Bonus AD ratio increased to 45% bonus AD from 40% AD.,0.4656,131,0.5268,355,6.1112,True,False
 Xin Zhao,26.21,BUFF,attack speed,Attack speed ratio increased to 1% per 4% bonus AS from 1% per 5% bonus AS.,0.4656,131,0.5268,355,6.1112,True,False
