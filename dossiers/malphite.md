@@ -8,7 +8,10 @@ Different seasons have different items, which complicates every comparison. Effe
 
 ## What past changes did
 
-No measurable past change (none listed in 2026, or too few games around it).
+- **26.2 NERF, damage:** Monster damage reduced to 180% from 200%.  Win rate 57.3% (n=110) -> 47.0% (n=134) over the next two patches: **-10.3 pts**. (other change nearby)
+- **26.2 NERF, damage:** Base damage reduced to 60 / 95 / 130 / 165 / 200 from 80 / 120 / 160 / 200 / 240.  Win rate 57.3% (n=110) -> 47.0% (n=134) over the next two patches: **-10.3 pts**. (other change nearby)
+- **26.2 NERF, cost:** Mana cost increased to 50 / 55 / 60 / 65 / 70 from 50 at all ranks.  Win rate 57.3% (n=110) -> 47.0% (n=134) over the next two patches: **-10.3 pts**. (other change nearby)
+- **26.2 NERF, cooldown:** Cooldown increased to 130 / 115 / 100 seconds from 130 / 105 / 80.  Win rate 57.3% (n=110) -> 47.0% (n=134) over the next two patches: **-10.3 pts**. (other change nearby)
 
 ## Evidence for a NERF
 
