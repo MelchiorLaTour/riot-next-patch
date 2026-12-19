@@ -8,6 +8,12 @@ Different seasons have different items, which complicates every comparison. Effe
 
 ## What past changes did
 
+- **26.3 BUFF, base stats:** Health growth increased to 100 from 95.  Win rate 53.8% (n=130) -> 52.9% (n=363) over the next two patches: **-1.0 pts**. (other change nearby)
+- **26.3 BUFF, base stats:** Armor growth increased to 4.5 from 4.2.  Win rate 53.8% (n=130) -> 52.9% (n=363) over the next two patches: **-1.0 pts**. (other change nearby)
+- **26.3 BUFF, base stats:** Health cost reduced to 5% current health from 6%.  Win rate 53.8% (n=130) -> 52.9% (n=363) over the next two patches: **-1.0 pts**. (other change nearby)
+- **26.3 BUFF, base stats:** Health cost reduced to 5% current health from 6%.  Win rate 53.8% (n=130) -> 52.9% (n=363) over the next two patches: **-1.0 pts**. (other change nearby)
+- **26.3 BUFF, base stats:** Health cost reduced to 5% current health from 6%.  Win rate 53.8% (n=130) -> 52.9% (n=363) over the next two patches: **-1.0 pts**. (other change nearby)
+- **26.3 BUFF, base stats:** Health cost reduced to 5% current health from 6%.  Win rate 53.8% (n=130) -> 52.9% (n=363) over the next two patches: **-1.0 pts**. (other change nearby)
 - **26.9 NERF, base stats:** Health growth reduced to 95 from 100.  Win rate 44.4% (n=169) -> 54.4% (n=362) over the next two patches: **+10.0 pts**. (crosses a season boundary, items differ)
 
 ## Evidence for a NERF

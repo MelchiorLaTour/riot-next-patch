@@ -8,7 +8,8 @@ Different seasons have different items, which complicates every comparison. Effe
 
 ## What past changes did
 
-No measurable past change (none listed in 2026, or too few games around it).
+- **26.2 NERF, other:** Base monster damage cap reduced to 3 from 5.  Win rate 45.0% (n=131) -> 55.2% (n=174) over the next two patches: **+10.1 pts**. (other change nearby)
+- **26.2 NERF, damage:** Monster damage cap AP ratio reduced to 5% AP from 10% AP.  Win rate 45.0% (n=131) -> 55.2% (n=174) over the next two patches: **+10.1 pts**. (other change nearby)
 
 ## Evidence for a NERF
 
