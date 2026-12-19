@@ -15,19 +15,30 @@ Lillia,26.19,BUFF,base stats,Base armor increased to 24 from 22.,0.4660,103,0.52
 Lillia,26.19,BUFF,damage,Sleep duration increased to 2.5 seconds from 2.,0.4660,103,0.5220,477,5.5993,True,False
 Lee Sin,26.21,NERF,cooldown,Cooldown increased to 8 seconds from 7.,0.4735,321,0.4768,734,0.3319,True,False
 Lee Sin,26.21,NERF,damage,Base damage reduced to 150 / 350 / 550 from 175 / 400 / 625.,0.4735,321,0.4768,734,0.3319,True,False
+Lee Sin,26.12,NERF,base stats,Attack damage growth reduced to 3.4 from 3.7.,0.4516,186,0.4664,268,1.4805,True,False
+Lee Sin,26.12,NERF,damage,Base damage reduced to 60 / 90 / 120 / 150 / 180 from 65 / 95 / 125 / 155 / 185.,0.4516,186,0.4664,268,1.4805,True,False
+Lee Sin,26.12,NERF,damage,Bonus AD ratio reduced to 90% bonus AD from 95%.,0.4516,186,0.4664,268,1.4805,True,False
+Lee Sin,26.12,NERF,damage,Minimum base damage reduced to 60 / 90 / 120 / 150 / 180 from 65 / 95 / 125 / 155 / 185.,0.4516,186,0.4664,268,1.4805,True,False
+Lee Sin,26.12,NERF,damage,Minimum bonus AD ratio reduced to 90% bonus AD from 95%.,0.4516,186,0.4664,268,1.4805,True,False
 Kha'Zix,26.19,BUFF,damage,Base damage increased to 22 – 141 (based on level) from 17 – 136 (based on level).,0.5446,101,0.5102,443,-3.4396,True,False
 Kha'Zix,26.19,BUFF,damage,Slow duration increased to 2.25 seconds from 2.,0.5446,101,0.5102,443,-3.4396,True,False
 Kha'Zix,26.19,BUFF,other,Bonus range increased to 300 from 200.,0.5446,101,0.5102,443,-3.4396,True,False
 Nocturne,26.19,NERF,cooldown,Cooldown increased to 160 / 130 / 100 seconds from 140 / 115 / 90.,0.4490,147,0.4595,370,1.0480,False,False
 Nocturne,26.17,NERF,base stats,Base armor reduced to 36 from 38.,0.4866,187,0.4639,319,-2.2681,True,False
 Nocturne,26.17,NERF,base stats,Base health reduced to 640 from 655.,0.4866,187,0.4639,319,-2.2681,True,False
+Nocturne,26.12,NERF,damage,Base damage reduced to 65 / 105 / 145 / 185 / 225 from 65 / 110 / 155 / 200 / 245.,0.4811,212,0.4883,342,0.7172,False,False
 Vi,26.19,NERF,base stats,Base attack damage reduced to 61 from 63.,0.4667,105,0.4669,317,0.0210,True,False
 Vi,26.19,BUFF,base stats,Attack damage growth increased to 3.9 from 3.5.,0.4667,105,0.4669,317,0.0210,True,False
 Vi,26.19,NERF,base stats,Health ratio reduced to 10% maximum health from 12%.,0.4667,105,0.4669,317,0.0210,True,False
+Sylas,26.15,NERF,damage,First lash base damage reduced to 40 / 60 / 80 / 100 / 120 from 40 / 65 / 90 / 115 / 140.,0.5500,120,0.6105,172,6.0465,True,True
+Sylas,26.15,NERF,damage,First lash AP ratio reduced to 40% AP from 45% AP.,0.5500,120,0.6105,172,6.0465,True,True
 Qiyana,26.21,NERF,damage,Base damage reduced to 70 / 100 / 130 / 160 / 190 from 80 / 110 / 140 / 170 / 200.,0.4716,229,0.4026,462,-6.9018,False,False
 Bel'Veth,26.16,NERF,base stats,Health growth reduced to 105 from 110.,0.5290,138,0.4167,180,-11.2319,True,False
 Bel'Veth,26.16,MIXED,attack speed,True Form increased attack speed changed to 6 / 13 / 20% from 5 / 15 / 25%.,0.5290,138,0.4167,180,-11.2319,True,False
 Nunu & Willump,26.21,BUFF,damage,Maximum base damage increased to 750 to 1450 3 from 625 to 1275 3.,0.4494,158,0.5160,407,6.6603,False,False
 Xin Zhao,26.21,BUFF,damage,Bonus AD ratio increased to 45% bonus AD from 40% AD.,0.4656,131,0.5268,355,6.1112,True,False
 Xin Zhao,26.21,BUFF,attack speed,Attack speed ratio increased to 1% per 4% bonus AS from 1% per 5% bonus AS.,0.4656,131,0.5268,355,6.1112,True,False
+Xin Zhao,26.12,NERF,damage,Base heal reduced to 2 to 5% maximum health from 3 to 5. Heal AP ratio reduced to 40/50/70% AP from 45/55/80% AP.,0.4623,106,0.5078,128,4.5548,True,False
+Xin Zhao,26.12,NERF,cost,Mana cost increased to 60 at all ranks from 60 to 40.,0.4623,106,0.5078,128,4.5548,True,False
+Xin Zhao,26.12,NERF,cost,Mana cost increased to 60 from 50.,0.4623,106,0.5078,128,4.5548,True,False
 Rammus,26.21,NERF,base stats,Base bonus armor reduced to 25 to 45 from 27 to 47. Armor ratio for bonus armor reduced to 30 to 50% total armor from 30 to 60%. Magic resistance ratio for bonus magic resistance reduced to 30 to 50% total magic resis...,0.4851,202,0.5134,261,2.8261,False,False
