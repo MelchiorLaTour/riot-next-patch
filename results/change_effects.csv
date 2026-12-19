@@ -10,6 +10,9 @@ Graves,26.17,NERF,damage,Initial AD ratio reduced to 55% bonus AD from 65%.,0.44
 Graves,26.17,NERF,damage,Explosion AD ratio reduced to 45 / 60 / 75 / 90 / 105% bonus AD from 55 / 70 / 85 / 100 / 115% bonus AD.,0.4468,235,0.4698,364,2.2972,True,False
 Graves,26.16,BUFF,base stats,Base magic resistance increased to 33 from 30.,0.4855,241,0.4744,430,-1.1059,True,False
 Graves,26.16,NERF,base stats,Magic resistance growth reduced to 1.1 from 1.3.,0.4855,241,0.4744,430,-1.1059,True,False
+Graves,26.7,NERF,base stats,Base attack damage reduced to 66 from 68.,0.5754,252,0.5178,477,-5.7577,False,False
+Shyvana,26.7,NERF,other,Removed: No longer gains 0.015 fury per second per 1 ultimate haste.,0.4867,339,0.5347,389,4.7979,True,False
+Shyvana,26.7,BUFF,other,New Effect: Now gains 1% bonus fury generation per 1 ultimate haste.,0.4867,339,0.5347,389,4.7979,True,False
 Shyvana,26.9,BUFF,attack speed,Base attack speed increased to 0.638 from 0.625.,0.5509,167,0.5518,415,0.0909,True,True
 Shyvana,26.9,NERF,attack speed,Attack speed ratio reduced to 0.638 from 0.69.,0.5509,167,0.5518,415,0.0909,True,True
 Shyvana,26.9,BUFF,base stats,Attack damage growth increased to 4 from 3.,0.5509,167,0.5518,415,0.0909,True,True

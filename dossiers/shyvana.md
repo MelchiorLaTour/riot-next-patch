@@ -8,6 +8,8 @@ Different seasons have different items, which complicates every comparison. Effe
 
 ## What past changes did
 
+- **26.7 NERF, other:** Removed: No longer gains 0.015 fury per second per 1 ultimate haste.  Win rate 48.7% (n=339) -> 53.5% (n=389) over the next two patches: **+4.8 pts**. (other change nearby)
+- **26.7 BUFF, other:** New Effect: Now gains 1% bonus fury generation per 1 ultimate haste.  Win rate 48.7% (n=339) -> 53.5% (n=389) over the next two patches: **+4.8 pts**. (other change nearby)
 - **26.9 BUFF, attack speed:** Base attack speed increased to 0.638 from 0.625.  Win rate 55.1% (n=167) -> 55.2% (n=415) over the next two patches: **+0.1 pts**. (other change nearby; crosses a season boundary, items differ)
 - **26.9 NERF, attack speed:** Attack speed ratio reduced to 0.638 from 0.69.  Win rate 55.1% (n=167) -> 55.2% (n=415) over the next two patches: **+0.1 pts**. (other change nearby; crosses a season boundary, items differ)
 - **26.9 BUFF, base stats:** Attack damage growth increased to 4 from 3.  Win rate 55.1% (n=167) -> 55.2% (n=415) over the next two patches: **+0.1 pts**. (other change nearby; crosses a season boundary, items differ)
