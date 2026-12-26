@@ -24,6 +24,17 @@ TARGET = 750  # matches per tier x patch, same as collect.py
 # (line below the average ban rate, line at 5x the average ban rate)
 NERF = {"Average": (0.545, 0.525), "Skilled": (0.54, 0.52)}
 BUFF = 0.49
+# Chosen from past changes (change_types.py), locked 2026-12-26 before comparing with Riot's own 26.24.
+# Default: a base stat buff, the type with the best record. Exception: if a champion fell clearly after a
+# recent nerf, undo part of that nerf.
+DECISIONS = {
+    "Qiyana": "undo half of the 26.21 nerf: Edge of Ixtal (Q) base damage 70/100/130/160/190 -> 75/105/135/165/195. "
+              "She fell from 48.9% to 40.3% after it. Only half, because she is banned in 28.8% of Master+ games",
+    "Lee Sin": "health per level 108 -> 113 (base stat buff)",
+    "Hecarim": "health per level 106 -> 111 (base stat buff)",
+    "Nidalee": "base health 610 -> 630 (base stat buff)",
+    "Pantheon": "base health 650 -> 670 (base stat buff)",
+}
 RED, BLUE, GREY, INK, MUTED = "#e34948", "#2a78d6", "#8a8a86", "#1a1a19", "#6b6a65"
 
 
@@ -151,7 +162,11 @@ def patch_notes(df, coverage, status, champs):
            f"{coverage.matches.sum():,} matches.", "",
            "A change is proposed only with 100+ games and a 95% interval fully past Riot's published line. "
            "The stat numbers are our design hypotheses on real base stats; the data shows who is "
-           "strong or weak, not what a change will do.", "", "## Changes", ""]
+           "strong or weak, not what a change will do.", "",
+           "**How the type was chosen:** across 2026, junglers gained 3.3 points on average after a buff that included "
+           "base stats (8 of 9 went up) and 0.3 after one that included ability damage (9 of 21 went up). Part of that is "
+           "normal drift back to 50%: the base stat edge left over is 1.5 points, plus or minus 2.7, so it is a lean, "
+           "not proof. See change_types.py.", "", "## Changes", ""]
     if flagged.empty:
         out += ["**No jungler clears the bar yet.** No change is proposed from this data.", ""]
     for champ, g in flagged.groupby("champion"):
@@ -167,7 +182,8 @@ def patch_notes(df, coverage, status, champs):
             r = g.sort_values("games").iloc[-1]
             r = next(g[g.games == r.games].itertuples())
             target = f"about {pct(r.nerf_line - 0.01)}" if r.flag == "NERF" else "about 50%"
-            out.append(f"- **Change:** {lever(r, r.flag, champs)}. Target win rate: {target}.")
+            change = DECISIONS.get(champ) if r.flag == "BUFF" else None
+            out.append(f"- **Change:** {change or lever(r, r.flag, champs)}. Target win rate: {target}.")
         out.append("")
     watch = pooled[pooled.flag.str.startswith("watch")].copy()
     out += ["## Watch list (past the line, interval not clear of it)", ""]
