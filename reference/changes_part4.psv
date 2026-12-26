@@ -15,11 +15,6 @@ Karthus|NONE|NONE|NONE|no 2026 changes listed
 Nidalee|26.21|BUGFIX|spell shield interaction|Fixed a bug where the damage could go through spell shields at max range.
 Nidalee|26.21|NERF|base damage|Base damage reduced to 50 / 90 / 130 / 170 from 55 / 100 / 145 / 190.
 Nidalee|26.21|NERF|bonus attack speed|Bonus attack speed reduced to 20 / 30 / 40 / 50 / 60% from 30 / 40 / 50 / 60 / 70%.
-Ivern|26.24|BUFF|AP ratio|AP ratio increased to 80% AP from 70% AP.
-Ivern|26.24|BUFF|passive on-hit base damage|Passive on-hit base damage increased to 20 / 30 / 40 / 50 / 60 from 20 / 27.5 / 35 / 42.5 / 50.
-Ivern|26.24|BUFF|passive on-hit AP ratio|Passive on-hit AP ratio increased to 30% AP from 20% AP.
-Ivern|26.24|NERF|base shield|Base shield reduced to 75 / 110 / 145 / 180 / 215 from 75 / 115 / 155 / 195 / 235.
-Ivern|26.24|BUFF|AP ratio|AP ratio increased to 60% AP from 50% AP.
 Ivern|26.6|BUGFIX|shield damage counting|Fixed a bug that caused the shield damage to count towards Samira's Daredevil Impulse.
 Ivern|26.1|BUGFIX|burst vs spell shield|Burst no longer fails to destroy spell shield.
 Taliyah|26.21|BUFF|Unraveled Earth initial base damage|Initial base damage increased to 70 / 115 / 160 / 205 / 250 from 60 / 105 / 150 / 195 / 240.

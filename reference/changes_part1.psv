@@ -24,8 +24,6 @@ Viego|26.1|NERF|Blade of the Ruined King active crit ratio|Active critical strik
 Viego|26.1|BUFF|Blade of the Ruined King active crit damage|New Effect: Active damage now also scales with 0% - 50% (based on critical strike chance) bonus critical damage.
 Viego|26.1|NERF|Heartbreaker crit ratio|Critical strike chance ratio reduced to 0% - 70% (based on critical strike chance) from 0% - 100%.
 Viego|26.1|BUFF|Heartbreaker crit damage|New Effect: Damage now also scales with 0% - 70% (based on critical strike chance) bonus critical damage.
-Wukong|26.24|NERF|Warrior Trickster clone damage|Clone damage reduced to 35 / 40 / 45 / 50 / 55% from 40 / 45 / 50 / 55 / 60%.
-Wukong|26.24|NERF|Cyclone cooldown|Cooldown increased to 130 / 120 / 110 seconds from 130 / 110 / 90.
 Wukong|26.21|BUFF|base health regeneration|Base health regeneration increased to 5.5 from 3.5.
 Wukong|26.21|NERF|Stone Skin bonus armor|Bonus armor reduced to 4.5 - 10 (based on level) from 6 - 10 (based on level).
 Wukong|26.10|BUFF|Warrior Trickster clone damage|Clone damage increased to 40 / 45 / 50 / 55 / 60% from 30 / 35 / 40 / 45 / 50%.
@@ -103,9 +101,6 @@ Lillia|26.5|NERF|Lilting Lullaby AP ratio|AP ratio reduced to 40% AP from 45% AP
 Lillia|26.5|NERF|Lilting Lullaby cooldown|Cooldown increased to 150 / 130 / 110 seconds from 140 / 120 / 100.
 Lillia|26.2|NERF|Dream-Laden Bough monster heal AP ratio|Monster heal AP ratio reduced to 9% AP from 15% AP.
 Lillia|26.2|NERF|Blooming Blows AP ratio|AP ratio reduced to 30% AP from 35% AP.
-Briar|26.24|NERF|Head Rush bonus AD ratio|Bonus AD ratio reduced to 60% bonus AD from 80%.
-Briar|26.24|NERF|Chilling Scream terrain base damage|Terrain base damage reduced to 120 / 185 / 250 / 315 / 380 from 140 / 215 / 290 / 365 / 440.
-Briar|26.24|NERF|Chilling Scream terrain bonus AD ratio|Terrain bonus AD ratio reduced to 200% bonus AD from 240%.
 Briar|26.9|NERF|health growth|Health growth reduced to 95 from 100.
 Briar|26.3|BUFF|health growth|Health growth increased to 100 from 95.
 Briar|26.3|BUFF|armor growth|Armor growth increased to 4.5 from 4.2.
