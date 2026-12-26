@@ -4,33 +4,35 @@ Built 2026-12-26 from Ranked Solo/Duo, NA, patches 26.20 to 26.23. 24,588 matche
 
 A change is proposed only with 100+ games and a 95% interval fully past Riot's published line. The stat numbers are our design hypotheses on real base stats; the data shows who is strong or weak, not what a change will do.
 
+**How the type was chosen:** across 2026, junglers gained 3.3 points on average after a buff that included base stats (8 of 9 went up) and 0.3 after one that included ability damage (9 of 21 went up). Part of that is normal drift back to 50%: the base stat edge left over is 1.5 points, plus or minus 2.7, so it is a lean, not proof. See change_types.py.
+
 ## Changes
 
 ### Hecarim: BUFF
 
 - Skilled (Platinum to Diamond): 44.4% win rate (40.1% to 48.9%, n=484), ban rate 7.3%, buff line 49.0%.
-- **Change:** health per level 106 -> 111. Target win rate: about 50%.
+- **Change:** health per level 106 -> 111 (base stat buff). Target win rate: about 50%.
 
 ### Lee Sin: BUFF
 
 - Average (Iron to Gold): 43.8% win rate (39.3% to 48.4%, n=454), ban rate 1.4%, buff line 49.0%.
-- **Change:** health per level 108 -> 113. Target win rate: about 50%.
+- **Change:** health per level 108 -> 113 (base stat buff). Target win rate: about 50%.
 
 ### Nidalee: BUFF
 
 - Average (Iron to Gold): 37.1% win rate (28.8% to 46.1%, n=116), ban rate 0.2%, buff line 49.0%.
-- **Change:** base health 610 -> 630. Target win rate: about 50%.
+- **Change:** base health 610 -> 630 (base stat buff). Target win rate: about 50%.
 
 ### Pantheon: BUFF
 
 - Skilled (Platinum to Diamond): 39.2% win rate (30.3% to 48.9%, n=102), ban rate 3.8%, buff line 49.0%.
-- **Change:** base health 650 -> 670. Target win rate: about 50%.
+- **Change:** base health 650 -> 670 (base stat buff). Target win rate: about 50%.
 
 ### Qiyana: BUFF
 
 - Average (Iron to Gold): 39.4% win rate (33.6% to 45.6%, n=251), ban rate 1.5%, buff line 49.0%.
 - Skilled (Platinum to Diamond): 43.3% win rate (38.4% to 48.2%, n=393), ban rate 9.4%, buff line 49.0%.
-- **Change:** health per level 115 -> 120. Target win rate: about 50%.
+- **Change:** undo half of the 26.21 nerf: Edge of Ixtal (Q) base damage 70/100/130/160/190 -> 75/105/135/165/195. She fell from 48.9% to 40.3% after it. Only half, because she is banned in 28.8% of Master+ games. Target win rate: about 50%.
 
 ## Watch list (past the line, interval not clear of it)
 
