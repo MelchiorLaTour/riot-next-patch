@@ -215,7 +215,7 @@ For each strongest and weakest jungler, [the dossiers](DOSSIERS.md) show win rat
 - Correlation, not causation. The four patches are pooled, so mid-window champion changes are averaged together.
 
 ## Pipeline
-GitHub Actions runs `collect.py` daily, rows go to BigQuery, then `report.py` + `analysis.sql` rebuild this page.
+GitHub Actions ran `collect.py` until every rank and patch was full, rows went to BigQuery, then `report.py` + `analysis.sql` built this page. The collected rows are saved in `dataset/` (no player names or IDs).
 Collection stops at {TARGET} matches per tier and patch. Tableau-ready data: [results/jungle_winrates.csv](results/jungle_winrates.csv).
 
 ## Matches collected

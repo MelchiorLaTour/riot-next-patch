@@ -3,19 +3,12 @@ Kha'Zix|26.19|BUFF|Evolved Spike Racks slow duration|Slow duration increased to 
 Kha'Zix|26.19|BUFF|Evolved Wings bonus range|Bonus range increased to 300 from 200.
 Kha'Zix|26.5|NERF|movement speed|Movement speed reduced to 345 from 350.
 Kha'Zix|26.5|NERF|Taste Their Fear bonus AD ratio|Bonus AD ratio reduced to 105% bonus AD from 110%.
-Nocturne|26.24|BUFF|attack damage growth|Attack damage growth increased to 3 from 2.6.
-Nocturne|26.24|BUFF|armor growth|Armor growth increased to 4.6 from 4.2.
-Nocturne|26.24|BUFF|magic resistance growth|Magic resistance growth increased to 2.05 from 1.55.
 Nocturne|26.19|NERF|Paranoia cooldown|Cooldown increased to 160 / 130 / 100 seconds from 140 / 115 / 90.
 Nocturne|26.17|NERF|base armor|Base armor reduced to 36 from 38.
 Nocturne|26.17|NERF|base health|Base health reduced to 640 from 655.
 Nocturne|26.12|NERF|Duskbringer base damage|Base damage reduced to 65 / 105 / 145 / 185 / 225 from 65 / 110 / 155 / 200 / 245.
 Nocturne|26.5|BUFF|Umbra Blades cooldown|Cooldown reduced to 12 seconds from 13.
 Nocturne|26.5|BUFF|Duskbringer bonus movement speed|Bonus movement speed increased to 20 / 25 / 30 / 35 / 40% from 15 / 20 / 25 / 30 / 35%.
-Shaco|26.24|NERF|Backstab base damage|Base damage reduced to 15 – 30 (based on level) from 15 – 50 (based on level).
-Shaco|26.24|ADJUST|Backstab AD scaling|New Effect: Backstab damage now scales with 10% bonus AD.
-Shaco|26.24|NERF|Jack in the Box multi-target AP ratio|Multi-target AP ratio reduced to 10% AP from 12% AP.
-Shaco|26.24|NERF|Jack in the Box single-target AP ratio|Single-target AP ratio reduced to 15% AP from 18% AP.
 Shaco|26.11|BUGFIX|Deceive stealth|Bug Fix: Fixed a bug where he would break stealth after cancelling a basic attack during Deceive.
 Shaco|26.1|NERF|Backstab bonus AD ratio|Bonus AD ratio reduced to 20% bonus AD from 25%.
 Shaco|26.1|ADJUST|Backstab critical damage formula|Backstab bonus damage formula now modifies critical damage to 60% effectiveness instead of calculating 155% base (+ 100% bonus critical damage) of original damage.
@@ -137,8 +130,6 @@ Kindred|26.1|NERF|Mounting Dread guaranteed crit on low-health targets|Removed t
 Kindred|26.1|ADJUST|Mounting Dread crit-based damage bonus|New effect: the pounce's total damage is increased by 0% to 50% based on critical strike chance, with matching bonus critical damage, and it can no longer critically strike.
 Kindred|26.1|NERF|monster damage cap|Monster damage cap reduced to 200 from 300.
 Kindred|26.1|ADJUST|monster damage cap scope|Monster damage cap now only affects the health ratio, instead of the total damage.
-Ekko|26.24|NERF|Stats mana growth|Mana growth reduced to 60 from 70.
-Ekko|26.24|NERF|base health regeneration|Base health regeneration reduced to 8 from 9.
 Ekko|26.18|BUFF|Timewinder mana cost|Mana cost reduced to 40 / 50 / 60 / 70 / 80 from 50 / 60 / 70 / 80 / 90.
 Ekko|26.18|BUFF|Timewinder return AP ratio|Return AP ratio increased to 70% AP from 60% AP.
 Ekko|26.11|BUFF|Z-Drive Resonance on-target cooldown|On-target cooldown reduced to 4 seconds from 5.

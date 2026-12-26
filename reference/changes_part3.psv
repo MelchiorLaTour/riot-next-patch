@@ -59,7 +59,6 @@ Elise|26.11|BUGFIX|Rappel|Bug Fix: Fixed a bug where she would retain the Rappel
 Elise|26.8|ADJUST|General rescripts|Some abilities rescripted.
 Elise|26.1|MIXED|Neurotoxin monster damage cap|Monster damage cap reduced to 65 to 145 from 75 to 175. New Effect: Monster damage cap now scales with 90% AP.
 Elise|26.1|MIXED|Venomous Bite monster damage cap|Monster damage cap reduced to 65 to 145 from 75 to 175. New Effect: Monster damage cap now scales with 90% AP.
-Darius|26.24|NERF|Hemorrhage bleed AD ratio|Total bleed bonus AD ratio per stack reduced to 25% bonus AD from 30% AD.
 Darius|26.21|BUFF|Decimate cooldown|Cooldown reduced to 9 to 4 seconds from 9 to 5.
 Darius|26.4|BUFF|Hemorrhage monster damage|Monster damage increased to 250% from 200%.
 Trundle|26.17|BUFF|Frozen Domain bonus attack speed|Bonus attack speed increased to 30 to 110% from 30 to 90%.

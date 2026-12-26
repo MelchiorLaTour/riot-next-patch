@@ -3,8 +3,8 @@ on:
   push:
     branches: [main]
     paths: [collect.py, .github/workflows/collect.yml]   # a changed collector starts a run right away
-  schedule:
-    - cron: "0 */3 * * *"  # every 3 h; runs queue behind each other, so collection is close to continuous
+  # No schedule: every cell is full (2026-12-26). The free-tier BigQuery tables expire in January 2027,
+  # and a timer would then start the whole collection again. The full dataset is saved in dataset/.
   workflow_dispatch:
     inputs:
       hours:
