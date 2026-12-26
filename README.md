@@ -2,7 +2,7 @@
 
 **Question:** if we were shipping League of Legends patch 26.24, which junglers would we buff or nerf?
 
-**Answer:** see [the proposed patch](PATCH_26.24.md). Status: **FINAL** (updated 2026-12-25).
+**Answer:** see [the proposed patch](PATCH_26.24.md). Status: **FINAL** (updated 2026-12-26).
 
 ## Champion history
 For each strongest and weakest jungler, [the dossiers](DOSSIERS.md) show win rate on every 2026 patch, every change Riot made (from the League wiki, read by AI, so verify the wording) and what happened to win rate over the patch it shipped and the next one. **Different seasons have different items, which complicates every comparison**, so effects that cross a season boundary are flagged. [Is it the champion or the item?](ITEMS.md) checks the top 3 items of each. Where the history does not clearly favor one change, the final call is made by hand, using champion knowledge.
