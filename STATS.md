@@ -31,7 +31,7 @@ I used the lines Riot published in its [Champion Balance Framework](RIOT_PATCH_P
 <tr><td>Hecarim</td><td>Platinum to Diamond</td><td>484</td><td>44.4%</td><td>40.1% to 48.9%</td><td>7.3%</td></tr>
 </table>
 
-Win rate by patch, all ranks together, with games in brackets. Hecarim jumps around the most, wich is why he is my least confident pick.
+Win rate by patch, all ranks together, with games in brackets. Hecarim was back over 50% in 26.23, wich is why he is my least confident pick.
 
 <table>
 <tr><th>Champion</th><th>26.20</th><th>26.21</th><th>26.22</th><th>26.23</th><th>All four</th></tr>
