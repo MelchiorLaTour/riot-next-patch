@@ -4,7 +4,7 @@ Different seasons have different items, which complicates every comparison. Effe
 
 **Now (26.20-26.23):** 44.6% win rate over 213 games (95% range 38.1% to 51.3%). Direction suggested by win rate: **BUFF**.
 
-![Zed win rate by patch](charts/zed.png)
+![Zed win rate by patch](../charts/zed.png)
 
 ## What past changes did
 
@@ -16,4 +16,4 @@ Not enough clean past changes across junglers yet.
 
 ## Decision
 
-The data does not clearly favor one lever. **Mel decides which change fits this champion.**
+The data does not clearly favor one lever. The final call is in [RESULTS.md](../RESULTS.md).

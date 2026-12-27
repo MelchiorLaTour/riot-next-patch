@@ -4,7 +4,7 @@ Different seasons have different items, which complicates every comparison. Effe
 
 **Now (26.20-26.23):** 45.6% win rate over 559 games (95% range 41.5% to 49.8%). Direction suggested by win rate: **BUFF**.
 
-![Volibear win rate by patch](charts/volibear.png)
+![Volibear win rate by patch](../charts/volibear.png)
 
 ## What past changes did
 
@@ -20,4 +20,4 @@ Not enough clean past changes across junglers yet.
 
 ## Decision
 
-The data does not clearly favor one lever. **Mel decides which change fits this champion.**
+The data does not clearly favor one lever. The final call is in [RESULTS.md](../RESULTS.md).

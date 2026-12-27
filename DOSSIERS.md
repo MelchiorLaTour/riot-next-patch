@@ -4,7 +4,7 @@ Different seasons have different items, which complicates every comparison. Effe
 
 Top items and whether an item (not the champion) looks broken: [ITEMS.md](ITEMS.md).
 
-Each file: win rate by patch, every 2026 change Riot made, what happened to win rate over the patch it shipped and the next one, and what that suggests. **Mel makes the final call** unless the evidence for one lever is overwhelming (default rule: 3+ clean past cases, all in the right direction, median at least 1 point).
+Each file: win rate by patch, every 2026 change Riot made, what happened to win rate over the patch it shipped and the next one, and what that suggests. The final call was made by hand unless the evidence for one lever is overwhelming (default rule: 3+ clean past cases, all in the right direction, median at least 1 point).
 
 - [Maokai](dossiers/maokai.md): 60.2% (NERF)
 - [Shen](dossiers/shen.md): 57.0% (NERF)

@@ -1,11 +1,5 @@
 name: report-items
-on:
-  workflow_run:
-    workflows: [collect]
-    types: [completed]
-  push:
-    branches: [main]
-    paths: [report_items.py, .github/workflows/report_items.yml]
+on:   # manual only: collection is finished and the full dataset is saved in dataset/
   workflow_dispatch:
 concurrency:
   group: report-items

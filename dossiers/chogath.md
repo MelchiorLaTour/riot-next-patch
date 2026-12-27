@@ -4,7 +4,7 @@ Different seasons have different items, which complicates every comparison. Effe
 
 **Now (26.20-26.23):** 52.9% win rate over 1632 games (95% range 50.5% to 55.4%). Direction suggested by win rate: **NERF**.
 
-![Cho'Gath win rate by patch](charts/chogath.png)
+![Cho'Gath win rate by patch](../charts/chogath.png)
 
 ## What past changes did
 
@@ -16,4 +16,4 @@ No measurable past change (none listed in 2026, or too few games around it).
 
 ## Decision
 
-The data does not clearly favor one lever. **Mel decides which change fits this champion.**
+The data does not clearly favor one lever. The final call is in [RESULTS.md](../RESULTS.md).

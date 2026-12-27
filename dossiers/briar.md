@@ -4,7 +4,7 @@ Different seasons have different items, which complicates every comparison. Effe
 
 **Now (26.20-26.23):** 52.9% win rate over 1421 games (95% range 50.3% to 55.5%). Direction suggested by win rate: **NERF**.
 
-![Briar win rate by patch](charts/briar.png)
+![Briar win rate by patch](../charts/briar.png)
 
 ## What past changes did
 
@@ -22,4 +22,4 @@ Different seasons have different items, which complicates every comparison. Effe
 
 ## Decision
 
-The data does not clearly favor one lever. **Mel decides which change fits this champion.**
+The data does not clearly favor one lever. The final call is in [RESULTS.md](../RESULTS.md).

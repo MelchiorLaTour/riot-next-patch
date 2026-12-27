@@ -1,5 +1,5 @@
 """Build the results from BigQuery: CSVs, one chart per rank tier and Riot group,
-the proposed 26.24 jungle patch and the README. Runs on GitHub Actions after each collection.
+and the rule output behind the 26.24 jungle patch. Runs on GitHub Actions, started by hand.
 
 Rule: Riot's published Champion Balance Framework (see RIOT_PATCH_PROCESS.md).
 A champion is flagged only with 100+ games and a 95% Wilson interval fully past the line.
@@ -208,45 +208,6 @@ def patch_notes(df, coverage, status, champs):
     return "\n".join(out) + "\n"
 
 
-def readme(coverage, status):
-    table = coverage.pivot_table(index="rank_tier", columns="patch", values="matches", fill_value=0)
-    lines = [f"- **{t}:** " + ", ".join(f"{p}: {int(table.loc[t].get(p, 0))}" for p in PATCHES)
-             for t in TIERS if t in table.index]
-    charts = "\n".join(f"### {t}\n\n![{t}](charts/{t.replace('+', 'plus')}.png)\n" for t in TIERS)
-    groups = "\n".join(f"### {g} ({d})\n\n![{g}](charts/group_{g}.png)\n" for g, d in GROUPS.items())
-    return f"""# Riot Next Patch: designing the next jungle patch from Ranked data
-
-**Question:** if we were shipping League of Legends patch 26.24, which junglers would we buff or nerf?
-
-**Answer:** see [the proposed patch](PATCH_26.24.md). Status: **{status}** (updated {date.today()}).
-
-## Champion history
-For each strongest and weakest jungler, [the dossiers](DOSSIERS.md) show win rate on every 2026 patch, every change Riot made (from the League wiki, read by AI, so verify the wording) and what happened to win rate over the patch it shipped and the next one. **Different seasons have different items, which complicates every comparison**, so effects that cross a season boundary are flagged. [Is it the champion or the item?](ITEMS.md) checks the top 3 items of each. Where the history does not clearly favor one change, the final call is made by hand, using champion knowledge.
-
-## Data and method
-- Ranked Solo/Duo (queue 420), NA, patches 26.20 to 26.23, public Riot API. Jungler = carries Smite. Remakes excluded.
-- A match's rank is the rank of the player it was found through (an approximation).
-- Win rate with 95% Wilson interval; n < 100 is small, n < 20 is not interpreted.
-- Buff/nerf rule: Riot's published [balance framework](RIOT_PATCH_PROCESS.md), applied to the Average and Skilled groups.
-- Correlation, not causation. The four patches are pooled, so mid-window champion changes are averaged together.
-
-## Pipeline
-GitHub Actions ran `collect.py` until every rank and patch was full, rows went to BigQuery, then `report.py` + `analysis.sql` built this page. The collected rows are saved in `dataset/` (no player names or IDs).
-Collection stops at {TARGET} matches per tier and patch. Tableau-ready data: [results/jungle_winrates.csv](results/jungle_winrates.csv).
-
-## Matches collected
-{chr(10).join(lines)}
-
-## Riot player groups (where decisions are made)
-
-{groups}
-## Every rank tier
-
-{charts}
-Not endorsed by Riot Games. This is public API data, not Riot internal data.
-"""
-
-
 def main():
     champs = champion_data()
     df = build(query(Path("analysis.sql").read_text()), champs)
@@ -266,8 +227,7 @@ def main():
     for g, desc in GROUPS.items():
         d = pooled[(pooled.level == "group") & (pooled.name == g)]
         chart(d, f"{g} players ({desc}): junglers, patches 26.20-26.23", f"charts/group_{g}.png")
-    Path("PATCH_26.24.md").write_text(patch_notes(df, coverage, status, champs))
-    Path("README.md").write_text(readme(coverage, status))
+    Path("results/rule_output.md").write_text(patch_notes(df, coverage, status, champs))
     print(status, int(coverage.matches.sum()), "matches")
 
 

@@ -106,7 +106,7 @@ def main():
         lever_stats[(d, lv)] = (len(g), statistics.median(g.delta_pts), g.delta_pts.tolist())
 
     def overwhelming(d, lv):
-        """Default rule (Mel may change it): 3+ clean cases, all moved win rate the right way, median >= 1 point."""
+        """Default rule : 3+ clean cases, all moved win rate the right way, median >= 1 point."""
         if (d, lv) not in lever_stats:
             return False
         n, med, vals = lever_stats[(d, lv)]
@@ -124,7 +124,7 @@ def main():
     index = [f"# Champion dossiers: strongest and weakest junglers", "", SEASON_NOTE, "",
              "Top items and whether an item (not the champion) looks broken: [ITEMS.md](ITEMS.md).", "",
              "Each file: win rate by patch, every 2026 change Riot made, what happened to win rate "
-             "over the patch it shipped and the next one, and what that suggests. **Mel makes the final call** "
+             "over the patch it shipped and the next one, and what that suggests. The final call was made by hand "
              "unless the evidence for one lever is overwhelming (default rule: 3+ clean past cases, all in the "
              "right direction, median at least 1 point).", ""]
     for c in dict.fromkeys(picks):
@@ -134,7 +134,7 @@ def main():
         lines = [f"# {name}: {'strong' if side == 'NERF' else 'weak'} jungler", "", SEASON_NOTE, "",
                  f"**Now (26.20-26.23):** {recent.loc[c, 'wr'] * 100:.1f}% win rate over {int(recent.loc[c, 'games'])} games "
                  f"(95% range {recent.loc[c, 'lo'] * 100:.1f}% to {recent.loc[c, 'hi'] * 100:.1f}%). "
-                 f"Direction suggested by win rate: **{side}**.", "", f"![{name} win rate by patch](charts/{c}.png)", "",
+                 f"Direction suggested by win rate: **{side}**.", "", f"![{name} win rate by patch](../charts/{c}.png)", "",
                  "## What past changes did", ""]
         if mine.empty:
             lines.append("No measurable past change (none listed in 2026, or too few games around it).")
@@ -154,7 +154,7 @@ def main():
         winners = [lv for _, lv in LEVERS if overwhelming(side, lv)]
         lines += ["", "## Decision", "",
                   (f"The data clearly favors a {side} on **{', '.join(winners)}**." if winners else
-                   "The data does not clearly favor one lever. **Mel decides which change fits this champion.**")]
+                   "The data does not clearly favor one lever. The final call is in [RESULTS.md](../RESULTS.md).")]
         Path(f"dossiers/{c}.md").write_text("\n".join(lines) + "\n")
         index.append(f"- [{name}](dossiers/{c}.md): {recent.loc[c, 'wr'] * 100:.1f}% ({side})")
         draw(c, name, hist, ch if not ch.empty else ch)

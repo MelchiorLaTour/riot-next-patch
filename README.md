@@ -1,79 +1,30 @@
-# Riot Next Patch: designing the next jungle patch from Ranked data
+# Riot Next Patch: what if I designed the jungle for 26.24?
 
-**Question:** if we were shipping League of Legends patch 26.24, which junglers would we buff or nerf?
+[![Patch 26.24 Notes: Jungle Edition](docs/patch-notes.png)](https://melchiorlatour.github.io/riot-next-patch/)
 
-**Answer:** see [the proposed patch](PATCH_26.24.md). Status: **FINAL** (updated 2026-12-26).
+**[Read the patch notes](https://melchiorlatour.github.io/riot-next-patch/)** · **[Results: me vs Riot](RESULTS.md)** · **[Stats](STATS.md)**
 
-## Champion history
-For each strongest and weakest jungler, [the dossiers](DOSSIERS.md) show win rate on every 2026 patch, every change Riot made (from the League wiki, read by AI, so verify the wording) and what happened to win rate over the patch it shipped and the next one. **Different seasons have different items, which complicates every comparison**, so effects that cross a season boundary are flagged. [Is it the champion or the item?](ITEMS.md) checks the top 3 items of each. Where the history does not clearly favor one change, the final call is made by hand, using champion knowledge.
+I collected 70,448 ranked games, held every jungler to Riot's own published balance lines, and wrote the patch I would have shipped. I locked it before comparing it to the champions Riot picked for the real 26.24.
 
-## Data and method
-- Ranked Solo/Duo (queue 420), NA, patches 26.20 to 26.23, public Riot API. Jungler = carries Smite. Remakes excluded.
-- A match's rank is the rank of the player it was found through (an approximation).
-- Win rate with 95% Wilson interval; n < 100 is small, n < 20 is not interpreted.
-- Buff/nerf rule: Riot's published [balance framework](RIOT_PATCH_PROCESS.md), applied to the Average and Skilled groups.
-- Correlation, not causation. The four patches are pooled, so mid-window champion changes are averaged together.
+**The short version**
 
-## Pipeline
-GitHub Actions ran `collect.py` until every rank and patch was full, rows went to BigQuery, then `report.py` + `analysis.sql` built this page. The collected rows are saved in `dataset/` (no player names or IDs).
-Collection stops at 750 matches per tier and patch. Tableau-ready data: [results/jungle_winrates.csv](results/jungle_winrates.csv).
+- **5 buffs, 0 nerfs:** Hecarim, Lee Sin, Nidalee, Pantheon and Qiyana.
+- **Riot picked none of my five.** However, two of its picks (Briar and Nocturne) were on my watchlist, in the same direction.
+- **The pick I would fight for is Qiyana.** She is last out of 67 junglers at 42.5%.
 
-## Matches collected
-- **Iron:** 26.20: 754, 26.21: 752, 26.22: 752, 26.23: 753
-- **Bronze:** 26.20: 752, 26.21: 750, 26.22: 751, 26.23: 751
-- **Silver:** 26.20: 751, 26.21: 752, 26.22: 751, 26.23: 750
-- **Gold:** 26.20: 754, 26.21: 752, 26.22: 754, 26.23: 753
-- **Platinum:** 26.20: 753, 26.21: 753, 26.22: 752, 26.23: 750
-- **Emerald:** 26.20: 752, 26.21: 754, 26.22: 750, 26.23: 751
-- **Diamond:** 26.20: 752, 26.21: 752, 26.22: 753, 26.23: 751
-- **Master+:** 26.20: 752, 26.21: 753, 26.22: 752, 26.23: 1276
+## How it works
 
-## Riot player groups (where decisions are made)
+1. **Collect.** `collect.py` pulls Ranked Solo/Duo matches from the Riot API on GitHub Actions and stores them in BigQuery.
+2. **Judge.** `analysis.sql` and `report.py` compare each jungler to [Riot's balance framework](RIOT_PATCH_PROCESS.md), with a 95% range so luck does not get a buff.
+3. **Learn.** `report_history.py` and `change_types.py` check what past buffs and nerfs did to win rates in 2026.
+4. **Ship.** I locked the changes, compaired them to Riot's picks, then wrote it all up.
 
-### Average (Iron to Gold)
+Collection is finished, so nothing runs on a timer anymore. The full dataset is in [dataset/](dataset/), without player names or IDs. To rerun the past changes check: `python change_types.py`.
 
-![Average](charts/group_Average.png)
+## Want to see everything?
 
-### Skilled (Platinum to Diamond)
+[Champion dossiers](DOSSIERS.md) · [Item check](ITEMS.md) · [Charts for each rank](charts/) · [Rule output with the full watchlist](results/rule_output.md)
 
-![Skilled](charts/group_Skilled.png)
+---
 
-### Elite (Master+)
-
-![Elite](charts/group_Elite.png)
-
-## Every rank tier
-
-### Iron
-
-![Iron](charts/Iron.png)
-
-### Bronze
-
-![Bronze](charts/Bronze.png)
-
-### Silver
-
-![Silver](charts/Silver.png)
-
-### Gold
-
-![Gold](charts/Gold.png)
-
-### Platinum
-
-![Platinum](charts/Platinum.png)
-
-### Emerald
-
-![Emerald](charts/Emerald.png)
-
-### Diamond
-
-![Diamond](charts/Diamond.png)
-
-### Master+
-
-![Master+](charts/Masterplus.png)
-
-Not endorsed by Riot Games. This is public API data, not Riot internal data.
+Riot Next Patch isn't endorsed by Riot Games and doesn't reflect the views or opinions of Riot Games or anyone officially involved in producing or managing Riot Games properties. Riot Games, and all associated properties are trademarks or registered trademarks of Riot Games, Inc.

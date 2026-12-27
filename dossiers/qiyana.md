@@ -4,7 +4,7 @@ Different seasons have different items, which complicates every comparison. Effe
 
 **Now (26.20-26.23):** 42.5% win rate over 866 games (95% range 39.2% to 45.8%). Direction suggested by win rate: **BUFF**.
 
-![Qiyana win rate by patch](charts/qiyana.png)
+![Qiyana win rate by patch](../charts/qiyana.png)
 
 ## What past changes did
 
@@ -16,4 +16,4 @@ Not enough clean past changes across junglers yet.
 
 ## Decision
 
-The data does not clearly favor one lever. **Mel decides which change fits this champion.**
+The data does not clearly favor one lever. The final call is in [RESULTS.md](../RESULTS.md).

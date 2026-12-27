@@ -1,10 +1,5 @@
 name: collect
-on:
-  push:
-    branches: [main]
-    paths: [collect.py, .github/workflows/collect.yml]   # a changed collector starts a run right away
-  # No schedule: every cell is full (2026-12-26). The free-tier BigQuery tables expire in January 2027,
-  # and a timer would then start the whole collection again. The full dataset is saved in dataset/.
+on:   # manual only: collection is finished and the full dataset is saved in dataset/
   workflow_dispatch:
     inputs:
       hours:

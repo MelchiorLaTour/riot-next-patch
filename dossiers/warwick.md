@@ -4,7 +4,7 @@ Different seasons have different items, which complicates every comparison. Effe
 
 **Now (26.20-26.23):** 52.5% win rate over 1606 games (95% range 50.0% to 54.9%). Direction suggested by win rate: **NERF**.
 
-![Warwick win rate by patch](charts/warwick.png)
+![Warwick win rate by patch](../charts/warwick.png)
 
 ## What past changes did
 
@@ -16,4 +16,4 @@ Different seasons have different items, which complicates every comparison. Effe
 
 ## Decision
 
-The data does not clearly favor one lever. **Mel decides which change fits this champion.**
+The data does not clearly favor one lever. The final call is in [RESULTS.md](../RESULTS.md).

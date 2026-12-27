@@ -1,11 +1,5 @@
 name: report-history
-on:
-  workflow_run:
-    workflows: [collect]
-    types: [completed]
-  push:
-    branches: [main]
-    paths: [report_history.py, reference/**, .github/workflows/report_history.yml]
+on:   # manual only: collection is finished and the full dataset is saved in dataset/
   workflow_dispatch:
 concurrency:
   group: report-history

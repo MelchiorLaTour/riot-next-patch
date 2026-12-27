@@ -4,7 +4,7 @@ Different seasons have different items, which complicates every comparison. Effe
 
 **Now (26.20-26.23):** 53.6% win rate over 1613 games (95% range 51.1% to 56.0%). Direction suggested by win rate: **NERF**.
 
-![Shyvana win rate by patch](charts/shyvana.png)
+![Shyvana win rate by patch](../charts/shyvana.png)
 
 ## What past changes did
 
@@ -35,4 +35,4 @@ Different seasons have different items, which complicates every comparison. Effe
 
 ## Decision
 
-The data does not clearly favor one lever. **Mel decides which change fits this champion.**
+The data does not clearly favor one lever. The final call is in [RESULTS.md](../RESULTS.md).

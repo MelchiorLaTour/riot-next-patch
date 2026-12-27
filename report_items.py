@@ -15,7 +15,7 @@ MIN_SIDE = 30          # games with and without the item, per champion, before a
 MIN_LENGTH_S = 1500    # only 25+ minute games, so both sides had time to finish three items
 LIFT_PTS = 1.5         # weighted average lift needed to point at the item
 AGREE = 0.75           # share of champions whose own lift points the same way
-MIN_CHAMPS = 3         # champions that must run the item in their top 3 (default rule, Mel may change)
+MIN_CHAMPS = 3         # champions that must run the item in their top 3 (default rule)
 SEASON_NOTE = ("Different seasons have different items, which complicates every comparison. This page uses "
                "only 26.20-26.23 (one item set).")
 

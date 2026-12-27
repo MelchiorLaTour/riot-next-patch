@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Patch 26.24 Notes: Jungle Edition (fan-made concept)</title>
+<meta name="description" content="A fan-made League of Legends jungle patch, designed from 70,448 ranked games.">
+<meta property="og:title" content="Patch 26.24 Notes: Jungle Edition (fan-made concept)">
+<meta property="og:image" content="https://melchiorlatour.github.io/riot-next-patch/patch-notes.png">
+<link rel="icon" href="img/Qiyana.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Marcellus&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#f0e6d2;--gold:#c8aa6e;--gold-dim:#785a28;--text:#b9b4a6;--muted:#a09b8c;--bg:#010a13;--panel:#0a1420;--line:#1e2d3a;--teal:#0ac8b9}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:radial-gradient(1200px 700px at 70% -10%,#0f2a3d 0,var(--bg) 65%) fixed var(--bg);color:var(--text);font:17px/1.6 "Source Sans 3",system-ui,sans-serif}
+a{color:var(--gold)} a:focus-visible{outline:2px solid var(--teal);outline-offset:3px}
+h1,h2,h3,h4,nav a,.brand{font-family:Marcellus,Georgia,serif;color:var(--ink);font-weight:400}
+.client{max-width:1200px;margin:32px auto;border:1px solid var(--gold-dim);background:var(--bg);box-shadow:0 30px 80px #000a}
+.bar{display:flex;align-items:center;gap:36px;padding:0 28px;min-height:68px;border-bottom:1px solid var(--gold-dim);background:linear-gradient(#0a1a28,#04101a);position:sticky;top:0;z-index:2}
+.brand{display:flex;align-items:center;gap:12px;letter-spacing:.08em;text-transform:uppercase;white-space:nowrap}
+.brand i{width:14px;height:14px;border:2px solid var(--gold);transform:rotate(45deg)}
+nav{display:flex;gap:28px;flex-wrap:wrap}
+nav a{text-decoration:none;text-transform:uppercase;letter-spacing:.07em;font-size:15px;color:#cdbe91;padding:6px 0;border-bottom:2px solid transparent}
+nav a:hover{color:var(--ink);border-color:var(--gold)}
+.hero{position:relative;padding:150px 56px 40px;background:linear-gradient(180deg,#010a1322 0,#010a13aa 55%,var(--bg) 100%),url(img/splash.jpg) 50% 18%/cover}
+.tag{display:inline-block;border:1px solid var(--teal);color:#7fe9df;background:#010a13cc;padding:3px 12px;font-size:14px;font-weight:600}
+h1{font-size:clamp(34px,5.4vw,60px);line-height:1.08;margin:14px 0 8px;text-shadow:0 2px 18px #000}
+.hero p{margin:0;color:var(--ink);text-shadow:0 1px 8px #000}
+main{padding:16px 56px 56px;max-width:940px;margin:0 auto}
+blockquote{margin:18px 0;padding:4px 0 4px 20px;border-left:2px solid var(--gold-dim)}
+h2{font-size:34px;margin:64px 0 20px;padding-bottom:12px;border-bottom:1px solid var(--gold-dim);color:var(--gold);scroll-margin-top:80px}
+.facts{display:grid;grid-template-columns:repeat(3,1fr);border:1px solid var(--line);margin:28px 0 0;padding:0;list-style:none;background:var(--panel)}
+.facts li{padding:18px 22px;border-left:1px solid var(--line)} .facts li:first-child{border:0}
+.facts b{display:block;font:400 32px/1.1 Marcellus,Georgia,serif;color:var(--ink)}
+.champ{background:var(--panel);border:1px solid var(--line);border-top:1px solid var(--gold-dim);padding:26px 30px;margin:0 0 26px;scroll-margin-top:84px}
+.champ header{display:flex;gap:18px;align-items:center}
+.champ header img{border:2px solid var(--gold);display:block}
+h3{font-size:28px;margin:0;line-height:1.2}
+.chip{margin:4px 0 0;color:var(--muted);font-size:15px}
+.change{border-top:1px solid var(--line);padding-top:16px;margin-top:20px}
+h4{display:flex;align-items:center;gap:10px;font-size:20px;margin:0;color:var(--gold)} h4 img{border:1px solid var(--gold-dim)}
+.change ul{margin:10px 0 0;padding-left:20px} .change strong{color:var(--ink)} .change li::marker{color:var(--gold-dim)}
+.arrow{color:var(--teal);padding:0 4px} .change .new{color:#fff}
+.watch{list-style:none;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.watch li{display:flex;gap:14px;align-items:center;background:var(--panel);border:1px solid var(--line);padding:12px 16px}
+.watch strong{display:block;color:var(--ink)} .watch span{font-size:15px;color:var(--muted);line-height:1.35;display:block} .watch img{border:1px solid var(--gold-dim)}
+footer{border-top:1px solid var(--line);padding:24px 56px 32px;font-size:14px;color:var(--muted)}
+@media(max-width:760px){.client{margin:0;border:0}.bar{position:static;flex-direction:column;align-items:flex-start;gap:6px;padding:14px 20px}nav{gap:4px 20px}.hero{padding:110px 20px 28px}main{padding:8px 20px 40px}.facts,.watch{grid-template-columns:1fr}.facts li{border-left:0;border-top:1px solid var(--line)}.champ{padding:20px 18px}footer{padding:20px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<div class="client">
+  <div class="bar">
+    <div class="brand"><i></i>Patch 26.24</div>
+    <nav aria-label="Sections"><a href="#highlights">Overview</a><a href="#champions">Champions</a><a href="#items">Items</a><a href="#watchlist">Watchlist</a><a href="https://github.com/MelchiorLaTour/riot-next-patch/blob/main/STATS.md">Stats</a></nav>
+  </div>
+  <div class="hero">
+    <span class="tag">Fan-made concept, not official patch notes</span>
+    <h1>Patch 26.24 Notes:<br>Jungle Edition</h1>
+    <p>Five junglers get a second chance. By Melchior, December 26, 2026</p>
+  </div>
+  <main>
+    <section id="highlights">
+      <blockquote>Welcome to the 26.24 that lives in the jungle! This patch is a small one with one goal: help the junglers who have been losing the most over the last four patches, without waking up anyone who should stay asleep. We're buffing Hecarim, Lee Sin, Nidalee, Pantheon and Qiyana, mostly with health, because buffs that included base stats had the best track record this year. There are no nerfs. A few champions came close, but close did not pass our bar, so they went on the watchlist insted.</blockquote>
+      <ul class="facts"><li><b>5 buffs</b>0 nerfs, 0 item changes</li><li><b>70,448</b>ranked games collected</li><li><b>67</b>junglers with 100+ games</li></ul>
+    </section>
+    <section>
+      <h2 id="champions">Champions</h2>
+
+      <article class="champ" id="Hecarim">
+        <header><img src="img/Hecarim.png" alt="Hecarim" width="72" height="72"><div><h3>Hecarim</h3><p class="chip">44.4% win rate in Platinum to Diamond, 484 games</p></div></header>
+        <blockquote>Hecarim has been stuck in the mud, winning only 44.4% of his games from Platinum to Diamond. His only change this year was a trade on his Q back in 26.3, so there is no recent nerf for us to undo. We're giving the pony more health as the game goes on, so he can survive the charge he is known for.</blockquote>
+        <div class="change">
+          <h4>Base Stats</h4>
+          <ul><li><strong>Health Growth</strong>: 106/Level <span class="arrow" aria-label="changes to">⇒</span> <strong class="new">111/Level</strong></li></ul>
+        </div>
+      </article>
+
+      <article class="champ" id="LeeSin">
+        <header><img src="img/LeeSin.png" alt="Lee Sin" width="72" height="72"><div><h3>Lee Sin</h3><p class="chip">43.8% win rate in Iron to Gold, 454 games</p></div></header>
+        <blockquote>Lee Sin got nerfed in 26.12 and again in 26.21. Platinum to Diamond is holding on at 49.7%, but Iron to Gold is down at 43.8%, and that is where most people are still learning wich way the kick goes. We're leaving his damage alone and giving him health that scales, so a missed Q is not the end of the fight.</blockquote>
+        <div class="change">
+          <h4>Base Stats</h4>
+          <ul><li><strong>Health Growth</strong>: 108/Level <span class="arrow" aria-label="changes to">⇒</span> <strong class="new">113/Level</strong></li></ul>
+        </div>
+      </article>
+
+      <article class="champ" id="Nidalee">
+        <header><img src="img/Nidalee.png" alt="Nidalee" width="72" height="72"><div><h3>Nidalee</h3><p class="chip">37.1% win rate in Iron to Gold, 116 games</p></div></header>
+        <blockquote>Nidalee wins 37.1% of her games in Iron to Gold and 48.9% in Platinum to Diamond, which tells us she is hard to play more than she is weak. We're adding base health so one bad early clear does not cost her all nine lives. The sample is small, so the buff is too.</blockquote>
+        <div class="change">
+          <h4>Base Stats</h4>
+          <ul><li><strong>Base Health</strong>: 610 <span class="arrow" aria-label="changes to">⇒</span> <strong class="new">630</strong></li></ul>
+        </div>
+      </article>
+
+      <article class="champ" id="Pantheon">
+        <header><img src="img/Pantheon.png" alt="Pantheon" width="72" height="72"><div><h3>Pantheon</h3><p class="chip">39.2% win rate in Platinum to Diamond, 102 games</p></div></header>
+        <blockquote>We could not find a single Pantheon change in 2026, and in the jungle it shows. He sits at 39.2% in Platinum to Diamond, although with 102 games he only just made our 100 game minimum. We're starting with a bit of base health, and if that is not enough we would rather come back to him then overshoot.</blockquote>
+        <div class="change">
+          <h4>Base Stats</h4>
+          <ul><li><strong>Base Health</strong>: 650 <span class="arrow" aria-label="changes to">⇒</span> <strong class="new">670</strong></li></ul>
+        </div>
+      </article>
+
+      <article class="champ" id="Qiyana">
+        <header><img src="img/Qiyana.png" alt="Qiyana" width="72" height="72"><div><h3>Qiyana</h3><p class="chip">42.5% win rate overall, 866 games. Lowest of 67 junglers</p></div></header>
+        <blockquote>Qiyana went from 48.9% before her 26.21 nerf to 40.3% after it, and she is now the weakest jungler in our data. However, she is also banned in 28.8% of Master+ games, so the best players clearly do not miss her. We're giving back half of the damage she lost. The Empress can earn the rest.</blockquote>
+        <div class="change">
+          <h4><img src="img/QiyanaQ.png" alt="" width="32" height="32">Q - Elemental Wrath / Edge of Ixtal</h4>
+          <ul><li><strong>Damage</strong>: 70 / 100 / 130 / 160 / 190 (+90% bonus AD) <span class="arrow" aria-label="changes to">⇒</span> <strong class="new">75 / 105 / 135 / 165 / 195 (+90% bonus AD)</strong></li></ul>
+        </div>
+      </article>
+    </section>
+    <section>
+      <h2 id="items">Items</h2>
+      <blockquote>No item changes this patch. We checked the top three items of the strongest and weakest junglers to see if an item was the real problem, and none of them stood out. The champions have to answer for themselves.</blockquote>
+    </section>
+    <section>
+      <h2 id="watchlist">Watchlist</h2>
+      <blockquote>No changes for these four, but we're keeping an eye on them. They are past Riot's published line for a buff or a nerf, just not by enough games for us to be sure.</blockquote>
+      <ul class="watch">
+        <li><img src="img/Briar.png" alt="" width="48" height="48"><div><strong>Briar</strong><span>Close to a nerf. 53.5% in Iron to Gold, 878 games</span></div></li>
+        <li><img src="img/Chogath.png" alt="" width="48" height="48"><div><strong>Cho'Gath</strong><span>Close to a nerf. 56.2% in Platinum to Diamond, 614 games</span></div></li>
+        <li><img src="img/Khazix.png" alt="" width="48" height="48"><div><strong>Kha'Zix</strong><span>Close to a buff. 44.8% in Iron to Gold, 373 games</span></div></li>
+        <li><img src="img/Nocturne.png" alt="" width="48" height="48"><div><strong>Nocturne</strong><span>Close to a buff. 46.2% in Iron to Gold, 732 games</span></div></li>
+      </ul>
+    </section>
+  </main>
+  <footer>Riot Next Patch isn't endorsed by Riot Games and doesn't reflect the views or opinions of Riot Games or anyone officially involved in producing or managing Riot Games properties. Riot Games, and all associated properties are trademarks or registered trademarks of Riot Games, Inc. Win rates: Ranked Solo/Duo, NA, patches 26.20 to 26.23.</footer>
+</div>
+</body>
+</html>

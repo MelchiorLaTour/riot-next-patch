@@ -21,5 +21,5 @@ Sources: Riot dev blogs "Champion Balance Framework" (2019-05), "Balance Framewo
 - 2026 direction: fewer, more impactful changes per patch; balance roles for power.
 
 ## What this means for our project
-- Use Riot's groups as the rank grouping and its thresholds as the buff/nerf rule (pending Mel's OK).
+- Use Riot's groups as the rank grouping and its thresholds as the buff/nerf rule.
 - Per-tier charts stay as the descriptive layer; decisions use the grouped data, which has enough games.
